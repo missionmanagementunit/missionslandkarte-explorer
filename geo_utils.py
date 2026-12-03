@@ -48,9 +48,9 @@ def org_key(participation):
 
 def city_level_participations(participations):
     """
-    Participations whose dot is only city-level: either marked as such (geo_source "city"),
-    or on a coordinate shared by two or more different organisations — CORDIS writes
-    city-centre points as if they were exact, so sharing is the reliable signal.
+    Participations whose dot is only city-level: either marked as such (geo_source "city" or
+    "municipality"), or on a coordinate shared by two or more different organisations — CORDIS writes
+    city-centre points as if they were exact, so sharing is the reliable signal. Address points never count.
     """
     orgs_at_point = {}
     for p in participations:
@@ -58,4 +58,5 @@ def city_level_participations(participations):
             orgs_at_point.setdefault((p["lat"], p["lng"]), set()).add(org_key(p))
     shared = {pt for pt, orgs in orgs_at_point.items() if len(orgs) >= 2}
     return [p for p in participations
-            if p["lat"] is not None and (p["geo_source"] == "city" or (p["lat"], p["lng"]) in shared)]
+            if p["lat"] is not None and p["geo_source"] != "address"
+            and (p["geo_source"] in ("city", "municipality") or (p["lat"], p["lng"]) in shared)]

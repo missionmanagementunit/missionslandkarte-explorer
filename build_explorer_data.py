@@ -1,10 +1,16 @@
 """
-Erzeugt die Daten des Explorers aus dem kuratierten Quell-Workbook und den CORDIS-Bulk-Exporten.
+Erzeugt die Daten des Explorers aus dem Export der Mission-Labeling-Datenbank und den CORDIS-Bulk-Exporten.
 
-Eingaben (alle lokal, nichts davon wird eingecheckt):
-  - SOURCE_XLSX aus .env       kuratierte Projektauswahl (1193 Projekte, je eine österreichische Organisation)
-  - cache/cordis/<programm>/   CORDIS-Bulk-Exporte, geladen von ./fetch_sources.sh
-  - build_inputs/city_coords.csv  Ortskoordinaten als Rückfallebene (eingecheckt)
+Eingaben (lokal, nichts davon wird eingecheckt):
+  - EXPORT_DIR aus .env          Datenbank-Export: projects.jsonl, participations.jsonl, meta.json
+                                 (welche Projekte, welche Mission, österreichische Beteiligte mit Gemeinde)
+  - cache/cordis/<programm>/     CORDIS-Bulk-Exporte, geladen von ./fetch_sources.sh
+Eingaben (eingecheckt, build_inputs/):
+  - manual_projects.json         Projekte ohne Datenbank-Eintrag, von Hand gepflegt (E15)
+  - org_addresses.json           recherchierte Adressen für Organisationen, die der Export nur mit Gemeinde kennt
+  - municipality_centres.json    Ortsmittelpunkt je Gemeindekennziffer (geocode_municipalities.py)
+  - org_geocodes.json            Adresskoordinaten für CORDIS-Organisationen auf Ortsebene (geocode_orgs.py)
+  - city_coords.csv              Ortskoordinaten als Rückfallebene für CORDIS-Orte
 
 Ausgaben (öffentlich, werden ausgeliefert):
   - data/projects.json        ein Eintrag pro Projekt
@@ -14,9 +20,15 @@ Ausgaben (öffentlich, werden ausgeliefert):
 
 Lokaler Bericht (nicht öffentlich): reports/explorer_build_report_<datum>.md
 
-Grundsatz: Für EU-Projekte ist CORDIS die Quelle (Rollen, Förderung, Daten, Kurzbeschreibung).
-Das Workbook dient dort nur der Zuordnung; Abweichungen landen im Bericht, nicht in den Daten.
-Für FFG, LIFE und Sonstige gibt es nur die eine kuratierte Zeile.
+Grundsatz (E15): Der Export entscheidet, welche Projekte der Explorer zeigt und mit welcher Mission.
+Für EU-Projekte bleibt CORDIS die Quelle für Rollen, Förderung je Organisation, genaue Daten, Adressen
+und Kurzbeschreibung. Für alle anderen Quellen gilt der Export.
+
+Standort einer Nicht-EU-Beteiligung, in dieser Reihenfolge:
+  1. gleichnamige österreichische CORDIS-Organisation im selben Bundesland   geo_source "org_match"
+  2. recherchierte und geprüfte Adresse (org_addresses.json)                 geo_source "address"
+  3. Ortsmittelpunkt der Gemeinde (municipality_centres.json)                geo_source "municipality"
+  4. kein Punkt, nur auf der Projektkarte                                     geo_source "none"
 
 Ausführung:
     .venv/bin/python build_explorer_data.py
@@ -28,7 +40,7 @@ import html
 import json
 import os
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import pandas as pd
@@ -39,13 +51,15 @@ from geo_utils import bundesland_at, city_level_participations, load_bundesland_
 PROJECT_DIR = Path(__file__).resolve().parent
 ENV_FILE = PROJECT_DIR / ".env"
 CORDIS_DIR = PROJECT_DIR / "cache" / "cordis"
-CITY_COORDS_FILE = PROJECT_DIR / "build_inputs" / "city_coords.csv"
-# Adresskoordinaten für Organisationen auf Ortsebene — erzeugt von geocode_orgs.py (braucht Netz)
-ORG_GEOCODES_FILE = PROJECT_DIR / "build_inputs" / "org_geocodes.json"
+BUILD_INPUTS_DIR = PROJECT_DIR / "build_inputs"
+CITY_COORDS_FILE = BUILD_INPUTS_DIR / "city_coords.csv"
+# Adresskoordinaten für CORDIS-Organisationen auf Ortsebene — erzeugt von geocode_orgs.py (braucht Netz)
+ORG_GEOCODES_FILE = BUILD_INPUTS_DIR / "org_geocodes.json"
+MANUAL_PROJECTS_FILE = BUILD_INPUTS_DIR / "manual_projects.json"
+ORG_ADDRESSES_FILE = BUILD_INPUTS_DIR / "org_addresses.json"
+MUNICIPALITY_CENTRES_FILE = BUILD_INPUTS_DIR / "municipality_centres.json"
 OUTPUT_DIR = PROJECT_DIR / "data"
 REPORT_DIR = PROJECT_DIR / "reports"
-
-XLSX_SHEET = "Tabelle1"
 
 # CORDIS-Ordnername -> Anzeigename des Rahmenprogramms
 CORDIS_PROGRAMMES = {"HORIZON": "Horizon Europe", "h2020": "Horizon 2020"}
@@ -68,25 +82,31 @@ NUTS2_TO_BUNDESLAND = {
     "AT34": "Vorarlberg",
 }
 
-SOURCE_KEYS = {
-    "EU FP": "eu_fp",
-    "FFG": "ffg",
-    "LIFE": "life",
-    "Land Oberösterreich": "other",
-    "LBG": "other",
+# Quelle im Datenbank-Export -> Quelle im Explorer ("heu" = Horizon 2020 + Horizon Europe aus CORDIS)
+EXPORT_SOURCES = {
+    "heu": "eu_fp",
+    "ffg": "ffg",
+    "life": "life",
+    "fwf": "fwf",
+    "wwtf": "wwtf",
+    "nzrl": "nzrl",
+    "innovfund": "innovfund",
 }
+EU_EXPORT_SOURCE = "heu"
+
+# Nur Projekte, die 2015 oder später beginnen (Entscheidung des Nutzers, 2026-12-03). Fehlt das Startjahr,
+# zählt das Endjahr; Projekte ganz ohne Jahr fallen weg. Die manuellen Projekte sind davon ausgenommen.
+MIN_START_YEAR = 2015
+MANUAL_SOURCE = "other"
 
 MISSION_ALIASES = {"waters": "water"}
+MISSIONS = {"climate", "cities", "cancer", "soil", "water"}
 
-# Rollen der kuratierten Zeile (FFG/LIFE/Sonstige) -> Rolle im Explorer
-CURATED_ROLES = {
-    "Konsortialführer": "coordinator",
-    "Einzelantragsteller": "sole_applicant",
-    "Coordinator": "coordinator",
-    "COORDINATOR": "coordinator",
-    "PARTICIPANT": "participant",
+# Ländernamen der Koordination im Export -> ISO-Code (wie CORDIS ihn liefert)
+COUNTRY_CODES = {
+    "Austria": "AT", "Australia": "AU", "Belgium": "BE", "Canada": "CA", "Denmark": "DK", "Germany": "DE",
+    "Switzerland": "CH", "United Kingdom": "GB", "United States": "US",
 }
-LEAD_ROLES = {"coordinator", "sole_applicant"}
 
 # Reihenfolge der Beteiligten auf der Projektkarte
 ROLE_ORDER = {
@@ -100,15 +120,6 @@ ROLE_ORDER = {
     None: 5,
 }
 
-# Bundesland-Fehler im Workbook (Stadt, Bundesland_xlsx) -> korrekt; wie in missionslandkarte/build_projects_v2.py
-BUNDESLAND_CORRECTIONS = {
-    ("Salzburg", "Niederösterreich"): "Salzburg",
-    ("Linz", "Niederösterreich"): "Oberösterreich",
-    ("Wien", "Niederösterreich"): "Wien",
-    ("Klagenfurt am Wörthersee", "Wien"): "Kärnten",
-    ("Klagenfurt Am Wörthersee", "Wien"): "Kärnten",
-    ("Niederranna", "Kärnten"): "Oberösterreich",
-}
 CITY_ALIASES = {"Tulln": "Tulln an der Donau", "Villach-Innere Stadt": "Villach", "Vienna": "Wien"}
 
 # CORDIS-Standorte, bei denen schon der NUTS-Code falsch ist — die allgemeine Regel
@@ -130,26 +141,93 @@ AT_COUNTRY_CENTROID = (47.20003, 13.19996)
 # Manuelle Vorgaben je Projekt-ID (Stand 2026-10-13, wie in der Präsentation)
 NAME_OVERRIDES = {"101104368": "AMooRe"}
 
-# Natürliche Personen (meist Einzelunternehmen) übernimmt der Explorer so, wie CORDIS sie
+# Ein CORDIS-Name gilt erst ab dieser Länge als "Mutter" einer Untereinheit ("TECHNISCHE UNIVERSITAT WIEN"
+# für "… Institut für …") — kurze Namen wie "AIT" würden zu vieles treffen. Gleich wie beim Bau der Rechercheliste.
+PARENT_NAME_MIN = 12
+
+# Bedeutung des Projektbetrags für EU-Projekte — gleiche Bezeichnung wie budget_semantics im Export
+EU_BUDGET_KIND = "eu_funding_to_austrian_participants"
+
+# Natürliche Personen (meist Einzelunternehmen) übernimmt der Explorer so, wie die Förderstelle sie
 # veröffentlicht — mit Namen (Entscheidung 2026-10-22). Für manche unterdrückt CORDIS die Adresse
 # (kein Ort, Punkt im Landesmittelpunkt); die bekommen keinen Punkt auf der Karte (geo_source "none").
 
 COORD_DECIMALS = 5     # ~1 m — genauer sind die Quellen nicht
 FUNDING_DECIMALS = 2   # Cent
 
+# Felder, in denen der ursprüngliche Standort erhalten bleibt, wenn ihn eine Adresse ersetzt (E13)
+SOURCE_FIELDS = ("source_lat", "source_lng", "source_geo", "source_bundesland")
+
 
 # ── Einlesen ───────────────────────────────────────────────────────────────────
 
-def load_source_xlsx_path():
-    """Read SOURCE_XLSX from .env and fail clearly if it is missing."""
+def load_export_dir():
+    """Read EXPORT_DIR from .env and fail clearly if it is missing."""
     load_dotenv(ENV_FILE)
-    value = os.environ.get("SOURCE_XLSX")
+    value = os.environ.get("EXPORT_DIR")
     if not value:
-        raise SystemExit(f"SOURCE_XLSX fehlt — .env.example nach {ENV_FILE.name} kopieren und Pfad eintragen.")
+        raise SystemExit(f"EXPORT_DIR fehlt — .env.example nach {ENV_FILE.name} kopieren und Pfad eintragen.")
     path = Path(value)
-    if not path.exists():
-        raise SystemExit(f"SOURCE_XLSX nicht gefunden: {path}")
+    for name in ("projects.jsonl", "participations.jsonl", "meta.json"):
+        if not (path / name).exists():
+            raise SystemExit(f"{name} fehlt in EXPORT_DIR: {path}")
     return path
+
+
+def read_jsonl(path):
+    """Read a JSON Lines file into a list of dicts."""
+    with open(path, encoding="utf-8") as f:
+        return [json.loads(line) for line in f if line.strip()]
+
+
+def project_year(project):
+    """Year that decides the time filter: start year, else end year, else None."""
+    return project["start_year"] or project["end_year"]
+
+
+def in_time_window(project):
+    """True if the export project starts in MIN_START_YEAR or later."""
+    year = project_year(project)
+    return year is not None and year >= MIN_START_YEAR
+
+
+def load_export(export_dir):
+    """Load and sanity-check the database export; prints shape and null counts of the key fields."""
+    projects = read_jsonl(export_dir / "projects.jsonl")
+    participations = read_jsonl(export_dir / "participations.jsonl")
+    meta = json.loads((export_dir / "meta.json").read_text(encoding="utf-8"))
+    print(f"Export Lauf {meta['run']} ({meta['run_date']}): {len(projects)} Projekte, {len(participations)} Beteiligungen")
+    print("  Projekte je Quelle:", dict(Counter(p["source"] for p in projects)))
+    for label, rows, fields in (("Projekte", projects, ("acronym", "title", "url", "start_year", "budget_eur")),
+                                ("Beteiligungen", participations, ("org_name", "gkz", "bundesland_from_gkz", "city"))):
+        print(f"  {label}, leere Felder:", {f: sum(r[f] in (None, "") for r in rows) for f in fields})
+
+    if meta.get("projects") != len(projects) or meta.get("participations") != len(participations):
+        raise SystemExit("Export unvollständig: Zeilenzahl weicht von meta.json ab")
+    unknown = {p["source"] for p in projects} - set(EXPORT_SOURCES)
+    if unknown:
+        raise SystemExit(f"Unbekannte Quellen im Export: {unknown}")
+    ids = Counter(p["project_id"] for p in projects)
+    if max(ids.values()) > 1:
+        raise SystemExit(f"Doppelte Projekt-IDs im Export: {[k for k, c in ids.items() if c > 1][:5]}")
+    bad_missions = {p["mission"] for p in projects} - {"waters", *MISSIONS}
+    if bad_missions:
+        raise SystemExit(f"Unbekannte Missionen im Export: {bad_missions}")
+    if any(p["label_status"] != "positive" for p in projects):
+        raise SystemExit("Export enthält Projekte ohne positives Label")
+
+    parts_by_project = defaultdict(list)
+    for x in participations:
+        if x["project_id"] not in ids:
+            raise SystemExit(f"Beteiligung ohne Projekt im Export: {x['project_id']}")
+        parts_by_project[x["project_id"]].append(x)
+
+    kept = [p for p in projects if in_time_window(p)]
+    dropped = Counter((p["source"], "ohne Jahr" if project_year(p) is None else f"vor {MIN_START_YEAR}")
+                      for p in projects if not in_time_window(p))
+    print(f"Zeitfilter ab {MIN_START_YEAR}: {len(kept)} von {len(projects)} Projekten bleiben; weggelassen: {dict(dropped)}")
+    kept_ids = {p["project_id"] for p in kept}
+    return kept, {pid: rows for pid, rows in parts_by_project.items() if pid in kept_ids}, meta
 
 
 def read_cordis_csv(path, repair_objective):
@@ -195,6 +273,26 @@ def load_city_coords():
     return table
 
 
+def load_municipality_centres():
+    """Load gkz -> (lat, lng) for every municipality that geocode_municipalities.py could place."""
+    if not MUNICIPALITY_CENTRES_FILE.exists():
+        raise SystemExit("build_inputs/municipality_centres.json fehlt — geocode_municipalities.py ausführen")
+    data = json.loads(MUNICIPALITY_CENTRES_FILE.read_text(encoding="utf-8"))
+    return {gkz: (r["lat"], r["lng"]) for gkz, r in data.items() if r["lat"] is not None}
+
+
+def load_org_addresses():
+    """Index the researched addresses by (normalised name, gkz) for every name the organisation goes by."""
+    if not ORG_ADDRESSES_FILE.exists():
+        print("Hinweis: build_inputs/org_addresses.json fehlt — Organisationen bleiben am Ortsmittelpunkt")
+        return {}
+    index = {}
+    for record in json.loads(ORG_ADDRESSES_FILE.read_text(encoding="utf-8"))["addresses"]:
+        for name in record["names"]:
+            index[(normalise_name(name), record["gkz"])] = record
+    return index
+
+
 # ── Hilfsfunktionen ────────────────────────────────────────────────────────────
 
 def normalise_name(name):
@@ -228,18 +326,6 @@ def display_city(city):
     city = (city or "").strip()
     city = city.title() if city.isupper() else city
     return CITY_ALIASES.get(city, city)
-
-
-def iso_date(value):
-    """Return an ISO date string, a bare year, or '' for empty values."""
-    if value is None or (isinstance(value, float) and pd.isna(value)) or value == "":
-        return ""
-    if isinstance(value, (datetime.date, datetime.datetime, pd.Timestamp)):
-        return value.strftime("%Y-%m-%d")
-    text = str(value).strip()
-    if re.fullmatch(r"\d{4}(\.0)?", text):
-        return text[:4]
-    return text[:10]
 
 
 def clean_text(value):
@@ -277,43 +363,51 @@ def city_coords_for(city, bundesland, city_table):
     return candidates[0] if len(candidates) == 1 else None
 
 
-def corrected_bundesland(city, bundesland):
-    """Apply the known Bundesland corrections of the workbook."""
-    return BUNDESLAND_CORRECTIONS.get((city, bundesland), bundesland)
-
-
 def mission_key(value):
     """Normalise the mission key ('waters' -> 'water')."""
     value = str(value).strip()
     return MISSION_ALIASES.get(value, value)
 
 
+def year_text(value):
+    """Export years are integers or null; the explorer stores '2024' or ''."""
+    return str(value) if value else ""
+
+
+def empty_participation(project_id, name, role):
+    """A participation record with every output field present and no location yet."""
+    return {
+        "project_id": project_id, "org_id": None, "name": name, "short_name": None, "role": role,
+        "city": "", "bundesland": None, "lat": None, "lng": None, "geo_source": "none",
+        "funding_eur": None, "funding_status": "unknown", "ended": False, "cordis_listed": False,
+        **{field: None for field in SOURCE_FIELDS},
+    }
+
+
 # ── EU-Projekte (CORDIS) ───────────────────────────────────────────────────────
 
-def match_curated_row(curated, at_orgs):
-    """Find the CORDIS row of the curated organisation: by name, then by identical amount. Returns (index, how)."""
-    key = normalise_name(curated["organisation"])
-    by_name = at_orgs[at_orgs["name"].map(normalise_name) == key]
-    if len(by_name) == 1:
-        return by_name.index[0], "name"
-    amount = to_amount(curated["foerderung_eur"])
-    if amount is not None:
-        by_amount = at_orgs[at_orgs["ecContribution"].map(to_amount) == amount]
-        if len(by_amount) == 1:
-            return by_amount.index[0], "amount"
-    return None, None
+def fallback_point(city, bundesland, export_row, city_table, centres):
+    """
+    Point for a CORDIS organisation without usable coordinates: the municipality centre of the matching
+    export row (same Bundesland), else the city table. Returns (coords, geo_source) or (None, None).
+    """
+    if export_row and export_row["gkz"] in centres and export_row["bundesland_from_gkz"] == bundesland:
+        return centres[export_row["gkz"]], "municipality"
+    coords = city_coords_for(city, bundesland, city_table) if bundesland else None
+    return (coords, "city") if coords else (None, None)
 
 
-def build_eu_projects(curated_eu, orgs, cordis_projects, city_table, polygons, report, missing_coords):
-    """Build project, participation and abstract records for all curated EU projects."""
+def build_eu_projects(export_projects, export_parts, orgs, cordis_projects, city_table, centres, polygons,
+                      report, missing_coords):
+    """Build project, participation and abstract records for the EU projects of the export."""
     projects, participations, abstracts = [], [], {}
     orgs_by_project = {pid: grp for pid, grp in orgs.groupby("projectID")}
     cordis_by_id = cordis_projects.drop_duplicates("id").set_index("id")
 
-    for _, cur in curated_eu.iterrows():
-        pid = cur["id"]
+    for ep in export_projects:
+        pid = ep["project_id"]
         if pid not in cordis_by_id.index or pid not in orgs_by_project:
-            raise SystemExit(f"EU-Projekt {pid} ({cur['name']}) fehlt in den CORDIS-Exporten — ./fetch_sources.sh ausführen?")
+            raise SystemExit(f"EU-Projekt {pid} ({ep['acronym']}) fehlt in den CORDIS-Exporten — ./fetch_sources.sh ausführen?")
         cp = cordis_by_id.loc[pid]
         all_orgs = orgs_by_project[pid]
         coordinators = all_orgs[all_orgs["role"] == "coordinator"]
@@ -321,61 +415,63 @@ def build_eu_projects(curated_eu, orgs, cordis_projects, city_table, polygons, r
             raise SystemExit(f"EU-Projekt {pid}: {len(coordinators)} Koordinatoren in CORDIS statt genau einem")
         coord = coordinators.iloc[0]
         at_orgs = all_orgs[all_orgs["country"] == "AT"]
+        # CORDIS führt verbundene Dritte einmal je Partner, mit dem sie verbunden sind (z. B. RESOLVE) —
+        # auf der Karte zählt die Organisation einmal, mit ihrer wichtigsten Rolle.
+        at_orgs = (at_orgs.assign(_rank=at_orgs["role"].map(lambda r: ROLE_ORDER.get(r, 5)))
+                   .sort_values("_rank", kind="stable").drop_duplicates("organisationID"))
+        if len(at_orgs) < (all_orgs["country"] == "AT").sum():
+            report["cordis_duplicates"].append((pid, ep["acronym"], int((all_orgs["country"] == "AT").sum()), len(at_orgs)))
 
-        curated_idx, how = match_curated_row(cur, at_orgs)
-        if curated_idx is None:
-            report["curated_not_in_cordis"].append((pid, cur["name"], clean_text(cur["organisation"]), cur["foerderung_eur"]))
-        else:
-            row = at_orgs.loc[curated_idx]
-            if how == "amount":
-                # Umbenennung, andere Schreibweise oder im Workbook anonymisierte Person
-                report["curated_renamed"].append((pid, cur["name"], clean_text(cur["organisation"]), row["name"]))
-            cordis_amount, curated_amount = to_amount(row["ecContribution"]), to_amount(cur["foerderung_eur"])
-            if cordis_amount != curated_amount:
-                report["amount_differs"].append((pid, cur["name"], row["name"], curated_amount, cordis_amount))
-            curated_role = CURATED_ROLES.get(cur["Pariticpant Type"])
-            if curated_role and curated_role != row["role"]:
-                report["role_differs"].append((pid, cur["name"], row["name"], cur["Pariticpant Type"], row["role"]))
+        # Export-Zeilen dienen hier nur als Gemeinde-Angabe für CORDIS-Organisationen ohne Ort
+        export_by_name = {}
+        for row in export_parts.get(pid, []):
+            for name in (row["org_name_raw"], row["org_name"]):
+                if name:
+                    export_by_name.setdefault(normalise_name(name), row)
+        export_orgs = {row["org_canonical_id"] for row in export_parts.get(pid, [])}
+        if len(export_orgs) != at_orgs["organisationID"].nunique():
+            report["export_vs_cordis"].append((pid, ep["acronym"], len(export_orgs), at_orgs["organisationID"].nunique()))
 
-        for idx, org in at_orgs.iterrows():
+        budget = 0.0
+        for _, org in at_orgs.iterrows():
             bundesland = bundesland_from_nuts(org["nutsCode"])
             city = display_city(org["city"])
-            if not city and idx == curated_idx:
-                # CORDIS ohne Ort (unterdrückte Adresse) — der Ort aus dem Workbook ist dann die beste Angabe.
-                city = CITY_ALIASES.get(cur["city"], cur["city"])
-                bundesland = bundesland or corrected_bundesland(cur["city"], cur["bundesland"])
+            export_row = export_by_name.get(normalise_name(org["name"]))
+            if not city and export_row and export_row["gkz"]:
+                # CORDIS ohne Ort (unterdrückte Adresse) — die Gemeinde aus dem Export ist dann die beste Angabe.
+                city = export_row["city"] or export_row["gemeinde"]
+                bundesland = bundesland or export_row["bundesland_from_gkz"]
             coords, geo_source = parse_geolocation(org["geolocation"]), "cordis"
             if org["organisationID"] in ORG_GEO_CORRECTIONS:
                 fix = ORG_GEO_CORRECTIONS[org["organisationID"]]
                 city, bundesland = fix["city"], fix["bundesland"]
                 if fix["coords"] is not None:
                     coords, geo_source = fix["coords"], "city"
-                report["geo_corrected"].append((pid, cur["name"], org["name"], city, bundesland))
+                report["geo_corrected"].append((pid, ep["acronym"], org["name"], city, bundesland))
             elif coords is None and not city:
                 # CORDIS veröffentlicht weder Punkt noch Ort (so bei manchen Einzelunternehmen) — kein Punkt.
                 geo_source = "none"
-                report["unlocatable"].append((pid, cur["name"], org["name"], org["role"]))
+                report["unlocatable"].append((pid, ep["acronym"], org["name"], org["role"]))
             elif coords is None:
-                coords, geo_source = city_coords_for(city, bundesland, city_table) if bundesland else None, "city"
+                coords, geo_source = fallback_point(city, bundesland, export_row, city_table, centres)
             elif bundesland and bundesland_at(coords[0], coords[1], polygons) != bundesland:
                 # CORDIS hat die Adresse im falschen Ort gefunden (z. B. "Wien…" in Wiener Neustadt).
-                report["coords_replaced"].append((pid, cur["name"], org["name"], coords,
+                report["coords_replaced"].append((pid, ep["acronym"], org["name"], coords,
                                                   bundesland_at(coords[0], coords[1], polygons), bundesland))
-                coords, geo_source = city_coords_for(city, bundesland, city_table), "city"
+                coords, geo_source = fallback_point(city, bundesland, export_row, city_table, centres)
             if coords is None and geo_source != "none":
-                missing_coords.append((pid, cur["name"], org["name"], city, bundesland))
+                missing_coords.append((pid, ep["acronym"], org["name"], city, bundesland))
                 continue
             if bundesland is None and coords is not None:
                 bundesland = bundesland_at(coords[0], coords[1], polygons)
-                report["bundesland_from_point"].append((pid, cur["name"], org["name"], org["nutsCode"], bundesland))
+                report["bundesland_from_point"].append((pid, ep["acronym"], org["name"], org["nutsCode"], bundesland))
 
             funding_eur, funding_status = eu_funding(org["role"], org["ecContribution"])
+            budget += funding_eur or 0.0
             participations.append({
-                "project_id": pid,
+                **empty_participation(pid, clean_text(org["name"]), org["role"]),
                 "org_id": org["organisationID"],
-                "name": clean_text(org["name"]),
                 "short_name": clean_text(org["shortName"]) or None,
-                "role": org["role"],
                 "city": city,
                 "bundesland": bundesland,
                 "lat": coords[0] if coords else None,
@@ -387,14 +483,11 @@ def build_eu_projects(curated_eu, orgs, cordis_projects, city_table, polygons, r
                 "cordis_listed": True,
             })
 
-        if curated_idx is None:
-            participations.append(curated_only_participation(cur, city_table))
-
         projects.append({
             "id": pid,
-            "acronym": NAME_OVERRIDES.get(pid, clean_text(cur["name"])),
+            "acronym": NAME_OVERRIDES.get(pid, clean_text(ep["acronym"]) or clean_text(cp["acronym"])),
             "title": clean_text(cp["title"]),
-            "mission": mission_key(cur["mission"]),
+            "mission": mission_key(ep["mission"]),
             "source": "eu_fp",
             "programme": cp["programme_label"],
             "start": cp["startDate"][:10],
@@ -402,38 +495,19 @@ def build_eu_projects(curated_eu, orgs, cordis_projects, city_table, polygons, r
             "link": f"https://cordis.europa.eu/project/id/{pid}",
             "coordinator": {"name": clean_text(coord["name"]), "country": coord["country"]},
             "partners_complete": True,
+            "budget_eur": round(budget, FUNDING_DECIMALS),
+            "budget_kind": EU_BUDGET_KIND,
         })
-        abstracts[pid] = {"lang": "en", "text": clean_text(cp["objective"])}
+        objective = clean_text(cp["objective"]) or clean_text(ep["abstract_en"])
+        if objective:
+            abstracts[pid] = {"lang": "en", "text": objective}
+        else:
+            report["missing_abstract"].append((pid, ep["acronym"]))
 
     return projects, participations, abstracts
 
 
-def curated_only_participation(cur, city_table):
-    """Participation for a curated EU organisation that CORDIS no longer lists — kept, but flagged."""
-    city = CITY_ALIASES.get(cur["city"], cur["city"])
-    bundesland = corrected_bundesland(cur["city"], cur["bundesland"])
-    coords = city_coords_for(city, bundesland, city_table)
-    if coords is None:
-        raise SystemExit(f"Keine Ortskoordinaten für {city} ({bundesland}) — build_inputs/city_coords.csv ergänzen")
-    return {
-        "project_id": cur["id"],
-        "org_id": None,
-        "name": clean_text(cur["organisation"]),
-        "short_name": None,
-        "role": CURATED_ROLES.get(cur["Pariticpant Type"]),
-        "city": city,
-        "bundesland": bundesland,
-        "lat": coords[0],
-        "lng": coords[1],
-        "geo_source": "city",
-        "funding_eur": None,
-        "funding_status": "unknown",
-        "ended": False,
-        "cordis_listed": False,
-    }
-
-
-# ── FFG, LIFE, Sonstige (nur die kuratierte Zeile) ─────────────────────────────
+# ── Alle anderen Quellen (Datenbank-Export) ────────────────────────────────────
 
 def build_org_index(orgs):
     """Index all Austrian CORDIS organisations by normalised name -> (org_id, most common coordinates, short name)."""
@@ -441,6 +515,8 @@ def build_org_index(orgs):
     index = {}
     for key, grp in at.groupby(at["name"].map(normalise_name)):
         coords = Counter(parse_geolocation(g) for g in grp["geolocation"]).most_common(1)[0][0]
+        if coords is None:
+            continue   # nur der Landesmittelpunkt — kein Standort
         org_id = grp["organisationID"].mode().iloc[0]
         short_names = grp["shortName"][grp["shortName"] != ""]
         short_name = clean_text(short_names.mode().iloc[0]) if len(short_names) else None
@@ -448,101 +524,222 @@ def build_org_index(orgs):
     return index
 
 
-def build_other_projects(curated_other, org_index, city_table, polygons, report, missing_coords):
-    """Build records for FFG, LIFE and other projects from their single curated row."""
+def build_parent_index(org_index):
+    """Long CORDIS name keys grouped by their first PARENT_NAME_MIN characters, longest first."""
+    index = defaultdict(list)
+    for key in sorted((k for k in org_index if len(k) >= PARENT_NAME_MIN), key=len, reverse=True):
+        index[key[:PARENT_NAME_MIN]].append(key)
+    return index
+
+
+def parent_point(key, org_index, geocodes):
+    """Best point of a CORDIS organisation: its geocoded address if there is one, else its CORDIS point."""
+    org_id, coords, _ = org_index[key]
+    record = geocodes.get(org_id) or {}
+    return (record["lat"], record["lng"]) if record.get("lat") is not None else coords
+
+
+def names_by_organisation(export_parts):
+    """Every name an organisation goes by in the export (canonical and as written by each source)."""
+    names = defaultdict(set)
+    for rows in export_parts.values():
+        for row in rows:
+            names[row["org_canonical_id"]].update(n for n in (row["org_name"], row["org_name_raw"]) if n)
+    return names
+
+
+def one_row_per_org(rows):
+    """
+    The export lists one row per organisation *row* of the source; institutes merged into one entity
+    therefore appear twice. Keep one row per organisation, the coordinator row first.
+    """
+    best = {}
+    for row in rows:
+        key = row["org_canonical_id"]
+        if key not in best or (row["role"] == "coordinator" and best[key]["role"] != "coordinator"):
+            best[key] = row
+    return list(best.values())
+
+
+def export_coordinator(ep, parts):
+    """Coordinator object for the project card: from the export's list, or the single FFG applicant."""
+    names = [clean_text(c["name"]) for c in ep["coordinators"] if c.get("name")]
+    if names:
+        countries = {c.get("country") for c in ep["coordinators"]}
+        country = COUNTRY_CODES.get(countries.pop()) if len(countries) == 1 else None
+        return {"name": "; ".join(names), "country": country}
+    leads = [p for p in parts if p["role"] == "sole_applicant"]
+    return {"name": leads[0]["name"], "country": "AT"} if leads else None
+
+
+def place_export_row(part, row, names, lookups, polygons, report):
+    """Set the location of one export participation (see the order in the module docstring)."""
+    org_index, parent_index, geocodes, centres, addresses = lookups
+    gkz, bundesland = row["gkz"], row["bundesland_from_gkz"]
+    part["city"] = row["city"] or row["gemeinde"] or ""
+    part["bundesland"] = bundesland
+    if not bundesland:
+        # Ohne Gemeinde (WWTF veröffentlicht keine Standorte; FWF-Forschungsstätten im Ausland) — nur Karte.
+        report["no_municipality"].append((part["project_id"], part["name"], part["city"] or "–"))
+        return
+    keys = sorted({normalise_name(n) for n in names})
+    part["_names"] = sorted(names)   # für apply_address_geocodes; wird vor dem Schreiben entfernt
+
+    match = next((org_index[k] for k in keys if k in org_index), None)
+    if match and bundesland_at(match[1][0], match[1][1], polygons) == bundesland:
+        part["org_id"], part["short_name"] = match[0], match[2]
+        part["lat"], part["lng"], part["geo_source"] = match[1][0], match[1][1], "org_match"
+        return
+    if match:
+        report["name_match_other_bundesland"].append((part["project_id"], part["name"], bundesland,
+                                                      bundesland_at(match[1][0], match[1][1], polygons)))
+
+    # Untereinheit einer CORDIS-Organisation ("TU Wien Institut für …") -> Standort der Mutter.
+    # Keine org_id: Institut und Universität dürfen nebeneinander im selben Projekt stehen.
+    parent = next((c for k in keys for c in parent_index.get(k[:PARENT_NAME_MIN], ()) if k != c and k.startswith(c)), None)
+    if parent:
+        point = parent_point(parent, org_index, geocodes)
+        if bundesland_at(point[0], point[1], polygons) == bundesland:
+            part["lat"], part["lng"], part["geo_source"] = point[0], point[1], "org_match"
+            report["parent_match"].append((part["project_id"], part["name"], parent))
+            return
+
+    if gkz not in centres:
+        report["no_centre"].append((part["project_id"], part["name"], gkz, row["gemeinde"]))
+        return
+    part["lat"], part["lng"] = centres[gkz]
+    part["geo_source"] = "municipality"
+
+    address = next((addresses[(k, gkz)] for k in keys if (k, gkz) in addresses), None)
+    if address is None:
+        return
+    target = address.get("bundesland") or bundesland
+    if bundesland_at(address["lat"], address["lng"], polygons) != target:
+        report["address_rejected"].append((part["project_id"], part["name"], address["address"], target))
+        return
+    part["source_lat"], part["source_lng"], part["source_geo"] = part["lat"], part["lng"], "municipality"
+    part["lat"], part["lng"], part["geo_source"] = address["lat"], address["lng"], "address"
+    if target != bundesland:
+        # Adresse bestätigt ein anderes Bundesland als die Gemeindekennziffer (vom Nutzer entschieden)
+        part["source_bundesland"], part["bundesland"] = bundesland, target
+        report["bundesland_corrected"].append((part["project_id"], part["name"], bundesland, target))
+    if address.get("city"):
+        part["city"] = address["city"]
+    report["research_address"].append((part["project_id"], part["name"], address["address"]))
+
+
+def build_export_projects(export_projects, export_parts, lookups, polygons, report):
+    """Build records for all non-EU sources straight from the export."""
     projects, participations, abstracts = [], [], {}
-    for _, cur in curated_other.iterrows():
-        pid = cur["id"]
-        source = SOURCE_KEYS[cur["Source"]]
-        role = CURATED_ROLES.get(cur["Pariticpant Type"])
-        city = CITY_ALIASES.get(cur["city"], cur["city"])
-        bundesland = corrected_bundesland(cur["city"], cur["bundesland"])
-        org_name = clean_text(cur["organisation"])
+    org_names = names_by_organisation(export_parts)
+    for ep in export_projects:
+        pid = ep["project_id"]
+        source = EXPORT_SOURCES[ep["source"]]
+        rows = one_row_per_org(export_parts.get(pid, []))
+        if len(rows) != len(export_parts.get(pid, [])):
+            report["merged_rows"].append((pid, ep["acronym"] or ep["title"][:40], len(export_parts[pid]), len(rows)))
+        # FFG führt Einzelantragsteller als "participant" ohne Koordination
+        sole = source == "ffg" and len(rows) == 1 and rows[0]["role"] != "coordinator"
 
-        match = org_index.get(normalise_name(org_name))
-        if match and bundesland_at(match[1][0], match[1][1], polygons) != bundesland:
-            # Gleicher Name, aber CORDIS-Punkt im falschen Bundesland — Ortskoordinaten sind sicherer.
-            report["coords_replaced"].append((pid, cur["name"], org_name, match[1],
-                                              bundesland_at(match[1][0], match[1][1], polygons), bundesland))
-            match = None
-        if match:
-            org_id, coords, short_name = match
-            geo_source = "org_match"
-        else:
-            org_id, coords, short_name = None, city_coords_for(city, bundesland, city_table), None
-            geo_source = "city"
-            if coords is None:
-                missing_coords.append((pid, cur["name"], org_name, city, bundesland))
-                continue  # main() bricht ab, sobald missing_coords nicht leer ist
+        parts = []
+        for row in rows:
+            role = "sole_applicant" if sole else row["role"]
+            part = empty_participation(pid, clean_text(row["org_name"]), role)
+            part["funding_status"] = "not_public" if source == "ffg" else "project_level"
+            place_export_row(part, row, org_names[row["org_canonical_id"]], lookups, polygons, report)
+            parts.append(part)
+        if not parts:
+            report["no_participants"].append((pid, ep["acronym"] or ep["title"][:40], source))
+        participations += parts
 
-        if source == "ffg":
-            funding_eur, funding_status = None, "not_public"
-        elif source == "life":
-            funding_eur = to_amount(cur["foerderung_eur"])
-            funding_status = "amount" if funding_eur is not None else "unknown"
-        else:
-            funding_eur, funding_status = None, "unknown"
-
-        participations.append({
-            "project_id": pid,
-            "org_id": org_id,
-            "name": org_name,
-            "short_name": short_name,
-            "role": role,
-            "city": city,
-            "bundesland": bundesland,
-            "lat": coords[0],
-            "lng": coords[1],
-            "geo_source": geo_source,
-            "funding_eur": funding_eur,
-            "funding_status": funding_status,
-            "ended": False,
-            "cordis_listed": False,
-        })
+        title = clean_text(ep["title"])
         projects.append({
             "id": pid,
-            "acronym": NAME_OVERRIDES.get(pid, clean_text(cur["name"])),
-            "title": clean_text(cur["long title"]) or clean_text(cur["name"]),
-            "mission": mission_key(cur["mission"]),
+            "acronym": NAME_OVERRIDES.get(pid, clean_text(ep["acronym"]) or title),
+            "title": title,
+            "mission": mission_key(ep["mission"]),
             "source": source,
-            "programme": clean_text(cur["Program"]) or ("LIFE" if source == "life" else ""),
-            "start": iso_date(cur["Project Start Date"]),
-            "end": iso_date(cur["Project End Date"]),
-            "link": clean_text(cur["link"]),
-            "coordinator": {"name": org_name, "country": "AT"} if role in LEAD_ROLES else None,
-            "partners_complete": False,
+            "programme": clean_text(ep["programme"]),
+            "start": year_text(ep["start_year"]),
+            "end": year_text(ep["end_year"]),
+            "link": clean_text(ep["url"]),
+            "coordinator": export_coordinator(ep, parts),
+            "partners_complete": True,
+            "budget_eur": ep["budget_eur"],
+            "budget_kind": None if ep["budget_semantics"] == "not_public" else ep["budget_semantics"],
         })
-        text_de, text_en = clean_text(cur["Abstract DE"]), clean_text(cur["Abstract EN"])
+        text_de, text_en = clean_text(ep["abstract_de"]), clean_text(ep["abstract_en"])
         if text_de or text_en:
             abstracts[pid] = {"lang": "de" if text_de else "en", "text": text_de or text_en}
         else:
-            report["missing_abstract"].append((pid, cur["name"]))
+            report["missing_abstract"].append((pid, ep["acronym"] or title[:40]))
     return projects, participations, abstracts
 
 
-# Felder, in denen der ursprüngliche Standort erhalten bleibt, wenn ihn die Adresse ersetzt
-SOURCE_FIELDS = ("source_lat", "source_lng", "source_geo", "source_bundesland")
+# ── Von Hand gepflegte Projekte ────────────────────────────────────────────────
 
+def build_manual_projects(org_index, city_table, polygons, report, missing_coords):
+    """Projects without a database entry (build_inputs/manual_projects.json), placed like before E15."""
+    data = json.loads(MANUAL_PROJECTS_FILE.read_text(encoding="utf-8"))
+    projects, participations, abstracts = [], [], {}
+    for entry in data["projects"]:
+        project = {**entry["project"], "source": MANUAL_SOURCE, "budget_eur": None, "budget_kind": None}
+        pid = project["id"]
+        for given in entry["participations"]:
+            part = empty_participation(pid, given["name"], given["role"])
+            part.update(short_name=given["short_name"], city=given["city"], bundesland=given["bundesland"])
+            match = org_index.get(normalise_name(given["name"]))
+            if match and bundesland_at(match[1][0], match[1][1], polygons) == given["bundesland"]:
+                part["org_id"], part["short_name"] = match[0], part["short_name"] or match[2]
+                (part["lat"], part["lng"]), part["geo_source"] = match[1], "org_match"
+            else:
+                coords = city_coords_for(given["city"], given["bundesland"], city_table)
+                if coords is None:
+                    missing_coords.append((pid, project["acronym"], given["name"], given["city"], given["bundesland"]))
+                    continue
+                (part["lat"], part["lng"]), part["geo_source"] = coords, "city"
+            participations.append(part)
+        projects.append(project)
+        if entry.get("abstract"):
+            abstracts[pid] = entry["abstract"]
+        else:
+            report["missing_abstract"].append((pid, project["acronym"]))
+    return projects, participations, abstracts
+
+
+# ── Adressen aus geocode_orgs.py ───────────────────────────────────────────────
 
 def apply_address_geocodes(participations, polygons, report):
     """
     Replace city-level dots with the geocoded address of their organisation, where one was found.
     The original point is kept in source_lat/source_lng/source_geo (and source_bundesland if corrected).
     """
-    for p in participations:
-        for field in SOURCE_FIELDS:
-            p.setdefault(field, None)
     if not ORG_GEOCODES_FILE.exists():
         print("Hinweis: build_inputs/org_geocodes.json fehlt — Punkte auf Ortsebene bleiben (geocode_orgs.py ausführen)")
         return
     cache = json.loads(ORG_GEOCODES_FILE.read_text(encoding="utf-8"))
+    # Dieselbe Organisation kann im Cache unter anderer Schreibweise stehen ("IBO …" im Workbook, "Ibo …" im Export)
+    by_name = {}
+    for record in cache.values():
+        if record.get("lat") is not None:
+            by_name.setdefault(normalise_name(record["name"]), record)
     for p in city_level_participations(participations):
+        if p["geo_source"] == "address":
+            continue   # schon eine geprüfte Adresse — der ursprüngliche Punkt steht bereits in source_*
         record = cache.get(org_key(p))
+        if not record or record.get("lat") is None:
+            record = next((by_name[k] for k in map(normalise_name, p.get("_names", [p["name"]])) if k in by_name), record)
         if not record or record.get("lat") is None:
             report["still_city_level"].append((p["project_id"], p["name"], p["city"],
                                                (record or {}).get("reason", "nicht abgefragt")))
             continue
         corrected = record.get("bundesland_corrected")
+        if corrected == p["bundesland"]:
+            corrected = None   # stimmt schon — nichts zu korrigieren
+        if corrected and "_names" in p:
+            # Export-Organisation: das Bundesland der Gemeindekennziffer gilt; eine Cache-Korrektur nicht übernehmen
+            report["still_city_level"].append((p["project_id"], p["name"], p["city"], f"Adresse in {corrected}, Gemeinde in {p['bundesland']}"))
+            continue
         if corrected and bundesland_at(record["lat"], record["lng"], polygons) == corrected:
             # Adresse samt Postleitzahl bestätigt ein anderes Bundesland als angegeben (siehe geocode_orgs.py)
             report["bundesland_corrected"].append((p["project_id"], p["name"], p["bundesland"], corrected))
@@ -567,34 +764,43 @@ def write_json_lines(path, records):
         f.write("\n]\n")
 
 
+REPORT_SECTIONS = [
+    ("export_vs_cordis", "EU-Projekt: Zahl der österreichischen Organisationen Export ≠ CORDIS (Explorer zeigt CORDIS)",
+     ["Projekt-ID", "Projekt", "Export", "CORDIS"]),
+    ("cordis_duplicates", "CORDIS nennt dieselbe Organisation mehrfach im Projekt — einmal übernommen",
+     ["Projekt-ID", "Projekt", "Zeilen", "Organisationen"]),
+    ("unlocatable", "Ohne Punkt — CORDIS veröffentlicht weder Koordinaten noch Ort",
+     ["Projekt-ID", "Projekt", "Organisation", "Rolle"]),
+    ("bundesland_from_point", "Bundesland aus Koordinaten bestimmt (kein NUTS-Code)",
+     ["Projekt-ID", "Projekt", "Organisation", "NUTS", "Bundesland"]),
+    ("coords_replaced", "CORDIS-Punkt im falschen Bundesland — durch Ortskoordinaten ersetzt",
+     ["Projekt-ID", "Projekt", "Organisation", "CORDIS-Punkt", "liegt in", "angegeben"]),
+    ("geo_corrected", "Von Hand korrigierte Standorte (ORG_GEO_CORRECTIONS)",
+     ["Projekt-ID", "Projekt", "Organisation", "Ort", "Bundesland"]),
+    ("merged_rows", "Export: mehrere Zeilen derselben Organisation zusammengefasst",
+     ["Projekt-ID", "Projekt", "Zeilen", "Organisationen"]),
+    ("no_participants", "Projekt ohne Beteiligte im Export", ["Projekt-ID", "Projekt", "Quelle"]),
+    ("no_municipality", "Ohne Gemeinde — nur auf der Projektkarte", ["Projekt-ID", "Organisation", "Ort laut Quelle"]),
+    ("name_match_other_bundesland", "Gleichnamige CORDIS-Organisation in anderem Bundesland — nicht übernommen",
+     ["Projekt-ID", "Organisation", "Bundesland (Gemeinde)", "CORDIS-Punkt liegt in"]),
+    ("no_centre", "Gemeinde ohne Ortsmittelpunkt — kein Punkt", ["Projekt-ID", "Organisation", "gkz", "Gemeinde"]),
+    ("parent_match", "Untereinheit am Standort der CORDIS-Mutterorganisation", ["Projekt-ID", "Organisation", "Mutter (Schlüssel)"]),
+    ("research_address", "Recherchierte Adresse übernommen", ["Projekt-ID", "Organisation", "Adresse"]),
+    ("address_rejected", "Recherchierte Adresse liegt nicht im Bundesland — nicht übernommen",
+     ["Projekt-ID", "Organisation", "Adresse", "Bundesland"]),
+    ("address_geocoded", "Punkt von Ortsebene auf Adresse verbessert (geocode_orgs.py)",
+     ["Projekt-ID", "Organisation", "Adresse"]),
+    ("still_city_level", "Weiterhin nur Orts- oder Gemeindeebene", ["Projekt-ID", "Organisation", "Ort", "Grund"]),
+    ("bundesland_corrected", "Bundesland laut Adresse korrigiert", ["Projekt-ID", "Organisation", "vorher", "nachher"]),
+    ("missing_abstract", "Ohne Kurzbeschreibung", ["Projekt-ID", "Projekt"]),
+]
+
+
 def write_report(path, report, counts):
     """Write the local build report as Markdown (contains internal comparisons, stays out of git)."""
-    sections = [
-        ("curated_not_in_cordis", "Kuratierte Organisation in CORDIS nicht (mehr) gelistet — behalten, cordis_listed=false",
-         ["Projekt-ID", "Projekt", "Organisation (Workbook)", "Betrag (Workbook)"]),
-        ("curated_renamed", "Kuratierte Organisation über gleichen Betrag zugeordnet (Umbenennung/Schreibweise)",
-         ["Projekt-ID", "Projekt", "Workbook", "CORDIS"]),
-        ("amount_differs", "Betrag Workbook ≠ CORDIS (Explorer zeigt CORDIS)",
-         ["Projekt-ID", "Projekt", "Organisation", "Workbook", "CORDIS"]),
-        ("role_differs", "Rolle Workbook ≠ CORDIS (Explorer zeigt CORDIS)",
-         ["Projekt-ID", "Projekt", "Organisation", "Workbook", "CORDIS"]),
-        ("unlocatable", "Ohne Punkt — CORDIS veröffentlicht weder Koordinaten noch Ort",
-         ["Projekt-ID", "Projekt", "Organisation", "Rolle"]),
-        ("bundesland_from_point", "Bundesland aus Koordinaten bestimmt (kein NUTS-Code)",
-         ["Projekt-ID", "Projekt", "Organisation", "NUTS", "Bundesland"]),
-        ("coords_replaced", "CORDIS-Punkt im falschen Bundesland — durch Ortskoordinaten ersetzt",
-         ["Projekt-ID", "Projekt", "Organisation", "CORDIS-Punkt", "liegt in", "angegeben"]),
-        ("address_geocoded", "Punkt von Ortsebene auf Adresse verbessert (OpenStreetMap)",
-         ["Projekt-ID", "Organisation", "Adresse"]),
-        ("still_city_level", "Weiterhin nur Ortsebene", ["Projekt-ID", "Organisation", "Ort", "Grund"]),
-        ("bundesland_corrected", "Bundesland laut Adresse korrigiert", ["Projekt-ID", "Organisation", "vorher", "nachher"]),
-        ("geo_corrected", "Von Hand korrigierte Standorte (ORG_GEO_CORRECTIONS)",
-         ["Projekt-ID", "Projekt", "Organisation", "Ort", "Bundesland"]),
-        ("missing_abstract", "Ohne Kurzbeschreibung", ["Projekt-ID", "Projekt"]),
-    ]
     lines = [f"# Explorer-Build {datetime.date.today().isoformat()}", "", "## Zählungen", ""]
     lines += [f"- {k}: {v}" for k, v in counts.items()]
-    for key, title, header in sections:
+    for key, title, header in REPORT_SECTIONS:
         rows = report[key]
         lines += ["", f"## {title} ({len(rows)})", ""]
         if rows:
@@ -606,49 +812,51 @@ def write_report(path, report, counts):
 
 def main():
     """Run the full build: read sources, build records, write outputs and the report."""
-    xlsx_path = load_source_xlsx_path()
-    curated = pd.read_excel(xlsx_path, sheet_name=XLSX_SHEET, dtype={"id": str})
-    print(f"Workbook: {curated.shape[0]} Zeilen, {curated.shape[1]} Spalten")
-    print(curated[["Source", "type"]].value_counts().to_string())
-    unknown_sources = set(curated["Source"]) - set(SOURCE_KEYS)
-    if unknown_sources:
-        raise SystemExit(f"Unbekannte Quellen im Workbook: {unknown_sources}")
-    if curated["id"].duplicated().any():
-        raise SystemExit("Doppelte Projekt-IDs im Workbook")
-
+    export_projects, export_parts, export_meta = load_export(load_export_dir())
     orgs, cordis_projects, data_dates, repaired = load_cordis()
     print(f"CORDIS: {len(orgs)} Beteiligungen, {len(cordis_projects)} Projekte, {repaired} Zeilen mit Semikolon im Abstract repariert")
     city_table = load_city_coords()
+    centres = load_municipality_centres()
+    addresses = load_org_addresses()
     polygons = load_bundesland_polygons()
+    org_index = build_org_index(orgs)
+    geocodes = json.loads(ORG_GEOCODES_FILE.read_text(encoding="utf-8")) if ORG_GEOCODES_FILE.exists() else {}
+    lookups = (org_index, build_parent_index(org_index), geocodes, centres, addresses)
 
-    report = {k: [] for k in ("curated_not_in_cordis", "curated_renamed", "amount_differs", "role_differs",
-                              "unlocatable", "bundesland_from_point",
-                              "coords_replaced", "geo_corrected", "address_geocoded", "still_city_level", "bundesland_corrected",
-                              "missing_abstract")}
+    report = {key: [] for key, _, _ in REPORT_SECTIONS}
     missing_coords = []   # nicht leer -> Abbruch; nichts wird stillschweigend weggelassen
 
-    is_eu = curated["Source"] == "EU FP"
+    is_eu = [p["source"] == EU_EXPORT_SOURCE for p in export_projects]
     eu_projects, eu_parts, eu_abstracts = build_eu_projects(
-        curated[is_eu], orgs, cordis_projects, city_table, polygons, report, missing_coords)
-    other_projects, other_parts, other_abstracts = build_other_projects(
-        curated[~is_eu], build_org_index(orgs), city_table, polygons, report, missing_coords)
+        [p for p, eu in zip(export_projects, is_eu) if eu], export_parts, orgs, cordis_projects,
+        city_table, centres, polygons, report, missing_coords)
+    other_projects, other_parts, other_abstracts = build_export_projects(
+        [p for p, eu in zip(export_projects, is_eu) if not eu], export_parts, lookups, polygons, report)
+    manual_projects, manual_parts, manual_abstracts = build_manual_projects(
+        org_index, city_table, polygons, report, missing_coords)
 
     if missing_coords:
         lines = "\n".join(f"  {pid} {name}: {org} — {city} ({bl})" for pid, name, org, city, bl in missing_coords)
         raise SystemExit(f"{len(missing_coords)} Beteiligungen ohne Koordinaten — "
                          f"build_inputs/city_coords.csv oder CITY_ALIASES ergänzen:\n{lines}")
+    all_ids = [p["id"] for p in eu_projects + other_projects + manual_projects]
+    if len(all_ids) != len(set(all_ids)):
+        raise SystemExit("Projekt-ID doppelt (manuelles Projekt mit gleicher ID wie im Export?)")
 
-    apply_address_geocodes(eu_parts + other_parts, polygons, report)
+    apply_address_geocodes(eu_parts + other_parts + manual_parts, polygons, report)
+    for p in other_parts:
+        p.pop("_names", None)
 
-    projects = sorted(eu_projects + other_projects, key=lambda p: p["id"])
-    participations = sorted(eu_parts + other_parts,
+    projects = sorted(eu_projects + other_projects + manual_projects, key=lambda p: p["id"])
+    participations = sorted(eu_parts + other_parts + manual_parts,
                             key=lambda p: (p["project_id"], ROLE_ORDER.get(p["role"], 5), p["name"]))
-    abstracts = {**eu_abstracts, **other_abstracts}
+    abstracts = {**eu_abstracts, **other_abstracts, **manual_abstracts}
 
     source_by_project = {p["id"]: p["source"] for p in projects}
     counts = {
         "projects": len(projects),
         "projects_by_source": dict(Counter(p["source"] for p in projects)),
+        "projects_by_mission": dict(Counter(p["mission"] for p in projects)),
         "participations": len(participations),
         "participations_by_source": dict(Counter(source_by_project[p["project_id"]] for p in participations)),
         "participations_by_role": dict(Counter(str(p["role"]) for p in participations)),
@@ -664,10 +872,15 @@ def main():
         json.dump(abstracts, f, ensure_ascii=False, separators=(",", ":"))
     meta = {
         "built": datetime.date.today().isoformat(),
+        "export_run": export_meta["run"],
+        "export_run_date": export_meta["run_date"],
         "cordis_data_dates": data_dates,
         "counts": counts,
-        "attribution": "Daten: CORDIS, Europäische Kommission (CC BY 4.0); LIFE-Projektdatenbank; FFG-Projektdatenbank. "
-                       "Adressen geokodiert mit OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL).",
+        "attribution": "Projektauswahl und Missionen: Mission-Labeling-Datenbank (Lauf "
+                       f"{export_meta['run']}). Daten: CORDIS, Europäische Kommission (CC BY 4.0); "
+                       "FFG-Projektdatenbank; FWF; WWTF; LIFE-Projektdatenbank; Netzwerk Zukunftsraum Land; "
+                       "EU-Innovationsfonds. Gemeinden und Bundesländer: Quelle: STATISTIK AUSTRIA (CC BY 4.0). "
+                       "Ortsmittelpunkte und Adressen geokodiert mit OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL).",
     }
     (OUTPUT_DIR / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

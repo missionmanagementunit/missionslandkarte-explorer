@@ -1,47 +1,66 @@
 {
-  "built": "2026-10-23",
+  "built": "2026-12-03",
+  "export_run": 57,
+  "export_run_date": "2026-12-01",
   "cordis_data_dates": {
     "HORIZON": "Thu, 08 Oct 2026 15:43:14 GMT",
     "h2020": "Thu, 08 Oct 2026 15:42:24 GMT"
   },
   "counts": {
-    "projects": 1193,
+    "projects": 1886,
     "projects_by_source": {
-      "eu_fp": 923,
-      "life": 11,
+      "eu_fp": 678,
+      "innovfund": 2,
+      "life": 53,
       "other": 2,
-      "ffg": 257
+      "ffg": 730,
+      "wwtf": 43,
+      "nzrl": 110,
+      "fwf": 268
     },
-    "participations": 1692,
+    "projects_by_mission": {
+      "soil": 202,
+      "climate": 289,
+      "cancer": 430,
+      "water": 246,
+      "cities": 719
+    },
+    "participations": 4218,
     "participations_by_source": {
-      "eu_fp": 1422,
-      "life": 11,
+      "eu_fp": 1116,
+      "innovfund": 5,
+      "life": 126,
       "other": 2,
-      "ffg": 257
+      "ffg": 2493,
+      "wwtf": 78,
+      "nzrl": 112,
+      "fwf": 286
     },
     "participations_by_role": {
-      "participant": 1127,
-      "coordinator": 341,
-      "thirdParty": 57,
-      "associatedPartner": 98,
+      "participant": 2795,
+      "coordinator": 1117,
+      "thirdParty": 44,
+      "associatedPartner": 57,
+      "sole_applicant": 185,
       "None": 1,
-      "sole_applicant": 68
+      "partner": 19
     },
     "funding_status": {
-      "amount": 1257,
-      "unknown": 6,
-      "no_eu_funding": 115,
-      "third_party": 57,
-      "not_public": 257
+      "amount": 978,
+      "third_party": 44,
+      "no_eu_funding": 94,
+      "project_level": 607,
+      "unknown": 2,
+      "not_public": 2493
     },
     "geo_source": {
-      "cordis": 886,
-      "address": 624,
-      "none": 4,
-      "city": 80,
-      "org_match": 98
+      "cordis": 624,
+      "address": 1969,
+      "none": 171,
+      "municipality": 372,
+      "org_match": 1082
     },
-    "abstracts": 1192
+    "abstracts": 1883
   },
-  "attribution": "Daten: CORDIS, Europäische Kommission (CC BY 4.0); LIFE-Projektdatenbank; FFG-Projektdatenbank. Adressen geokodiert mit OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL)."
+  "attribution": "Projektauswahl und Missionen: Mission-Labeling-Datenbank (Lauf 57). Daten: CORDIS, Europäische Kommission (CC BY 4.0); FFG-Projektdatenbank; FWF; WWTF; LIFE-Projektdatenbank; Netzwerk Zukunftsraum Land; EU-Innovationsfonds. Gemeinden und Bundesländer: Quelle: STATISTIK AUSTRIA (CC BY 4.0). Ortsmittelpunkte und Adressen geokodiert mit OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL)."
 }

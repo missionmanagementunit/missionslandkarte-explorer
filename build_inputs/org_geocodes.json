@@ -1,4 +1,13 @@
 {
+ "873749423": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "GUGGENBERGER-WILHELMER WOLFGANG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "878690506": {
   "addresstype": "building",
   "bundesland": "Wien",
@@ -127,6 +136,15 @@
   "queried": "2026-10-23",
   "query": "SCHILLERSTRASSE 25 | 5020 | Salzburg"
  },
+ "884969510": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Mag. Franz Tettinger",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "885012966": {
   "addresstype": "road",
   "bundesland": "Oberösterreich",
@@ -150,6 +168,30 @@
   "name": "NIEDEROSTERREICHISCHE AGRARBEZIRKSBEHORDE",
   "queried": "2026-10-23",
   "query": "LANDHAUSPLATZ 1 | 3109 | ST. POLTEN"
+ },
+ "885739787": {
+  "addresstype": "building",
+  "bundesland": "Kärnten",
+  "category": "building",
+  "found": "31, St. Veiter Straße, St. Veiter Vorstadt, Klagenfurt am Wörthersee, Kärnten, 9020, Österreich",
+  "lat": 46.62972,
+  "lng": 14.30953,
+  "method": "cordis_id",
+  "name": "STADTWERKE KLAGENFURT AKTIENGESELLSCHAFT",
+  "queried": "2026-12-03",
+  "query": "ST VEITER STRASSE 31 | 9020 | KLAGENFURT AM WORTHERSEE"
+ },
+ "885748323": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "55, Lindengasse, Schottenfeld, Katastralgemeinde Neubau, Neubau, Wien, 1070, Österreich",
+  "lat": 48.19922,
+  "lng": 16.34643,
+  "method": "cordis_id",
+  "name": "SOZIALBAU GEMEINNUTZIGE WOHNUNGSAKTIENGESELLSCHAFT",
+  "queried": "2026-12-03",
+  "query": "LINDENGASSE 55 | 1070 | WIEN"
  },
  "886521316": {
   "addresstype": "shop",
@@ -188,6 +230,16 @@
   "queried": "2026-10-23",
   "query": "VOELKERMARKTER RING 21 - 23 | 9020 | KLAGENFURT AM WOERTHERSEE"
  },
+ "888892881": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "name_search",
+  "name": "Johann Radon Institute for Computational and Applied Mathematics",
+  "queried": "2026-12-03",
+  "query": "Johann Radon Institute for Computational and Applied Mathematics, Linz",
+  "reason": "kein Treffer"
+ },
  "888907710": {
   "addresstype": "building",
   "bundesland": "Wien",
@@ -199,6 +251,18 @@
   "name": "THT Biomaterials GmbH",
   "queried": "2026-10-23",
   "query": "Dr. Bohr Gasse 7 (VBC6) | 1030 | Wien"
+ },
+ "889195218": {
+  "addresstype": "building",
+  "bundesland": "Burgenland",
+  "category": "building",
+  "found": "Stallungen, 5, Esterhazyplatz, Katastralgemeinde Eisenstadt, Eisenstadt, Burgenland, 7000, Österreich",
+  "lat": 47.8454,
+  "lng": 16.52019,
+  "method": "cordis_id",
+  "name": "ESTERHAZY BETRIEBE GMBH",
+  "queried": "2026-12-03",
+  "query": "ESTERHAZYPLATZ 5 | 7000 | Eisenstadt"
  },
  "890420619": {
   "addresstype": "building",
@@ -223,6 +287,18 @@
   "name": "ST. ANNA KINDERKREBSFORSCHUNG GMBH",
   "queried": "2026-10-23",
   "query": "ZIMMERMANNPLATZ 10 | 1090 | Wien"
+ },
+ "891871545": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "20B, Operngasse, Freihausviertel, Wieden, Wien, 1040, Österreich",
+  "lat": 48.19899,
+  "lng": 16.36618,
+  "method": "cordis_id",
+  "name": "BOC PRODUCTS & SERVICES AG",
+  "queried": "2026-12-03",
+  "query": "OPERNGASSE 20B | 1040 | WIEN"
  },
  "892143630": {
   "addresstype": "building",
@@ -259,6 +335,18 @@
   "name": "PARITY QUANTUM COMPUTING GMBH",
   "queried": "2026-10-23",
   "query": "Rennweg 1, Top 314 | 6020 | Innsbruck"
+ },
+ "894215162": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "Tech Park Vienna, 17, Gutheil-Schoder-Gasse, Katastralgemeinde Inzersdorf, Liesing, Wien, 1230, Österreich",
+  "lat": 48.15629,
+  "lng": 16.33343,
+  "method": "cordis_id",
+  "name": "Livin Farms Agrifood GmbH",
+  "queried": "2026-12-03",
+  "query": "TECH PARK VIENNA,GUTHEIL-SCHODER GASSE 17 OBJEKT 5 RAUM 50500 | 1230 | Wien"
  },
  "895853783": {
   "bundesland": "Wien",
@@ -364,6 +452,15 @@
   "queried": "2026-10-23",
   "query": "WIELANDGASSE 56 | 8010 | Graz"
  },
+ "898820916": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "WOLFGANG SUSKE",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "900259232": {
   "addresstype": "place",
   "bundesland": "Wien",
@@ -375,6 +472,18 @@
   "name": "AUSTRIACARD HOLDINGS AG",
   "queried": "2026-10-23",
   "query": "LAMEZANSTRASSE 4-8 | 1230 | Wien"
+ },
+ "900281348": {
+  "addresstype": "office",
+  "bundesland": "Tirol",
+  "category": "office",
+  "found": "WIFI Tirol, 116, Egger-Lienz-Straße, Wilten, Innsbruck, Tirol, 6020, Österreich",
+  "lat": 47.25558,
+  "lng": 11.38094,
+  "method": "cordis_id",
+  "name": "\"Klasse!Forschung\"- Bildung Trifft Forschung & Innovation",
+  "queried": "2026-12-03",
+  "query": "EGGER-LIENZ-STRASSE 116 | 6020 | INNSBRUCK"
  },
  "901064817": {
   "addresstype": "amenity",
@@ -436,6 +545,16 @@
   "queried": "2026-10-23",
   "query": "SANDGASSE 34 | 8010 | Graz"
  },
+ "901997957": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_id",
+  "name": "OSTERREICHISCHER VERBAND DERIMMOBILIENWIRTSCHAFT (OVI)AUSTRIAN REAL ESTATE ASSOCIATION",
+  "queried": "2026-12-03",
+  "query": "FAVORITENSTRADE 24/11 | 1040 | Vienna",
+  "reason": "kein Treffer"
+ },
  "902449880": {
   "addresstype": "office",
   "bundesland": "Wien",
@@ -459,6 +578,16 @@
   "name": "superwien urbanism ZT GmbH",
   "queried": "2026-10-23",
   "query": "Lenaugasse 2/4 | 1080 | Wien"
+ },
+ "903790129": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_id",
+  "name": "OCHSNER PROCESS ENERGY SYSTEMS GMBH",
+  "queried": "2026-12-03",
+  "query": "KRACKOWITZERSTRASSE 4 | 4020 | Linz",
+  "reason": "kein Treffer"
  },
  "905115343": {
   "addresstype": "place",
@@ -543,6 +672,18 @@
   "name": "Architekten Tillner & Willinger ZT GmbH",
   "queried": "2026-10-23",
   "query": "Margaretenplatz 7 / 2 / 1 | 1050 | Wien"
+ },
+ "911609978": {
+  "addresstype": "building",
+  "bundesland": "Burgenland",
+  "category": "building",
+  "found": "19, Johann Sebastian Bach Gasse, Katastralgemeinde Eisenstadt, Eisenstadt, Burgenland, 7000, Österreich",
+  "lat": 47.84273,
+  "lng": 16.52993,
+  "method": "cordis_id",
+  "name": "BIOVERSUM - NATURINSPIRIERTE SYSTEME",
+  "queried": "2026-12-03",
+  "query": "JOHANN SEBASTIAN BACH GASSE 19/410 | 7000 | Eisenstadt"
  },
  "912284225": {
   "addresstype": "amenity",
@@ -653,6 +794,28 @@
   "queried": "2026-10-23",
   "query": "MARXERGASSE 24/STEIGE 2 | 1030 | WIEN"
  },
+ "916252689": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_id",
+  "name": "KTM AG",
+  "queried": "2026-12-03",
+  "query": "BETRIEBSGEBIET SUD STALLHOFNERSTRAS 3 | 5230 | MATTIGHOFEN",
+  "reason": "kein Treffer"
+ },
+ "916696464": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "15, Grünbergstraße, Obermeidling, Katastralgemeinde Meidling, Meidling, Wien, 1120, Österreich",
+  "lat": 48.18244,
+  "lng": 16.31967,
+  "method": "cordis_id",
+  "name": "PRO DANUBE INTERNATIONAL - VEREIN ZUR FORDERUNG VON TRANSPORTEN AUF DER DONAU",
+  "queried": "2026-12-03",
+  "query": "GRÜNBERGSTRASSE 15 / STIEGE 1 / 5TH FLOOR | 1120 | WIEN"
+ },
  "917166914": {
   "addresstype": "place",
   "bundesland": "Wien",
@@ -677,6 +840,54 @@
   "queried": "2026-10-23",
   "query": "SCHONAUGASSE 7/II | 8010 | Graz"
  },
+ "918790112": {
+  "addresstype": "amenity",
+  "bundesland": "Wien",
+  "category": "amenity",
+  "found": "Ron Con Soda, 5, Seitenstettengasse, Bermudadreieck, Katastralgemeinde Innere Stadt, Innere Stadt, Wien, 1010, Österreich",
+  "lat": 48.21177,
+  "lng": 16.37516,
+  "method": "cordis_id",
+  "name": "SYMPTOMA GMBH",
+  "queried": "2026-12-03",
+  "query": "SEITENSTETTENGASSE 5/37 | 1010 | WIEN"
+ },
+ "922701152": {
+  "addresstype": "building",
+  "bundesland": "Steiermark",
+  "category": "building",
+  "found": "9, Strasserhofweg, Oberandritz, Katastralgemeinde Andritz, Andritz, Graz, Steiermark, 8045, Österreich",
+  "lat": 47.11643,
+  "lng": 15.42596,
+  "method": "cordis_id",
+  "name": "IESTA - INSTITUT FUR INNOVATIVE ENERGIE -STOFFAUSTAUSCHSYSTEME",
+  "queried": "2026-12-03",
+  "query": "STRASSERHOFWEG 9 | 8045 | Graz"
+ },
+ "924605941": {
+  "addresstype": "building",
+  "bundesland": "Steiermark",
+  "category": "building",
+  "found": "Zentrum für Wissens und Technologietransfer - Gebäude I, 2, Neue Stiftingtalstraße, Katastralgemeinde Stifting, Ries, Graz, Steiermark, 8010, Österreich",
+  "lat": 47.08011,
+  "lng": 15.46936,
+  "method": "cordis_id",
+  "name": "QUALIZYME DIAGNOSTICS GMBH & CO KG",
+  "queried": "2026-12-03",
+  "query": "NEUE STIFTINGTALSTRASSE 2 | 8010 | Graz"
+ },
+ "925133815": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "14, Thomas-Klestil-Platz, TownTown, Erdberg, Katastralgemeinde Landstraße, Landstraße, Wien, 1030, Österreich",
+  "lat": 48.19207,
+  "lng": 16.41314,
+  "method": "cordis_id",
+  "name": "NEUE URBANE MOBILITAT WIEN GMBH",
+  "queried": "2026-12-03",
+  "query": "THOMAS KLESTIL PLATZ 14 | 1030 | Wien"
+ },
  "927675603": {
   "addresstype": "tourism",
   "bundesland": "Wien",
@@ -689,6 +900,18 @@
   "queried": "2026-10-23",
   "query": "MUSEUMSPLATZ 1 HOF 7 | 1070 | Wien"
  },
+ "928425413": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "15, Kandlgasse, Schottenfeld, Katastralgemeinde Neubau, Neubau, Wien, 1070, Österreich",
+  "lat": 48.20271,
+  "lng": 16.34283,
+  "method": "cordis_id",
+  "name": "Fluxguide Ausstellungssysteme GmbH",
+  "queried": "2026-12-03",
+  "query": "KANDLGASSE 15/5 | 1070 | Wien"
+ },
  "928585948": {
   "addresstype": "amenity",
   "bundesland": "Wien",
@@ -700,6 +923,18 @@
   "name": "SIOPEN VEREIN ZUR FORDERUNG DER NEUROBLASTOMFORSCHUNG",
   "queried": "2026-10-23",
   "query": "ZIMMERMANNPLATZ 10 | 1090 | Wien"
+ },
+ "928607676": {
+  "addresstype": "office",
+  "bundesland": "Steiermark",
+  "category": "office",
+  "found": "Energie Steiermark AG, 10, Leonhardgürtel, Herz-Jesu-Viertel, Katastralgemeinde St. Leonhard, Sankt Leonhard, Graz, Steiermark, 8010, Österreich",
+  "lat": 47.07481,
+  "lng": 15.45465,
+  "method": "cordis_id",
+  "name": "Energienetze Steiermark GmbH",
+  "queried": "2026-12-03",
+  "query": "LEONHARDGURTEL 10 | 8010 | Graz"
  },
  "930109915": {
   "addresstype": "office",
@@ -737,6 +972,18 @@
   "queried": "2026-10-23",
   "query": "OTTAKRINGER STRASSE 114-116 | 1160 | Wien"
  },
+ "937102063": {
+  "addresstype": "shop",
+  "bundesland": "Wien",
+  "category": "shop",
+  "found": "Eurospar, 52/60, Erdbergstraße, Erdberg, Katastralgemeinde Landstraße, Landstraße, Wien, 1030, Österreich",
+  "lat": 48.20061,
+  "lng": 16.39713,
+  "method": "cordis_id",
+  "name": "SYCUBE INFORMATIONSTECHNOLOGIE GMBH",
+  "queried": "2026-12-03",
+  "query": "ERDBERGSTR 52-60 STIEGE 3/4 STOCK/TOP 16 | 1030 | Wien"
+ },
  "937575035": {
   "addresstype": "building",
   "bundesland": "Wien",
@@ -773,6 +1020,18 @@
   "queried": "2026-10-23",
   "query": "DOBLHOFFGASSE 7/10 | 1010 | Wien"
  },
+ "938107662": {
+  "addresstype": "building",
+  "bundesland": "Salzburg",
+  "category": "building",
+  "found": "KISKA, 4, Sankt-Leonhard-Straße, Niederalm, Anif, Bezirk Salzburg-Umgebung, Salzburg, 5081, Österreich",
+  "lat": 47.72533,
+  "lng": 13.05846,
+  "method": "cordis_id",
+  "name": "KISKA GMBH",
+  "queried": "2026-12-03",
+  "query": "ST LEONHARDER STRASSE 4 | 5081 | ANIF"
+ },
  "938637961": {
   "addresstype": "place",
   "bundesland": "Wien",
@@ -784,6 +1043,76 @@
   "name": "BIOS SCIENCE AUSTRIA - VEREIN ZUR FORDERUNG DER LEBENSWISSENSCHAFTEN",
   "queried": "2026-10-23",
   "query": "DIETRICHGASSE 27/4. STOCK | 1030 | WIEN"
+ },
+ "938968731": {
+  "addresstype": "amenity",
+  "bundesland": "Niederösterreich",
+  "category": "amenity",
+  "found": "Universität für Weiterbildung Krems, 30, Dr.-Karl-Dorrek-Straße, Und, Katastralgemeinde Stein, Egelsee, Krems an der Donau, Niederösterreich, 3500, Österreich",
+  "lat": 48.40784,
+  "lng": 15.5863,
+  "method": "cordis_id",
+  "name": "KARL LANDSTEINER PRIVATUNIVERSITAT FUR GESUNDHEITSWISSENSCHAFTEN GMBH",
+  "queried": "2026-12-03",
+  "query": "DR KARL DORREK STRASSE 30 | 3500 | Krems an der Donau"
+ },
+ "939125095": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "123, Hasnerstraße, Katastralgemeinde Ottakring, Ottakring, Wien, 1160, Österreich",
+  "lat": 48.21075,
+  "lng": 16.31466,
+  "method": "cordis_id",
+  "name": "SPIRIT DESIGN - INNOVATION AND BRAND GMBH",
+  "queried": "2026-12-03",
+  "query": "HASNERSTRASSE 123 STIEGE 1/4 STOCK TOP 1+2 | 1160 | WIEN"
+ },
+ "939147502": {
+  "addresstype": "building",
+  "bundesland": "Salzburg",
+  "category": "building",
+  "found": "2, Sankt-Leonhard-Straße, Niederalm, Anif, Bezirk Salzburg-Umgebung, Salzburg, 5081, Österreich",
+  "lat": 47.72492,
+  "lng": 13.05899,
+  "method": "cordis_id",
+  "name": "KTM TECHNOLOGIES GMBH",
+  "queried": "2026-12-03",
+  "query": "ST LEONHARDER STRASSE 2 | 5081 | SALZBURG ANIF"
+ },
+ "939155747": {
+  "addresstype": "building",
+  "bundesland": "Salzburg",
+  "category": "building",
+  "found": "Salzburg AG, 16, Bayerhamerstraße, Schallmoos, Salzburg, 5020, Österreich",
+  "lat": 47.81152,
+  "lng": 13.05124,
+  "method": "cordis_id",
+  "name": "SALZBURG NETZ GMBH",
+  "queried": "2026-12-03",
+  "query": "BAYERHAMERSTRASSE 16 | 5020 | SALZBURG"
+ },
+ "939220834": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_id",
+  "name": "FORSCHUNG BURGENLAND GMBH",
+  "queried": "2026-12-03",
+  "query": "CAMPUS 1 | 7000 | Eisenstadt",
+  "reason": "kein Treffer"
+ },
+ "939826211": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "8, Kellermanngasse, Sankt Ulrich, Neubau, Katastralgemeinde Neubau, Neubau, Wien, 1070, Österreich",
+  "lat": 48.20616,
+  "lng": 16.35169,
+  "method": "cordis_id",
+  "name": "EU FORDERAGENTUR GMBH",
+  "queried": "2026-12-03",
+  "query": "KELLERMANNGASSE 8/4 | 1070 | WIEN"
  },
  "940173471": {
   "addresstype": "building",
@@ -809,6 +1138,18 @@
   "queried": "2026-10-23",
   "query": "PRINZ EUGEN STRASSE 72/TOP 1 5 | 1040 | Wien"
  },
+ "941447178": {
+  "addresstype": "amenity",
+  "bundesland": "Wien",
+  "category": "amenity",
+  "found": "Das Nussdorf, 8, Nußdorfer Platz, Katastralgemeinde Nußdorf, Döbling, Wien, 1190, Österreich",
+  "lat": 48.26046,
+  "lng": 16.36665,
+  "method": "cordis_id",
+  "name": "VEREIN ZUR PRAVENTION UND THERAPIE BOSARTIGER ERKRANKUNGEN, AUSTRIAN BREAST AND COLORECTAL CANCER STUDY GROUP, ABCSG",
+  "queried": "2026-12-03",
+  "query": "NUSSDORFER PLATZ 8 | 1190 | WIEN"
+ },
  "941795311": {
   "addresstype": "tourism",
   "bundesland": "Niederösterreich",
@@ -820,6 +1161,28 @@
   "name": "FEISCHL RICHARD",
   "queried": "2026-10-23",
   "query": "WIENERSTRASSE 33 | 2352 | GUMPOLDSKIRCHEN"
+ },
+ "942360336": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_id",
+  "name": "KTM IMMOBILIEN GMBH",
+  "queried": "2026-12-03",
+  "query": "STALHOFNERSTR 3 | 5230 | MATTIGHOFEN",
+  "reason": "kein Treffer"
+ },
+ "943364577": {
+  "addresstype": "office",
+  "bundesland": "Wien",
+  "category": "office",
+  "found": "Österreichisches Patentamt, 87, Dresdner Straße, Zwischenbrücken, Brigittenau, Katastralgemeinde Brigittenau, Brigittenau, Wien, 1200, Österreich",
+  "lat": 48.23336,
+  "lng": 16.38397,
+  "method": "cordis_id",
+  "name": "VA TECH WABAG GmbH",
+  "queried": "2026-12-03",
+  "query": "Dresdner Strasse 87-91 | 1200 | Vienna"
  },
  "946597878": {
   "addresstype": "building",
@@ -844,6 +1207,16 @@
   "name": "INSPIRALIA GMBH",
   "queried": "2026-10-23",
   "query": "STALLBURGGASSE 4/2/8 | 1010 | Wien"
+ },
+ "949240934": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_id",
+  "name": "HOCHSCHULE FUR ANGEWANDTE WISSENSCHAFTEN BURGENLAND GMBH",
+  "queried": "2026-12-03",
+  "query": "CAMPUS 1 | 7000 | Eisenstadt",
+  "reason": "kein Treffer"
  },
  "949409229": {
   "addresstype": "place",
@@ -1051,6 +1424,30 @@
   "queried": "2026-10-23",
   "query": "LEOPOLD UNGAR-PLATZ 2/1/4 OG | 1190 | Wien"
  },
+ "954310057": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "56, Lindengasse, Schottenfeld, Katastralgemeinde Neubau, Neubau, Wien, 1070, Österreich",
+  "lat": 48.19966,
+  "lng": 16.34574,
+  "method": "cordis_id",
+  "name": "IMPACT HUB GMBH",
+  "queried": "2026-12-03",
+  "query": "LINDENGASSE 56 18-19 | 1070 | Wien"
+ },
+ "954370391": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "56, Lindengasse, Schottenfeld, Katastralgemeinde Neubau, Neubau, Wien, 1070, Österreich",
+  "lat": 48.19966,
+  "lng": 16.34574,
+  "method": "cordis_id",
+  "name": "Impact Hub GmbH",
+  "queried": "2026-12-03",
+  "query": "LINDENGASSE 56 18-19 | 1070 | Wien"
+ },
  "957540448": {
   "addresstype": "place",
   "bundesland": "Wien",
@@ -1072,6 +1469,18 @@
   "queried": "2026-10-23",
   "query": "ANZBOCK RICHARD, Langenzersdorf",
   "reason": "kein Treffer"
+ },
+ "958850336": {
+  "addresstype": "building",
+  "bundesland": "Salzburg",
+  "category": "building",
+  "found": "Salzburg AG, 16, Bayerhamerstraße, Schallmoos, Salzburg, 5020, Österreich",
+  "lat": 47.81152,
+  "lng": 13.05124,
+  "method": "cordis_id",
+  "name": "SALZBURG AG FUR ENERGIE, VERKEHR UND TELEKOMMUNIKATION",
+  "queried": "2026-12-03",
+  "query": "BAYERHAMERSTRASSE 16 | 5020 | SALZBURG"
  },
  "961596406": {
   "addresstype": "place",
@@ -1121,6 +1530,18 @@
   "queried": "2026-10-23",
   "query": "MARIAHILFER STRASSE 136 | 1150 | Wien"
  },
+ "974007362": {
+  "addresstype": "office",
+  "bundesland": "Wien",
+  "category": "office",
+  "found": "SAP Österreich GmbH, 7b, Lassallestraße, Stuwerviertel, Leopoldstadt, Katastralgemeinde Leopoldstadt, Leopoldstadt, Wien, 1020, Österreich",
+  "lat": 48.22259,
+  "lng": 16.39818,
+  "method": "cordis_id",
+  "name": "CELLENT GMBH",
+  "queried": "2026-12-03",
+  "query": "LASSALLESTRASSE 7B | 1020 | WIEN"
+ },
  "983246321": {
   "addresstype": "office",
   "bundesland": "Oberösterreich",
@@ -1142,6 +1563,42 @@
   "queried": "2026-10-23",
   "query": "ERBER CAMPUS 1 | 3131 | GETZERSDORF BEI TRAISMAUER",
   "reason": "kein Treffer"
+ },
+ "983820464": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "1, Borschkegasse, Michelbeuern, Katastralgemeinde Alsergrund, Alsergrund, Wien, 1090, Österreich",
+  "lat": 48.21763,
+  "lng": 16.34606,
+  "method": "cordis_id",
+  "name": "OSTERREICHISCHE KINDER-KREBS-HILFE-VERBAND DER OSTERREICHISCHEN KINDER-KREBS-HILFE-ORGANISATIONEN VEREIN",
+  "queried": "2026-12-03",
+  "query": "BORSCHKEGASSE 1/7 | 1090 | Wien"
+ },
+ "984414492": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "4, Hanglüßgasse, Katastralgemeinde Fünfhaus, Rudolfsheim-Fünfhaus, Wien, 1150, Österreich",
+  "lat": 48.19407,
+  "lng": 16.33734,
+  "method": "cordis_id",
+  "name": "CESAR CENTRAL EUROPEAN SOCIETY FOR ANTICANCER DRUG RESEARCH EWIV",
+  "queried": "2026-12-03",
+  "query": "HANGLUSSGASSE 4 1 3 | 1150 | WIEN"
+ },
+ "985064392": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "7, Floragasse, Freihausviertel, Wieden, Wien, 1040, Österreich",
+  "lat": 48.19431,
+  "lng": 16.36852,
+  "method": "cordis_id",
+  "name": "XYLEM SCIENCE AND TECHNOLOGY MANAGEMENT GMBH",
+  "queried": "2026-12-03",
+  "query": "FLORAGASSE 7, 5. STOCK | 1040 | Wien"
  },
  "986537822": {
   "addresstype": "place",
@@ -1167,6 +1624,30 @@
   "queried": "2026-10-23",
   "query": "DONAU CITY STRASSE 11 | 1220 | Wien"
  },
+ "990152042": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "60, Schottenfeldgasse, Lerchenfeld, Schottenfeld, Katastralgemeinde Neubau, Neubau, Wien, 1070, Österreich",
+  "lat": 48.20347,
+  "lng": 16.34347,
+  "method": "cordis_id",
+  "name": "OVOS MEDIA GMBH",
+  "queried": "2026-12-03",
+  "query": "SCHOTTENFELDGASSE 60/36-38 | 1070 | Wien"
+ },
+ "990199960": {
+  "addresstype": "building",
+  "bundesland": "Steiermark",
+  "category": "building",
+  "found": "22, Bahnhofstraße, Katastralgemeinde Mitterberg, Pichlwang, Langenwang, Bezirk Bruck-Mürzzuschlag, Steiermark, 8665, Österreich",
+  "lat": 47.56871,
+  "lng": 15.61538,
+  "method": "cordis_id",
+  "name": "PINK GMBH - ENERGIE- UND SPEICHERTECHNIK",
+  "queried": "2026-12-03",
+  "query": "BAHNHOFSTRASSE 22 | 8665 | Langenwang"
+ },
  "991656706": {
   "addresstype": "building",
   "bundesland": "Tirol",
@@ -1191,6 +1672,18 @@
   "queried": "2026-10-23",
   "query": "LIECHTENSTEINSTRASSE 41/26 | 1090 | Wien"
  },
+ "995463859": {
+  "addresstype": "building",
+  "bundesland": "Oberösterreich",
+  "category": "building",
+  "found": "2a, Bockgasse, Römerberg, Froschberg, Linz, Oberösterreich, 4020, Österreich",
+  "lat": 48.2933,
+  "lng": 14.28434,
+  "method": "cordis_id",
+  "name": "OCHSNER WARMEPUMPEN GMBH",
+  "queried": "2026-12-03",
+  "query": "BOCKGASSE 2A | 4021 | LINZ"
+ },
  "995906082": {
   "addresstype": "building",
   "bundesland": "Vorarlberg",
@@ -1202,6 +1695,18 @@
   "name": "BERTSCH ENERGY GMBH & CO KG",
   "queried": "2026-10-23",
   "query": "HERRENGASSE 23 | 6700 | Bludenz"
+ },
+ "996251790": {
+  "addresstype": "office",
+  "bundesland": "Wien",
+  "category": "office",
+  "found": "T-Center, 97-99, Rennweg, Karrée St. Marx, St. Marx, Katastralgemeinde Landstraße, Landstraße, Wien, 1030, Österreich",
+  "lat": 48.18675,
+  "lng": 16.40327,
+  "method": "cordis_id",
+  "name": "T-SYSTEMS AUSTRIA GESMBH",
+  "queried": "2026-12-03",
+  "query": "RENNWEG 97-99 | 1030 | Wien"
  },
  "996537940": {
   "addresstype": "office",
@@ -1227,6 +1732,18 @@
   "queried": "2026-10-23",
   "query": "FREUDPLATZ 1 | 1020 | Wien"
  },
+ "997385720": {
+  "addresstype": "place",
+  "bundesland": "Steiermark",
+  "category": "place",
+  "found": "7, Landhausgasse, Katastralgemeinde Innere Stadt, Innere Stadt, Graz, Steiermark, 8010, Österreich",
+  "lat": 47.06919,
+  "lng": 15.43777,
+  "method": "cordis_id",
+  "name": "Amt der Steiermärkischen Landesregierung",
+  "queried": "2026-12-03",
+  "query": "LANDHAUSGASSE 7 | 8010 | Graz"
+ },
  "997622788": {
   "addresstype": "office",
   "bundesland": "Wien",
@@ -1251,6 +1768,18 @@
   "queried": "2026-10-23",
   "query": "EDUARD BODEM GASSE 8 1 STOCK | 6020 | Innsbruck"
  },
+ "997700873": {
+  "addresstype": "tourism",
+  "bundesland": "Wien",
+  "category": "tourism",
+  "found": "Motel One Wien Westbahnhof, 3, Europaplatz, Neu-Fünfhaus, Katastralgemeinde Fünfhaus, Rudolfsheim-Fünfhaus, Wien, 1150, Österreich",
+  "lat": 48.19757,
+  "lng": 16.33761,
+  "method": "cordis_id",
+  "name": "Verkehrsverbund Ost-Region (Vor) GmbH",
+  "queried": "2026-12-03",
+  "query": "EUROPAPLATZ 3/3 | 1150 | Wien"
+ },
  "997710573": {
   "addresstype": "building",
   "bundesland": "Tirol",
@@ -1274,6 +1803,18 @@
   "name": "VIA DONAU OSTERREICHISCHE WASSERSTRASSEN GESELLSCHAFT MBH",
   "queried": "2026-10-23",
   "query": "DONAU CITY STRASSE 1 | 1220 | Wien"
+ },
+ "997996917": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "8, Bennogasse, Breitenfeld, Altlerchenfeld, Katastralgemeinde Josefstadt, Josefstadt, Wien, 1080, Österreich",
+  "lat": 48.21258,
+  "lng": 16.34251,
+  "method": "cordis_id",
+  "name": "SORA OGRIS & HOFINGER GMBH",
+  "queried": "2026-12-03",
+  "query": "BENNOGASSE  8/2/16 | 1080 | WIEN"
  },
  "997997111": {
   "addresstype": "building",
@@ -1357,6 +1898,18 @@
   "queried": "2026-10-23",
   "query": "INNOVATIONSSTRASSE 1 | 1100 | Wien"
  },
+ "998330694": {
+  "addresstype": "office",
+  "bundesland": "Steiermark",
+  "category": "office",
+  "found": "Energie Steiermark AG, 10, Leonhardgürtel, Herz-Jesu-Viertel, Katastralgemeinde St. Leonhard, Sankt Leonhard, Graz, Steiermark, 8010, Österreich",
+  "lat": 47.07481,
+  "lng": 15.45465,
+  "method": "cordis_id",
+  "name": "Energie Steiermark AG",
+  "queried": "2026-12-03",
+  "query": "LEONHARDGURTEL 10 | 8010 | Graz"
+ },
  "998381910": {
   "addresstype": "office",
   "bundesland": "Oberösterreich",
@@ -1368,6 +1921,28 @@
   "name": "LAND OBEROSTERREICH",
   "queried": "2026-10-23",
   "query": "LANDHAUSPLATZ 1 | 4021 | Linz"
+ },
+ "998399079": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "64, Nußdorfer Straße, Thurygrund II, Katastralgemeinde Alsergrund, Alsergrund, Wien, 1090, Österreich",
+  "lat": 48.22814,
+  "lng": 16.35502,
+  "method": "cordis_id",
+  "name": "LUDWIG BOLTZMANN GESELLSCHAFT GMBH",
+  "queried": "2026-12-03",
+  "query": "NUSSDORFER STRASSE 64 6 STOCK | 1090 | Wien"
+ },
+ "998494042": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_id",
+  "name": "GUSSING ENERGY TECHNOLOGIES GMBH",
+  "queried": "2026-12-03",
+  "query": "WIENERSTRASSE 49 | 7540 | Gussing",
+  "reason": "kein Treffer"
  },
  "998644392": {
   "addresstype": "amenity",
@@ -1429,6 +2004,18 @@
   "queried": "2026-10-23",
   "query": "LEOPOLDSKRONSTRASSE 30 | 5020 | Salzburg"
  },
+ "998806382": {
+  "addresstype": "building",
+  "bundesland": "Tirol",
+  "category": "building",
+  "found": "5, Karl-Kapferer-Straße, Saggen, Innsbruck, Tirol, 6020, Österreich",
+  "lat": 47.2734,
+  "lng": 11.39774,
+  "method": "cordis_id",
+  "name": "CENTER OF EXCELLENCE IN MEDICINE AND IT GMBH",
+  "queried": "2026-12-03",
+  "query": "KARL KAPFERER STRASSE 5 | 6020 | INNSBRUCK"
+ },
  "999413796": {
   "addresstype": "office",
   "bundesland": "Wien",
@@ -1452,6 +2039,19 @@
   "name": "AIT AUSTRIAN INSTITUTE OF TECHNOLOGY GMBH",
   "queried": "2026-10-23",
   "query": "GIEFINGGASSE 4 | 1210 | Wien"
+ },
+ "999611676": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "bundesland_corrected": "Oberösterreich",
+  "category": "building",
+  "found": "1, DI-Erich-Thallner-Straße, EV Group, Pramerdorf, Badhöring, St. Florian am Inn, Bezirk Schärding, Oberösterreich, 4782, Österreich",
+  "lat": 48.43077,
+  "lng": 13.44438,
+  "method": "cordis_id",
+  "name": "EV GROUP E. THALLNER GMBH",
+  "queried": "2026-12-03",
+  "query": "DI ERICH THALLNER STRASSE 1 | 4782 | ST FLORIAN AM INN"
  },
  "999633113": {
   "addresstype": "place",
@@ -1537,6 +2137,30 @@
   "name": "EMERGENTEC BIODEVELOPMENT GMBH",
   "queried": "2026-10-23",
   "query": "GERSTHOFER STRASSE 29-31 | 1180 | Wien"
+ },
+ "999748252": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "4, Schwarzspanierstraße, Alservorstadt, Katastralgemeinde Alsergrund, Alsergrund, Wien, 1090, Österreich",
+  "lat": 48.21609,
+  "lng": 16.35574,
+  "method": "cordis_id",
+  "name": "SERI NACHHALTIGKEITSFORSCHUNGS UND-KOMMUNIKATIONS GMBH",
+  "queried": "2026-12-03",
+  "query": "SCHWARZSPANIERSTRASSE 4/3 | 1090 | WIEN"
+ },
+ "999786179": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "20B, Operngasse, Freihausviertel, Wieden, Wien, 1040, Österreich",
+  "lat": 48.19899,
+  "lng": 16.36618,
+  "method": "cordis_id",
+  "name": "BOC ASSET MANAGEMENT GMBH",
+  "queried": "2026-12-03",
+  "query": "OPERNGASSE 20B | 1040 | WIEN"
  },
  "999791029": {
   "addresstype": "building",
@@ -1704,6 +2328,15 @@
   "query": "\"Internationales Institut für angewandte Systemanalyse\"-\"International Institute for Applied Systems Analysis\", Laxenburg",
   "reason": "kein Treffer"
  },
+ "name:\"Neue Heimat\" Gemeinnützige Wohnungs- Und Siedlungsgesellschaft Kärnten, Gesellschaft Mit Beschränkter Haftung": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "\"Neue Heimat\" Gemeinnützige Wohnungs- Und Siedlungsgesellschaft Kärnten, Gesellschaft Mit Beschränkter Haftung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:ABATON GMBH": {
   "bundesland": "Wien",
   "lat": null,
@@ -1737,6 +2370,69 @@
   "query": "HANS-LIST-PLATZ 1 | 8020 | Graz",
   "reason": "liegt in Steiermark, nicht in Kärnten"
  },
+ "name:Aap.Architekten ZT GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Aap.Architekten ZT GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Abz*Austria Verein Zur Förderung Von Arbeit, Bildung Und Zukunft Von Frauen": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Abz*Austria Verein Zur Förderung Von Arbeit, Bildung Und Zukunft Von Frauen",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Agnes Feigl Landschaftsarchitektur E.U": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Agnes Feigl Landschaftsarchitektur E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Akxso GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Akxso GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Amt Der Tiroler Landesregierung - Abteilung Umweltschutz": {
+  "bundesland": "Tirol",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Amt Der Tiroler Landesregierung - Abteilung Umweltschutz",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Amt der Kärntner Landesregierung": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Amt der Kärntner Landesregierung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Amt der Oberösterreichischen Landesregierung": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Amt der Oberösterreichischen Landesregierung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Amt der Vorarlberger Landesregierung": {
   "bundesland": "Vorarlberg",
   "lat": null,
@@ -1746,6 +2442,153 @@
   "queried": "2026-10-23",
   "query": "Amt der Vorarlberger Landesregierung, Bregenz",
   "reason": "kein Treffer"
+ },
+ "name:Another Earth Eod Flexco": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Another Earth Eod Flexco",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Apptec GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Apptec GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Aragon Cerecedes Max": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Aragon Cerecedes Max",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Archicolor E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Archicolor E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Architekten Soyka/Silber/Soyka Ziviltechniker GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Architekten Soyka/Silber/Soyka Ziviltechniker GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Architekten Tillner & Willinger ZT GmbH": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "7, Margaretenplatz, Reinprechtsdorf, Margareten, Katastralgemeinde Margarethen, Margareten, Wien, 1050, Österreich",
+  "lat": 48.19192,
+  "lng": 16.35841,
+  "method": "cordis_name",
+  "name": "Architekten Tillner & Willinger ZT GmbH",
+  "queried": "2026-12-03",
+  "query": "Margaretenplatz 7 / 2 / 1 | 1050 | Wien"
+ },
+ "name:Arconsol E.U": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Arconsol E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Arteria Technologies Flexco": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Arteria Technologies Flexco",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Aspekt Development GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Aspekt Development GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Association For Sustainable Innovative Developments In Economoics, Environment And Society (Kurz \"Asidees\")/ Verein Zur Erhaltung Und Unterstützung Der Innovativen Entwicklung Im Bereich Der Wirtschaft, Der Umwelt Und Der Gesellschaft": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Association For Sustainable Innovative Developments In Economoics, Environment And Society (Kurz \"Asidees\")/ Verein Zur Erhaltung Und Unterstützung Der Innovativen Entwicklung Im Bereich Der Wirtschaft, Der Umwelt Und Der Gesellschaft",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Austria Solar, Gemeinnütziger Verein Zur Förderung Der Thermischen Solarenergie": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Austria Solar, Gemeinnütziger Verein Zur Förderung Der Thermischen Solarenergie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Autonoma Energy GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Autonoma Energy GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Autonomize GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Autonomize GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Avantsmart E.U": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Avantsmart E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Avoris Projektentwicklung GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Avoris Projektentwicklung GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:BOKU- Universität für Bodenkultur": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "BOKU- Universität für Bodenkultur",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:BUSarchitektur ZT GmbH": {
   "bundesland": "Wien",
@@ -1757,6 +2600,34 @@
   "query": "BUSarchitektur ZT GmbH, Wien",
   "reason": "kein Treffer"
  },
+ "name:Baubiologisches Institut Österreich": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Baubiologisches Institut Österreich",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Biomin Holding GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_name",
+  "name": "Biomin Holding GmbH",
+  "queried": "2026-12-03",
+  "query": "ERBER CAMPUS 1 | 3131 | GETZERSDORF BEI TRAISMAUER",
+  "reason": "kein Treffer"
+ },
+ "name:Bleyl Jan Walther Dipl.-Ing": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Bleyl Jan Walther Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:BlueSky Immunotherapies GmbH": {
   "bundesland": "Wien",
   "lat": null,
@@ -1766,6 +2637,51 @@
   "queried": "2026-10-23",
   "query": "BlueSky Immunotherapies GmbH, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Bluesave Consulting GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Bluesave Consulting GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Bock Immo-Consulting E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Bock Immo-Consulting E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Boden Andreas": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Boden Andreas",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Brunnhofer Georg Dipl.-Ing": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Brunnhofer Georg Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Bundesanstalt Für Kulturtechnik Und Bodenwasserhaushalt": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Bundesanstalt Für Kulturtechnik Und Bodenwasserhaushalt",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Bundeshauptstadt Wien": {
   "bundesland": "Wien",
@@ -1787,6 +2703,42 @@
   "query": "Bundesministerium für Landwirtschaft, Regionen und Tourismus, Wien",
   "reason": "kein Treffer"
  },
+ "name:Bundeswasserbauverwaltung": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Bundeswasserbauverwaltung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Bundeswasserbauverwaltung Vertreten Durch Das Amt Der Kärnter Landesregierung. Abt. 18 - Kompetenzzentrum Umwelt, Wasser Und Naturschutz - Unterabteilung Schww - Schutzwasserwirtschaft": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Bundeswasserbauverwaltung Vertreten Durch Das Amt Der Kärnter Landesregierung. Abt. 18 - Kompetenzzentrum Umwelt, Wasser Und Naturschutz - Unterabteilung Schww - Schutzwasserwirtschaft",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Bundwasserbauverwaltung Tirol, Baubezirksamt Reutte": {
+  "bundesland": "Tirol",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Bundwasserbauverwaltung Tirol, Baubezirksamt Reutte",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Bytefex E.U": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Bytefex E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:CIRCULAR ECONOMY FORUM AUSTRIA (CEFA)": {
   "bundesland": "Wien",
   "lat": null,
@@ -1796,6 +2748,108 @@
   "queried": "2026-10-23",
   "query": "CIRCULAR ECONOMY FORUM AUSTRIA (CEFA), Wien",
   "reason": "kein Treffer"
+ },
+ "name:Carbony GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Carbony GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ces Clean Energy Solutions GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ces Clean Energy Solutions GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Christian Lindenberger": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Christian Lindenberger",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Circular Economy Forum Austria (Cefa)": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Circular Economy Forum Austria (Cefa)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Circular House GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Circular House GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Cloud Nyne GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Cloud Nyne GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Cogvis Software Und Consulting GmbH": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "8, Prinz-Eugen-Straße, Wieden, Wien, 1040, Österreich",
+  "lat": 48.19674,
+  "lng": 16.37559,
+  "method": "cordis_name",
+  "name": "Cogvis Software Und Consulting GmbH",
+  "queried": "2026-12-03",
+  "query": "PRINZ EUGEN STRASSE 8-10/12 | 1040 | WIEN"
+ },
+ "name:Concular Österreich GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Concular Österreich GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Cs-Systems GmbH": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Cs-Systems GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DCNA -Disaster Competence Network Austria": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DCNA -Disaster Competence Network Austria",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DI Allmeier-DI Scheuvens OG": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Allmeier-DI Scheuvens OG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:DI Andrea Maria Mann": {
   "bundesland": "Wien",
@@ -1807,6 +2861,118 @@
   "query": "DI Andrea Maria Mann, Wien",
   "reason": "kein Treffer"
  },
+ "name:DI Dr. Wolfgang Otto Maria Guggenberger-Wilhelmer": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Dr. Wolfgang Otto Maria Guggenberger-Wilhelmer",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DI Johanna Ilse Digruber": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Johanna Ilse Digruber",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DI Karl Grimm": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Karl Grimm",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DI Lo Carla Christina Lung-Ying": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Lo Carla Christina Lung-Ying",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DI Maria Auböck": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Maria Auböck",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DI Maria Baumgartner": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Maria Baumgartner",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DI Patrick Lüftenegger": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Patrick Lüftenegger",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:DI Paul Richard Schweizer": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "DI Paul Richard Schweizer",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Danube Private University GmbH": {
+  "addresstype": "amenity",
+  "bundesland": "Niederösterreich",
+  "category": "amenity",
+  "found": "Danube Private University, 124, Steiner Landstraße, Förthof, Stein, Katastralgemeinde Stein, Egelsee, Krems an der Donau, Niederösterreich, 3500, Österreich",
+  "lat": 48.40027,
+  "lng": 15.57568,
+  "method": "cordis_name",
+  "name": "Danube Private University GmbH",
+  "queried": "2026-12-03",
+  "query": "STEINER LANDSTRASSE 124 | 3500 | KREMS-STEIN"
+ },
+ "name:Data Intelligence Offensive": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_name",
+  "name": "Data Intelligence Offensive",
+  "queried": "2026-12-03",
+  "query": "HINTERE ZOLLAMTSTRASSE 1 | 1030 | Wien",
+  "reason": "kein Treffer"
+ },
+ "name:Datenvorsprung GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Datenvorsprung GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Dietreiber E.U": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Dietreiber E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Digital Findet Stadt GmbH": {
   "bundesland": "Wien",
   "lat": null,
@@ -1816,6 +2982,78 @@
   "queried": "2026-10-23",
   "query": "Digital Findet Stadt GmbH, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Dipl.-Ing. Ralf Dopheide E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Dipl.-Ing. Ralf Dopheide E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Dipl.-Ing. Wolfgang Winter Herbert": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Dipl.-Ing. Wolfgang Winter Herbert",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Distelverein": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Distelverein",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Dr. Lunzer Energie Und Umwelt E.U": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Dr. Lunzer Energie Und Umwelt E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Dr.In Roswitha Hofmann Uebergrenzendenken-Forschung & Wissenschaftliche Beratung E.U": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Dr.In Roswitha Hofmann Uebergrenzendenken-Forschung & Wissenschaftliche Beratung E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Drexel Reduziert GmbH": {
+  "bundesland": "Vorarlberg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Drexel Reduziert GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:E-Mobilitätszentrum 4U GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "E-Mobilitätszentrum 4U GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:E.Gon GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "E.Gon GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:E7 GMBH": {
   "addresstype": "place",
@@ -1829,6 +3067,156 @@
   "queried": "2026-10-23",
   "query": "HASENGASSE 12/2 | 1100 | WIEN"
  },
+ "name:E7 GmbH": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "10-12, Hasengasse, Neues Landgut, Katastralgemeinde Favoriten, Favoriten, Wien, 1100, Österreich",
+  "lat": 48.17951,
+  "lng": 16.37185,
+  "method": "cordis_name",
+  "name": "E7 GmbH",
+  "queried": "2026-12-03",
+  "query": "HASENGASSE 12/2 | 1100 | WIEN"
+ },
+ "name:Ecb Energy Consulting Business GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ecb Energy Consulting Business GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ecop Technologies GmbH": {
+  "addresstype": "residential",
+  "bundesland": "Niederösterreich",
+  "category": "highway",
+  "found": "IZ-NÖ-Süd Straße 2, ecoplus Wirtschaftspark IZ NÖ-Süd, Katastralgemeinde Wiener Neudorf, Wiener Neudorf, Bezirk Mödling, Niederösterreich, 2351, Österreich",
+  "lat": 48.07298,
+  "lng": 16.31572,
+  "method": "cordis_name",
+  "name": "Ecop Technologies GmbH",
+  "queried": "2026-12-03",
+  "query": "IZ NÖ-Süd, Ricoweg Obj. M37 | 2351 | Wiener Neudorf"
+ },
+ "name:Ee-Volution": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ee-Volution",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Eennovation-Verein Zur Förderung Regionaler Innovationen In Den Bereichen Erneubarer Energien Und Umwelt": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Eennovation-Verein Zur Förderung Regionaler Innovationen In Den Bereichen Erneubarer Energien Und Umwelt",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ees Energy Environment Solutions GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ees Energy Environment Solutions GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ehmayer-Rosinak Cornelia Friederike Dr": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ehmayer-Rosinak Cornelia Friederike Dr",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Eigensinn - Veränderung Raum Geben E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Eigensinn - Veränderung Raum Geben E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Einszueins Architektur ZT GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Einszueins Architektur ZT GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Eisler ZT GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Eisler ZT GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ekut GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ekut GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Element Design - Stephan Breier E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Element Design - Stephan Breier E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Em.Univ.-Prof. Dipl.-Ing. Dr.Techn. Architekt Horst Gamerith": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Em.Univ.-Prof. Dipl.-Ing. Dr.Techn. Architekt Horst Gamerith",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Emrich Consulting ZT-GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Emrich Consulting ZT-GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Energieagentur Der Regionen (Rena)": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Energieagentur Der Regionen (Rena)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Energieinstitut Vorarlberg": {
+  "bundesland": "Vorarlberg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Energieinstitut Vorarlberg",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Energieinstitut an der Johannes Kepler Universität Linz": {
   "bundesland": "Oberösterreich",
   "lat": null,
@@ -1838,6 +3226,42 @@
   "queried": "2026-10-23",
   "query": "Energieinstitut an der Johannes Kepler Universität Linz, Linz",
   "reason": "kein Treffer"
+ },
+ "name:Energiewerkstatt GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Energiewerkstatt GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Energyfamily GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Energyfamily GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Erika Kindermann GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Erika Kindermann GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ernst Rainer - Büro Für Resiliente Raum- Und Stadtentwicklung E.U": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ernst Rainer - Büro Für Resiliente Raum- Und Stadtentwicklung E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Eutropian GmbH": {
   "addresstype": "place",
@@ -1850,6 +3274,24 @@
   "name": "Eutropian GmbH",
   "queried": "2026-10-23",
   "query": "MARXERGASSE 24/STEIGE 2 | 1030 | WIEN"
+ },
+ "name:Evn Energieservices GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Evn Energieservices GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Evn Energievertrieb GmbH & Co KG": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Evn Energievertrieb GmbH & Co KG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:FH Campus Wien": {
   "addresstype": "amenity",
@@ -1883,6 +3325,187 @@
   "query": "Fachhochschule St. Pölten GmbH, St. Pölten",
   "reason": "kein Treffer"
  },
+ "name:Feist Wolfgang Walter Josef": {
+  "bundesland": "Tirol",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Feist Wolfgang Walter Josef",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Fetka Augustin Johann": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Fetka Augustin Johann",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Fmkonzept GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Fmkonzept GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Forschung Bauhandwerk Burgenland (Fbb)": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Forschung Bauhandwerk Burgenland (Fbb)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Forschungs- Und Ausbildungszentrum Für Arbeit Und Technik - Fazat": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Forschungs- Und Ausbildungszentrum Für Arbeit Und Technik - Fazat",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Forschungsverein Klimaverbund": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Forschungsverein Klimaverbund",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Forschungsverein Steine-Keramik": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Forschungsverein Steine-Keramik",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Fuscher Freges GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Fuscher Freges GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Gartenpolylog - Gärtner:Innen Der Welt Kooperieren": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Gartenpolylog - Gärtner:Innen Der Welt Kooperieren",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Gebäudetechnik Kainer GmbH": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Gebäudetechnik Kainer GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Geiair E.U": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Geiair E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Gemeinnützige Wohn- Und Siedlungsgenossenschaft Ennstal Registrierte Genossenschaft Mit Beschränkter Haftung Liezen": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Gemeinnützige Wohn- Und Siedlungsgenossenschaft Ennstal Registrierte Genossenschaft Mit Beschränkter Haftung Liezen",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Geothermie Österreich": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Geothermie Österreich",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Gizmocraft, Design And Technology GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Gizmocraft, Design And Technology GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Grat - Center For Appropiate Technology": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Grat - Center For Appropiate Technology",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Grat - Gruppe Zur Förderung Der Angepassten Technologie, Center For Appropriate Technology": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Grat - Gruppe Zur Förderung Der Angepassten Technologie, Center For Appropriate Technology",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Greenonetec Solarindustrie GmbH": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Greenonetec Solarindustrie GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Grubits Christian Dipl.-Ing": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Grubits Christian Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Gruppe Angepasste Technologie": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Gruppe Angepasste Technologie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Güssing Energy Technologies GmbH": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_name",
+  "name": "Güssing Energy Technologies GmbH",
+  "queried": "2026-12-03",
+  "query": "WIENERSTRASSE 49 | 7540 | Gussing",
+  "reason": "kein Treffer"
+ },
  "name:HYDROGRID GmbH": {
   "bundesland": "Wien",
   "lat": null,
@@ -1892,6 +3515,114 @@
   "queried": "2026-10-23",
   "query": "HYDROGRID GmbH, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Habitat Wohnbau GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Habitat Wohnbau GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Hacon GmbH": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Hacon GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Hand GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Hand GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Haselsteiner Edeltraud": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Haselsteiner Edeltraud",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:He Building Innovation GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "He Building Innovation GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Heidenreich Michael": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Heidenreich Michael",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Hgr Haus Gebäude Regelung GmbH": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Hgr Haus Gebäude Regelung GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Hochschule Campus Wien Forschungs- Und Entwicklungs GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Hochschule Campus Wien Forschungs- Und Entwicklungs GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Holcim Cement Technical Center Vienna GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Holcim Cement Technical Center Vienna GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Holzbau Simlinger GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Holzbau Simlinger GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Hyfish GmbH": {
+  "bundesland": "Tirol",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Hyfish GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Höllbacher Lisa Maria": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Höllbacher Lisa Maria",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:IBO - Österreichisches Institut für Baubiologie und -ökologie": {
   "addresstype": "office",
@@ -1951,6 +3682,15 @@
   "queried": "2026-10-23",
   "query": "Schlossplatz  1 | 2361 | Laxenburg"
  },
+ "name:Ibo - Österreichisches Institut Für Bauen Und Ökologie GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ibo - Österreichisches Institut Für Bauen Und Ökologie GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Infrared City GmbH": {
   "addresstype": "tourism",
   "bundesland": "Wien",
@@ -1962,6 +3702,78 @@
   "name": "Infrared City GmbH",
   "queried": "2026-10-23",
   "query": "GUMPENDORFER STRASSE 91 TOP 12 | 1060 | WIEN"
+ },
+ "name:Ing. Andreas Karner": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ing. Andreas Karner",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ing. Günter Lang": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ing. Günter Lang",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ing. Karin Danek": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ing. Karin Danek",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ing. Siegfried Stark": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ing. Siegfried Stark",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ingenieurbüro Robert Zöchling E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ingenieurbüro Robert Zöchling E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Innov8 GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Innov8 GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Innovaholz GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Innovaholz GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Institut Für Partizipative Sozialforschung": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Institut Für Partizipative Sozialforschung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Institut für Konfliktforschung": {
   "addresstype": "office",
@@ -1985,6 +3797,186 @@
   "query": "IntelliEdge GmbH, Wien",
   "reason": "kein Treffer"
  },
+ "name:Intelliedge GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Intelliedge GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Interessensgemeinschaft Fahrrad - Die Radvokaten": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Interessensgemeinschaft Fahrrad - Die Radvokaten",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:International Institute For Applied System Analysis (Iiasa)": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "International Institute For Applied System Analysis (Iiasa)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Invios GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Invios GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ispace Plus GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ispace Plus GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ivalu Gesellschaft GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ivalu Gesellschaft GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Johannes Kepler Universität Linz": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Johannes Kepler Universität Linz",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kairos - Institut Für Wirkungsforschung Und Entwicklung": {
+  "bundesland": "Vorarlberg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kairos - Institut Für Wirkungsforschung Und Entwicklung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kantonsspital St.Gallen": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kantonsspital St.Gallen",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Karres Technisches Büro GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Karres Technisches Büro GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kastlunger Ulrich Bakk": {
+  "bundesland": "Tirol",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kastlunger Ulrich Bakk",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Keul Alexander Dr": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Keul Alexander Dr",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kleboth Und Dollnig ZT GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kleboth Und Dollnig ZT GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kleinkraft OG": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kleinkraft OG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kofranek Manfred Dr": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kofranek Manfred Dr",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kronawetter Philipp": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kronawetter Philipp",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kräftner Joachim Peter Dipl.-Ing": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kräftner Joachim Peter Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kuhn Friederike": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kuhn Friederike",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Kärntner Betriebsansiedlungs- Und Beteiligungsgesellschaft GmbH": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Kärntner Betriebsansiedlungs- Und Beteiligungsgesellschaft GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Köllner Silvia": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Köllner Silvia",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:LAUT - Landschaftsarchitektur und urbane Transformation OG": {
   "bundesland": "Wien",
   "lat": null,
@@ -2004,6 +3996,15 @@
   "queried": "2026-10-23",
   "query": "LEA GmbH, Mühldorf bei Feldbach",
   "reason": "kein Treffer"
+ },
+ "name:Land Schafft Wasser": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Land Schafft Wasser",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Landeshauptstadt Graz": {
   "addresstype": "club",
@@ -2038,6 +4039,123 @@
   "query": "Landeshauptstadt Linz, Linz",
   "reason": "kein Treffer"
  },
+ "name:Landeshauptstadt Linz Geschäftsbereich Planung, Technik Und Umwelt": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Landeshauptstadt Linz Geschäftsbereich Planung, Technik Und Umwelt",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Landeskrankenanstalten-Betriebs- Gesellschaft - Kabeg": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Landeskrankenanstalten-Betriebs- Gesellschaft - Kabeg",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Landsklinik Für Kinder- Und Jugenheilkunde": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Landsklinik Für Kinder- Und Jugenheilkunde",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Lassacher Sebastian": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Lassacher Sebastian",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Laut - Landschaftsarchitektur Und Urbane Transformation OG": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Laut - Landschaftsarchitektur Und Urbane Transformation OG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Lea GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Lea GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Leonhartsberger Kurt Msc": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Leonhartsberger Kurt Msc",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Limberggarten GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Limberggarten GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Lorenz Florian Otto Mag": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Lorenz Florian Otto Mag",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ludwig Boltzmann Gesellschaft": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ludwig Boltzmann Gesellschaft",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ludwig Boltzmann Gesellschaft - Österreichische Vereinigung Zur Förderung Der Wissenschaftlichen Forschung Lbi Applied Diagnostics": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ludwig Boltzmann Gesellschaft - Österreichische Vereinigung Zur Förderung Der Wissenschaftlichen Forschung Lbi Applied Diagnostics",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ludwig Boltzmann Gesellschaft - Österreichische Vereinigung Zur Förderung Der Wissenschaftlichen Forschung Lbi Digital Health And Patient Safety": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ludwig Boltzmann Gesellschaft - Österreichische Vereinigung Zur Förderung Der Wissenschaftlichen Forschung Lbi Digital Health And Patient Safety",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:M2S Rechtsanwälte GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "M2S Rechtsanwälte GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:MAGK aichholzer / klein ZT-OG": {
   "bundesland": "Wien",
   "lat": null,
@@ -2047,6 +4165,231 @@
   "queried": "2026-10-23",
   "query": "MAGK aichholzer / klein ZT-OG, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Mach Energiegesellschaft GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Mach Energiegesellschaft GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Machold Ulrike Maria Mag": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Machold Ulrike Maria Mag",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Mag. Andreas Breuss Msc": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Mag. Andreas Breuss Msc",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Mag. Peter Skolek": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Mag. Peter Skolek",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Magnetberg GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Magnetberg GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Markus Nebel Handelsvertretung GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Markus Nebel Handelsvertretung GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Materialnomaden GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Materialnomaden GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Maurer-Kollenz Manuela Dr": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Maurer-Kollenz Manuela Dr",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Medizinische Universität Graz Facheinheit Für Experimentelle Neurotraumatologie": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Medizinische Universität Graz Facheinheit Für Experimentelle Neurotraumatologie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Medizinische Universität Wien Section For Science Of Complex Systems": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Medizinische Universität Wien Section For Science Of Complex Systems",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Mk Landschaftsarchitektur E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Mk Landschaftsarchitektur E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Mobireg Innovationslabor GmbH": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Mobireg Innovationslabor GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Mobyome KG": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Mobyome KG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Moosmoar Energies OG": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Moosmoar Energies OG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Morgenjungs GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Morgenjungs GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Moura. Mobilität Und Raum E.U": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Moura. Mobilität Und Raum E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Müller Roland Frank Dipl.-Ing": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Müller Roland Frank Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Naku E.U": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Naku E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Nationalpark Oberösterreichische Kalkalpen GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Nationalpark Oberösterreichische Kalkalpen GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Nationalparkgesellschaft Neusiedler See - Seewinkel": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Nationalparkgesellschaft Neusiedler See - Seewinkel",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Naturschutzverein Hörfeld-Moor": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Naturschutzverein Hörfeld-Moor",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Neyer Brainworks GmbH": {
+  "bundesland": "Vorarlberg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Neyer Brainworks GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Nussmüller Werner Dipl.-Ing": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Nussmüller Werner Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Obereder/Staller Architektur ZT GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Obereder/Staller Architektur ZT GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Oikodrom - Forum Nachhaltige Stadt, Verein Für Neue Städtebaukultur": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Oikodrom - Forum Nachhaltige Stadt, Verein Für Neue Städtebaukultur",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Ordensklinikum Linz": {
   "addresstype": "amenity",
@@ -2060,6 +4403,51 @@
   "queried": "2026-10-23",
   "query": "Ordensklinikum Linz, Linz"
  },
+ "name:Organisation For International Dialogue And Conflict Management - Idc": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Organisation For International Dialogue And Conflict Management - Idc",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Pammer Michael Ing": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Pammer Michael Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Paraloq Analytics GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Paraloq Analytics GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Pathologie-Labor Dr. Peter Obrist - Dr. Thomas Brunhuber OG": {
+  "bundesland": "Tirol",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Pathologie-Labor Dr. Peter Obrist - Dr. Thomas Brunhuber OG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Pflanzensoziologisches Institut": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Pflanzensoziologisches Institut",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:PlanSinn Planung & Kommunikation GmbH": {
   "bundesland": "Wien",
   "lat": null,
@@ -2069,6 +4457,42 @@
   "queried": "2026-10-23",
   "query": "PlanSinn Planung & Kommunikation GmbH, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Planungsteam E-Plus GmbH": {
+  "bundesland": "Vorarlberg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Planungsteam E-Plus GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Platzer.Wieczorek.Architekten.ZT-GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Platzer.Wieczorek.Architekten.ZT-GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Pmc - Gebäudetechnik GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Pmc - Gebäudetechnik GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Pöcklhofer Johannes": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Pöcklhofer Johannes",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:RENOWAVE.AT eG": {
   "bundesland": "Wien",
@@ -2090,6 +4514,96 @@
   "query": "RIANA Therapeutics GmbH, Wien",
   "reason": "kein Treffer"
  },
+ "name:Rajek Isolde Dipl.-Ing": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Rajek Isolde Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Raum & Kommunikation GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Raum & Kommunikation GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Raumbild Ingenieurbüro Für Raumplanung E.U": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Raumbild Ingenieurbüro Für Raumplanung E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Raumcoop - Kooperative Für Leistbare Geteilte Raumnutzungen": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Raumcoop - Kooperative Für Leistbare Geteilte Raumnutzungen",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Raumposition GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Raumposition GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Redstep E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Redstep E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Reinprecht Ute Dipl.-Ing": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Reinprecht Ute Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Repnik Gerhard Ing": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Repnik Gerhard Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Resch Clemens Christian Dipl.-Ing": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Resch Clemens Christian Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Rewe Austria Fleischwaren GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Rewe Austria Fleischwaren GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Rhomberg Bau Wien GmbH": {
   "bundesland": "Wien",
   "lat": null,
@@ -2099,6 +4613,117 @@
   "queried": "2026-10-23",
   "query": "Rhomberg Bau Wien GmbH, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Risc Software GmbH": {
+  "addresstype": "building",
+  "bundesland": "Oberösterreich",
+  "category": "building",
+  "found": "Business Campus One, 32a, Softwarepark, Veichter, Hagenberg im Mühlkreis, Bezirk Freistadt, Oberösterreich, 4232, Österreich",
+  "lat": 48.37028,
+  "lng": 14.51379,
+  "method": "cordis_name",
+  "name": "Risc Software GmbH",
+  "queried": "2026-12-03",
+  "query": "SOFTWAREPARK 32a | 4232 | HAGENBERG"
+ },
+ "name:Rock Martin": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Rock Martin",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Roland Honeder": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Roland Honeder",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Romm Matthias Thomas Dipl.-Ing": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Romm Matthias Thomas Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Ruvi E.U": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ruvi E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Sadri Bau GmbH": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Sadri Bau GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Sanela Pansinger - Adasca E.U": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Sanela Pansinger - Adasca E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Saurugg Herbert": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Saurugg Herbert",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Sautter Sebastian David DI": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Sautter Sebastian David DI",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Sautter ZT GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Sautter ZT GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Scharinger Consulting E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Scharinger Consulting E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Schwingshandl Albert": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Schwingshandl Albert",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Schöberl & Pöll GmbH": {
   "bundesland": "Wien",
@@ -2110,6 +4735,135 @@
   "query": "Schöberl & Pöll GmbH, Wien",
   "reason": "kein Treffer"
  },
+ "name:Sima Consulting GmbH": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Sima Consulting GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Sitelog Austria GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Sitelog Austria GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Smarter Than Car - Verein Zur Erforschung, Innovation Und Förderung Post-Fossiler Mobilität Und Sozial-Ökologischer Transformation": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Smarter Than Car - Verein Zur Erforschung, Innovation Und Förderung Post-Fossiler Mobilität Und Sozial-Ökologischer Transformation",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:So-Strom GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "So-Strom GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Software Competence Center Hagenberg GmbH": {
+  "addresstype": "building",
+  "bundesland": "Oberösterreich",
+  "category": "building",
+  "found": "Business Campus One, 32a, Softwarepark, Veichter, Hagenberg im Mühlkreis, Bezirk Freistadt, Oberösterreich, 4232, Österreich",
+  "lat": 48.37028,
+  "lng": 14.51379,
+  "method": "cordis_name",
+  "name": "Software Competence Center Hagenberg GmbH",
+  "queried": "2026-12-03",
+  "query": "SOFTWAREPARK 32 A | 4232 | HAGENBERG"
+ },
+ "name:Sommer Bernhard Dipl.-Ing": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Sommer Bernhard Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Sonnentherme Lutzmannsburg-Frankenau GmbH": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Sonnentherme Lutzmannsburg-Frankenau GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Space And Place - Kulturelle Raumgestaltung": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Space And Place - Kulturelle Raumgestaltung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:St. Pöltner Wasserwerksgenossenschaft": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "St. Pöltner Wasserwerksgenossenschaft",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:St. Ruprecht - Weiz Industrieansiedlungs GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "St. Ruprecht - Weiz Industrieansiedlungs GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stadler Sensorik, Cnc-Technik GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stadler Sensorik, Cnc-Technik GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stadt Graz Umweltamt": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stadt Graz Umweltamt",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stadt Wien - Ma 23 - Wirtschaft, Arbeit Und Statistik": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stadt Wien - Ma 23 - Wirtschaft, Arbeit Und Statistik",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stadt Wien - Stadtentwicklung Und Stadtplanung": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stadt Wien - Stadtentwicklung Und Stadtplanung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Stadt Wien, Wiener Gewsser": {
   "bundesland": "Wien",
   "lat": null,
@@ -2119,6 +4873,15 @@
   "queried": "2026-10-23",
   "query": "Stadt Wien, Wiener Gewsser, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Stadtgemeinde Feldbach": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stadtgemeinde Feldbach",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Stadtgemeinde Kapfenberg": {
   "addresstype": "amenity",
@@ -2132,6 +4895,33 @@
   "queried": "2026-10-23",
   "query": "Stadtgemeinde Kapfenberg, Kapfenberg"
  },
+ "name:Stadtgemeinde Mistelbach An Der Zaya": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stadtgemeinde Mistelbach An Der Zaya",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stadtgemeinde Salzburg 05 - Raumplanung Und Baubehörde": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stadtgemeinde Salzburg 05 - Raumplanung Und Baubehörde",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stadtgemeinde Strasshof A.D.Nordbahn": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stadtgemeinde Strasshof A.D.Nordbahn",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Stadtgemeinde Villach": {
   "bundesland": "Kärnten",
   "lat": null,
@@ -2141,6 +4931,72 @@
   "queried": "2026-10-23",
   "query": "Stadtgemeinde Villach, Villach",
   "reason": "kein Treffer"
+ },
+ "name:Stc Development GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stc Development GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Steiermärkisches Landesweingut Silberberg": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Steiermärkisches Landesweingut Silberberg",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stieglmayer Gebäudeverwaltung E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stieglmayer Gebäudeverwaltung E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stockinger Johannes Thomas Dipl.-Ing. (FH)": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stockinger Johannes Thomas Dipl.-Ing. (FH)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Stückler Stephan Alfred": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Stückler Stephan Alfred",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Superwien Urbanism ZT GmbH": {
+  "addresstype": "place",
+  "bundesland": "Wien",
+  "category": "place",
+  "found": "2, Lenaugasse, Buchfeld, Josefstadt, Katastralgemeinde Josefstadt, Josefstadt, Wien, 1080, Österreich",
+  "lat": 48.20939,
+  "lng": 16.35474,
+  "method": "cordis_name",
+  "name": "Superwien Urbanism ZT GmbH",
+  "queried": "2026-12-03",
+  "query": "Lenaugasse 2/4 | 1080 | Wien"
+ },
+ "name:Süba Bau Und Projekterrichtungs GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Süba Bau Und Projekterrichtungs GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:TIROLER INTERESSENVERBAND FUR PSYCHOSOZIALE INKLUSION": {
   "bundesland": "Tirol",
@@ -2152,6 +5008,177 @@
   "query": "TIROLER INTERESSENVERBAND FUR PSYCHOSOZIALE INKLUSION, Innsbruck",
   "reason": "kein Treffer"
  },
+ "name:Tb Stampfer GmbH": {
+  "bundesland": "Salzburg",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Tb Stampfer GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Tb-Starchel Ingenieurbüro-GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Tb-Starchel Ingenieurbüro-GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Tech Meets Legal GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Tech Meets Legal GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Graz - Gebäude Und Technik": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Graz - Gebäude Und Technik",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Graz - Institut Für Architekturtechnologie": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Graz - Institut Für Architekturtechnologie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Graz - Institut Für Gebäudelehre": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Graz - Institut Für Gebäudelehre",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Graz Institut Für Städtebau": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Graz Institut Für Städtebau",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Graz Institut Für Tragwerksentwurf": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Graz Institut Für Tragwerksentwurf",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Graz Institute Of Geodesy": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Graz Institute Of Geodesy",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Graz Labor Für Konstruktiven Ingenieurbau (Lki)": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Graz Labor Für Konstruktiven Ingenieurbau (Lki)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien - Tu Wien Bibliothek": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien - Tu Wien Bibliothek",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien Forschungsbereich Baugeschichte Und Bauforschung": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien Forschungsbereich Baugeschichte Und Bauforschung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien Future.Lab - Plattform Für Inter- Und Transdisziplinäre Lehre Und Forschung (E285)": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien Future.Lab - Plattform Für Inter- Und Transdisziplinäre Lehre Und Forschung (E285)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien Institut Für Architekturwissenschaften": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien Institut Für Architekturwissenschaften",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien Institut Für Computertechnik": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien Institut Für Computertechnik",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien Institut Für Materialchemie": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien Institut Für Materialchemie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien Institut Für Tragkonstruktionen": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien Institut Für Tragkonstruktionen",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien Institut Für Verkehrswissenschaften": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien Institut Für Verkehrswissenschaften",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Technische Universität Wien Pilotfabrik Industrie 4.0 - E057-03": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Technische Universität Wien Pilotfabrik Industrie 4.0 - E057-03",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Temel Robert Michael Mag.": {
   "bundesland": "Wien",
   "lat": null,
@@ -2161,6 +5188,211 @@
   "queried": "2026-10-23",
   "query": "Temel Robert Michael Mag., Wien",
   "reason": "kein Treffer"
+ },
+ "name:Thinkport Vienna - Logistics Innovations Hub. Verein Zur Förderung Von Innovationen In Der Logistik": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Thinkport Vienna - Logistics Innovations Hub. Verein Zur Förderung Von Innovationen In Der Logistik",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Thomas Schwarzl IT Consulting": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Thomas Schwarzl IT Consulting",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Tiger Coatings GmbH & Co. KG": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Tiger Coatings GmbH & Co. KG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Tisserand Alain, Claude": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Tisserand Alain, Claude",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Tk Powerrenew GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Tk Powerrenew GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Treebee-Iring Süss E.U": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Treebee-Iring Süss E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Trigonplan Planungs- Und Beratungsgesellschaft Für Landschaftsökologie Und Technischen Umweltschutz GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Trigonplan Planungs- Und Beratungsgesellschaft Für Landschaftsökologie Und Technischen Umweltschutz GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Troy Juri Norbert": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Troy Juri Norbert",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Umit Tirol - Private Universität Für Gesundheitswissenschaften Und -Technologie GmbH": {
+  "addresstype": "office",
+  "bundesland": "Tirol",
+  "category": "office",
+  "found": "Eduard Wallnöfer-Zentrum, 1, Milser Straße, Hall in Tirol, Bezirk Innsbruck-Land, Tirol, 6060, Österreich",
+  "lat": 47.28387,
+  "lng": 11.51741,
+  "method": "cordis_name",
+  "name": "Umit Tirol - Private Universität Für Gesundheitswissenschaften Und -Technologie GmbH",
+  "queried": "2026-12-03",
+  "query": "EDUARD WALLNOEFER ZENTRUM 1 | 6060 | HALL IN TYROL"
+ },
+ "name:Universität Für Bodenkultur Wien Institut Für Umweltbiotechnologie": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Für Bodenkultur Wien Institut Für Umweltbiotechnologie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Für Bodenkultur Wien Zentrum Für Globalen Wandel Und Nachhaltigkeit": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Für Bodenkultur Wien Zentrum Für Globalen Wandel Und Nachhaltigkeit",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Graz - Direktion Für Ressourcen Und Planung": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Graz - Direktion Für Ressourcen Und Planung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Graz Forschungsmanagement Und -Service": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Graz Forschungsmanagement Und -Service",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Graz Institut Für Psychologie": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Graz Institut Für Psychologie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Graz Institut Für Umweltsystemwissenschaften": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Graz Institut Für Umweltsystemwissenschaften",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Graz Rce Graz-Styria - Bildung Für Nachhaltige Entwicklung": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Graz Rce Graz-Styria - Bildung Für Nachhaltige Entwicklung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Graz Wegener Center Für Klima Und Globalen Wandel": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Graz Wegener Center Für Klima Und Globalen Wandel",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Innsbruck": {
+  "addresstype": "building",
+  "bundesland": "Oberösterreich",
+  "category": "building",
+  "found": "Bruno-Sander-Haus, 52f, Innrain, Innenstadt, Innsbruck, Tirol, 6020, Österreich",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_name",
+  "name": "Universität Innsbruck",
+  "queried": "2026-12-03",
+  "query": "INNRAIN 52 | 6020 | Innsbruck",
+  "reason": "liegt in Tirol, nicht in Oberösterreich"
+ },
+ "name:Universität Innsbruck Institut Für Ökologie": {
+  "bundesland": "Tirol",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Innsbruck Institut Für Ökologie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Innsbruck – Arbeitsbereich Wasserbau": {
+  "bundesland": "Tirol",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Innsbruck – Arbeitsbereich Wasserbau",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Linz Socio-Ecological Transformation Lab (Set-Lab)": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Linz Socio-Ecological Transformation Lab (Set-Lab)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Linz Vizerektorat Für Campusentwicklung, Digitalisierung Und Nachhaltigkeit": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Linz Vizerektorat Für Campusentwicklung, Digitalisierung Und Nachhaltigkeit",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Universität Salzburg": {
   "addresstype": "building",
@@ -2174,6 +5406,33 @@
   "queried": "2026-10-23",
   "query": "Universität Salzburg, Salzburg"
  },
+ "name:Universität Wien Forschungsservice Und Nachwuchsförderung": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Wien Forschungsservice Und Nachwuchsförderung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Wien Institut Für Pflegewissenschaft": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Wien Institut Für Pflegewissenschaft",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Universität Wien Institut Für Wirtschaftssoziologie": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Universität Wien Institut Für Wirtschaftssoziologie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Universität für Weiterbildung Krems": {
   "addresstype": "amenity",
   "bundesland": "Niederösterreich",
@@ -2186,6 +5445,24 @@
   "queried": "2026-10-23",
   "query": "DR KARL DORREK STRASSE 30 | 3500 | KREMS"
  },
+ "name:Uponor Vertriebs GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Uponor Vertriebs GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Urban Estate Immobilien GmbH": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Urban Estate Immobilien GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:VISION5 OG": {
   "bundesland": "Steiermark",
   "lat": null,
@@ -2195,6 +5472,51 @@
   "queried": "2026-10-23",
   "query": "VISION5 OG, Graz",
   "reason": "kein Treffer"
+ },
+ "name:Verein Regentropfen": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Verein Regentropfen",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Verein Zur Förderung Der Höheren Technischen Bundeslehranstalt Klagenfurt Lastenstraße": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Verein Zur Förderung Der Höheren Technischen Bundeslehranstalt Klagenfurt Lastenstraße",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Verein Zur Förderung Der Interkommunalen Zusammenarbeit Für Den Zentralraum Kärntens": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Verein Zur Förderung Der Interkommunalen Zusammenarbeit Für Den Zentralraum Kärntens",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Verein Zur Förderung Der Klimaneutralität Im Kahlenbergerdörfl [Klimadörfl]": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Verein Zur Förderung Der Klimaneutralität Im Kahlenbergerdörfl [Klimadörfl]",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Vereinigung Der Österreichischen Zementindustrie": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Vereinigung Der Österreichischen Zementindustrie",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Verkehrsverbund Ost-Region (VOR) Gesellschaft m.b.H.": {
   "bundesland": "Wien",
@@ -2206,6 +5528,42 @@
   "query": "Verkehrsverbund Ost-Region (VOR) Gesellschaft m.b.H., Wien",
   "reason": "kein Treffer"
  },
+ "name:Veterinärmedizinische Universität Wien Büro Für Forschungsförderung Und Innovation (Ffi)": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Veterinärmedizinische Universität Wien Büro Für Forschungsförderung Und Innovation (Ffi)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Vision5 OG": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Vision5 OG",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Vkfg Villacher Klimafit GmbH": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Vkfg Villacher Klimafit GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Voit Stefan": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Voit Stefan",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:WasserCluster Lunz - Biologische Station GmbH": {
   "bundesland": "Niederösterreich",
   "lat": null,
@@ -2215,6 +5573,124 @@
   "queried": "2026-10-23",
   "query": "WasserCluster Lunz - Biologische Station GmbH, Lunz am See",
   "reason": "kein Treffer"
+ },
+ "name:Wasserverband Lavant": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Wasserverband Lavant",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Wasserwerksgenossenschaft Am Altmanndorfer Wehr": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Wasserwerksgenossenschaft Am Altmanndorfer Wehr",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Wasserwerksverein Der Werksbesitzer Am Kamp Von Rosenburg Bis Zur Einmündung In Die Donau": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Wasserwerksverein Der Werksbesitzer Am Kamp Von Rosenburg Bis Zur Einmündung In Die Donau",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Weber Nina Maria Dipl.-Ing": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Weber Nina Maria Dipl.-Ing",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Wehrvbd Herzogenburg": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Wehrvbd Herzogenburg",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Weideverein Ramsargebiet Lafnitztal": {
+  "bundesland": "Burgenland",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Weideverein Ramsargebiet Lafnitztal",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Weinland Agrar GmbH": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Weinland Agrar GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Weizer Energie- Innovations- Zentrum GmbH": {
+  "addresstype": "building",
+  "bundesland": "Steiermark",
+  "category": "building",
+  "found": "30, Franz-Pichler-Straße, Radmannsdorf, Katastralgemeinde Weiz, Preding, Weiz, Bezirk Weiz, Steiermark, 8160, Österreich",
+  "lat": 47.21532,
+  "lng": 15.63094,
+  "method": "cordis_name",
+  "name": "Weizer Energie- Innovations- Zentrum GmbH",
+  "queried": "2026-12-03",
+  "query": "FRANZ PICHLER STRASSE 30 | 8160 | WEIZ"
+ },
+ "name:What'S Next Foresight & Innovation E.U": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "What'S Next Foresight & Innovation E.U",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Wienerberger Österreich GmbH": {
+  "addresstype": "building",
+  "bundesland": "Wien",
+  "category": "building",
+  "found": "Wienerberger Ziegelindustrie, 2, Hauptstraße, Katastralgemeinde Hennersdorf, Hennersdorf, Bezirk Mödling, Niederösterreich, 2332, Österreich",
+  "lat": null,
+  "lng": null,
+  "method": "cordis_name",
+  "name": "Wienerberger Österreich GmbH",
+  "queried": "2026-12-03",
+  "query": "HAUPTSTRASSE 2 | 2332 | Hennersdorf",
+  "reason": "liegt in Niederösterreich, nicht in Wien"
+ },
+ "name:Wienit GmbH": {
+  "addresstype": "office",
+  "bundesland": "Wien",
+  "category": "office",
+  "found": "Orbi Tower, 13, Thomas-Klestil-Platz, TownTown, Erdberg, Katastralgemeinde Landstraße, Landstraße, Wien, 1030, Österreich",
+  "lat": 48.19263,
+  "lng": 16.41312,
+  "method": "cordis_name",
+  "name": "Wienit GmbH",
+  "queried": "2026-12-03",
+  "query": "Thomas-Klestil-Platz 13 | 1030 | Wien"
+ },
+ "name:Wirtschaftsuniversität Wien Institut Für Produktionsmanagement": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Wirtschaftsuniversität Wien Institut Für Produktionsmanagement",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Wohnfonds - Wiener Stadtwerke Entwicklungs GmbH": {
   "bundesland": "Wien",
@@ -2226,6 +5702,24 @@
   "query": "Wohnfonds - Wiener Stadtwerke Entwicklungs GmbH, Wien",
   "reason": "kein Treffer"
  },
+ "name:Wohnprojekt Vis-À-Wien": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Wohnprojekt Vis-À-Wien",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Women In Artificial Intelligence Austria (Frauen In Künstlicher Intelligenz Österreich)": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Women In Artificial Intelligence Austria (Frauen In Künstlicher Intelligenz Österreich)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
  "name:Wonderland - platform for european architecture": {
   "bundesland": "Wien",
   "lat": null,
@@ -2235,6 +5729,24 @@
   "queried": "2026-10-23",
   "query": "Wonderland - platform for european architecture, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Wup ZT GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Wup ZT GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Wörtl - Gößler Jutta Mag": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Wörtl - Gößler Jutta Mag",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Wörtl - Gößler Jutta Mag.": {
   "bundesland": "Wien",
@@ -2257,6 +5769,42 @@
   "name": "YGION Biomedical GmbH",
   "queried": "2026-10-23",
   "query": "YGION Biomedical GmbH, Wien"
+ },
+ "name:Ygion Biomedical GmbH": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Ygion Biomedical GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Z Plus B - Gemeinschaftliches Wohnen In Graz": {
+  "bundesland": "Steiermark",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Z Plus B - Gemeinschaftliches Wohnen In Graz",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Zentralanstalt Für Meteorologie Und Geodynamik (Zamg) - Teilrechtsfähige Einrichtung Des Bundes": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Zentralanstalt Für Meteorologie Und Geodynamik (Zamg) - Teilrechtsfähige Einrichtung Des Bundes",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Zima Farming Innovation GmbH": {
+  "bundesland": "Oberösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Zima Farming Innovation GmbH",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:aitiologic GmbH": {
   "bundesland": "Wien",
@@ -2433,6 +5981,60 @@
   "queried": "2026-10-23",
   "query": "ÖSB Consulting GmbH, Wien",
   "reason": "kein Treffer"
+ },
+ "name:Öko Region Südliches Waldviertel": {
+  "bundesland": "Niederösterreich",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Öko Region Südliches Waldviertel",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Österreichische Akademie Der Wissenschaften Institut Für Schallforschung": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Österreichische Akademie Der Wissenschaften Institut Für Schallforschung",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Österreichische Akademie Der Wissenschaften Mbi - Marietta-Blau-Institut Für Teilchenphysik Der Österreichischen Akademie Der Wissenschaften": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Österreichische Akademie Der Wissenschaften Mbi - Marietta-Blau-Institut Für Teilchenphysik Der Österreichischen Akademie Der Wissenschaften",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Österreichische Bodenkundliche Gesellschaft (Öbg), Austrian Soil Science Society (Asss)": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Österreichische Bodenkundliche Gesellschaft (Öbg), Austrian Soil Science Society (Asss)",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Österreichische Forschungsstiftung Für Internationale Entwicklung - Öfse": {
+  "bundesland": "Wien",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Österreichische Forschungsstiftung Für Internationale Entwicklung - Öfse",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
+ },
+ "name:Österreichischer Verband Grüner Krankenhäuser": {
+  "bundesland": "Kärnten",
+  "lat": null,
+  "lng": null,
+  "method": "none",
+  "name": "Österreichischer Verband Grüner Krankenhäuser",
+  "queried": "2026-12-03",
+  "reason": "keine CORDIS-Adresse (Export-Organisation)"
  },
  "name:Österreichisches Forschungsinstitut für Chemie und Technik, kurz Österreichisches Forschungsinstitut, abgekürzt OFI": {
   "bundesland": "Wien",

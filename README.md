@@ -23,21 +23,27 @@ und ersetzt sie nicht. Die Präsentation zählt Projekte, der Explorer zeigt Bet
 
 ## Daten erzeugen
 
-Die Karte liest `data/*.json`. Diese Dateien entstehen aus dem kuratierten Quell-Workbook
+Die Karte liest `data/*.json`. Diese Dateien entstehen aus dem Export der Mission-Labeling-Datenbank
 (liegt lokal, nicht im Repo) und den CORDIS-Bulk-Exporten:
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-cp .env.example .env              # Pfad zum Workbook eintragen
+cp .env.example .env              # Ordner des Datenbank-Exports eintragen
 ./fetch_sources.sh                # CORDIS + Bundesländer-Grenzen nach cache/
-.venv/bin/python build_explorer_data.py   # -> data/*.json, Bericht in reports/
-.venv/bin/python geocode_orgs.py          # Adressen für Punkte auf Ortsebene (Netz, nur Neues)
-.venv/bin/python build_explorer_data.py   # nochmals, damit die Adresspunkte übernommen werden
-.venv/bin/python check_explorer_data.py   # Prüfungen, Exit-Code 1 bei Fehlern
+.venv/bin/python geocode_municipalities.py  # Ortsmittelpunkt je Gemeinde (Netz, nur Neues)
+.venv/bin/python build_explorer_data.py     # -> data/*.json, Bericht in reports/
+.venv/bin/python geocode_orgs.py            # Adressen für Punkte auf Ortsebene (Netz, nur Neues)
+.venv/bin/python build_explorer_data.py     # nochmals, damit die Adresspunkte übernommen werden
+.venv/bin/python check_explorer_data.py     # Prüfungen, Exit-Code 1 bei Fehlern
 ```
 
-Für EU-Projekte ist CORDIS die Quelle (Rollen, Förderung, Daten, Kurzbeschreibung).
-Natürliche Personen (meist Einzelunternehmen) erscheinen so, wie CORDIS sie veröffentlicht.
+Der Export entscheidet, welche Projekte erscheinen und mit welcher Mission (nur positive
+Expertenlabels). Für EU-Projekte bleibt CORDIS die Quelle für Rollen, Förderung, Daten und
+Kurzbeschreibung. Organisationen, für die der Export nur die Gemeinde kennt, stehen an ihrer
+recherchierten Adresse (`build_inputs/org_addresses.json`) oder am Ortsmittelpunkt; ohne Gemeinde
+erscheinen sie nur auf der Projektkarte. Zwei Projekte ohne Datenbank-Eintrag werden in
+`build_inputs/manual_projects.json` gepflegt. Natürliche Personen (meist Einzelunternehmen)
+erscheinen so, wie die Förderstelle sie veröffentlicht.
 
 ## Lokal ansehen und prüfen
 
@@ -56,8 +62,15 @@ Präsentation — steht in [docs/ENTSCHEIDUNGEN.md](docs/ENTSCHEIDUNGEN.md).
 
 ## Datenquellen
 
+- Projektauswahl und Missionen: Mission-Labeling-Datenbank der FFG (Export je Lauf)
 - [CORDIS](https://cordis.europa.eu/) — Horizon 2020 / Horizon Europe (CC BY 4.0)
-- [LIFE-Projektdatenbank](https://webgate.ec.europa.eu/life/publicWebsite/)
 - [FFG-Projektdatenbank](https://projekte.ffg.at/)
+- [FWF](https://www.fwf.ac.at/) — Projektdatenbank
+- [WWTF](https://www.wwtf.at/)
+- [LIFE-Projektdatenbank](https://webgate.ec.europa.eu/life/publicWebsite/)
+- [Netzwerk Zukunftsraum Land](https://www.zukunftsraumland.at/)
+- [EU-Innovationsfonds](https://climate.ec.europa.eu/eu-action/eu-funding-climate-action/innovation-fund_en)
+- Gemeindekennziffern, Gemeinden, Bundesländer: Quelle: STATISTIK AUSTRIA (CC BY 4.0)
+- Ortsmittelpunkte und Adressen geokodiert mit [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL)
 
 Für Rückfragen: [ffg.at](https://www.ffg.at)

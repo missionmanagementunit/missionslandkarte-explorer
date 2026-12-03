@@ -1,0 +1,61 @@
+{
+ "_comment": "Projekte ohne Eintrag in der Datenbank, von Hand gepflegt (Entscheidung E15). Felder wie in data/projects.json; Beteiligte ohne Koordinaten — die setzt der Build.",
+ "projects": [
+  {
+   "project": {
+    "id": "12345678",
+    "acronym": "Tumorzentrum Oberösterreich",
+    "title": "Tumorzentrum Oberösterreich",
+    "mission": "cancer",
+    "source": "other",
+    "programme": "",
+    "start": "",
+    "end": "",
+    "link": "https://tumorzentrum.at",
+    "coordinator": {
+     "name": "Ordensklinikum Linz",
+     "country": "AT"
+    },
+    "partners_complete": false
+   },
+   "participations": [
+    {
+     "name": "Ordensklinikum Linz",
+     "short_name": null,
+     "role": "coordinator",
+     "city": "Linz",
+     "bundesland": "Oberösterreich"
+    }
+   ],
+   "abstract": null
+  },
+  {
+   "project": {
+    "id": "234567890",
+    "acronym": "ListenIN",
+    "title": "Lebenswelt-orientiertes und Systemisches Empowerment für obdach-, wohnungslose und prekär wohnende Menschen mit Krebskrankheitserfahrungen",
+    "mission": "cancer",
+    "source": "other",
+    "programme": "",
+    "start": "2025",
+    "end": "2027-12-31",
+    "link": "https://ois.lbg.ac.at/projects/listenin/",
+    "coordinator": null,
+    "partners_complete": false
+   },
+   "participations": [
+    {
+     "name": "FH Campus Wien",
+     "short_name": null,
+     "role": null,
+     "city": "Wien",
+     "bundesland": "Wien"
+    }
+   ],
+   "abstract": {
+    "lang": "de",
+    "text": "ListenIN ist ein partizipatives Forschungsprojekt (April 2025–Dezember 2027), das sich der Krebsversorgung von obdach-, wohnungslosen und prekär wohnenden Menschen in Österreich widmet. Über die PhotoVoice-Methode dokumentieren Betroffene als Co-Forschende selbst ihre Erfahrungen, wodurch Hindernisse im Zugang zur Gesundheitsversorgung sichtbar gemacht werden. Parallel wird die organisationale Gesundheitskompetenz von Einrichtungen im Gesundheits- und Sozialsystem gemessen und durch gezielte Schulungen verbessert, wobei Empfehlungen in einem Delphi-Konsensprozess mit Fachpersonen und Entscheidungsträger:innen validiert werden. Getragen wird das im Rahmen des Cancer Mission Lab geförderte Projekt von FH Campus Wien als Leitung sowie MedUni Wien, Gesundheit Österreich, aks Gesundheit und AmberMed als Kooperationspartnern."
+   }
+  }
+ ]
+}

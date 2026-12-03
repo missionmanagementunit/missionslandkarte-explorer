@@ -103,6 +103,11 @@ def geocode_one(participation, by_id, by_name, polygons):
             time.sleep(REQUEST_INTERVAL_S)
             hit = nominatim({"q": f"{clean_street(street)}, {postcode} {city}", "countrycodes": "at"}) or hit
         accept = hit is not None and hit.get("addresstype") not in TOO_COARSE
+    elif participation["geo_source"] == "municipality":
+        # Organisation aus dem Datenbank-Export: die Namenssuche hat die Adressrecherche schon gemacht,
+        # und Personen werden nicht recherchiert (Entscheidung 2026-12-02) — nur CORDIS-Adressen zählen.
+        record.update(method="none", lat=None, lng=None, reason="keine CORDIS-Adresse (Export-Organisation)")
+        return record
     else:
         params = {"q": f"{participation['name']}, {participation['city']}", "countrycodes": "at"}
         record.update(method="name_search", query=params["q"])
@@ -153,7 +158,8 @@ def main():
         print(f"[{i}/{len(todo)}] {targets[key]['name'][:50]:50} {status}")
         # nach jeder Anfrage speichern — ein Abbruch verliert keine Ergebnisse
         CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-        time.sleep(REQUEST_INTERVAL_S)
+        if cache[key].get("method") != "none":
+            time.sleep(REQUEST_INTERVAL_S)
 
     found = sum(1 for k in targets if cache.get(k, {}).get("lat") is not None)
     print(f"Fertig: {found} von {len(targets)} Organisationen mit Adresskoordinaten")

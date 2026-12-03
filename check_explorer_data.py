@@ -7,32 +7,30 @@ Ausführung:
 """
 
 import json
-import os
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-import pandas as pd
-from dotenv import load_dotenv
-
+from build_explorer_data import (EXPORT_SOURCES, MANUAL_PROJECTS_FILE, clean_text, in_time_window, load_export_dir,
+                                 mission_key, read_jsonl)
 from geo_utils import bundesland_at, load_bundesland_polygons
 
 PROJECT_DIR = Path(__file__).resolve().parent
-ENV_FILE = PROJECT_DIR / ".env"
 DATA_DIR = PROJECT_DIR / "data"
-XLSX_SHEET = "Tabelle1"
 
 MISSIONS = {"climate", "cities", "cancer", "soil", "water"}
-SOURCES = {"eu_fp", "ffg", "life", "other"}
+SOURCES = {*EXPORT_SOURCES.values(), "other"}
+# Quellen ohne Projektbetrag (FFG veröffentlicht keine Förderung, die manuellen Projekte haben keinen)
+NO_BUDGET_SOURCES = {"ffg", "other"}
 ROLES = {"coordinator", "sole_applicant", "participant", "partner", "thirdParty",
          "associatedPartner", "internationalPartner", None}
-FUNDING_STATUSES = {"amount", "no_eu_funding", "third_party", "not_public", "in_kind", "unknown"}
-GEO_SOURCES = {"cordis", "org_match", "city", "address", "none"}
+FUNDING_STATUSES = {"amount", "no_eu_funding", "third_party", "not_public", "in_kind", "unknown", "project_level"}
+GEO_SOURCES = {"cordis", "org_match", "city", "municipality", "address", "none"}
 BUNDESLAENDER = {"Burgenland", "Kärnten", "Niederösterreich", "Oberösterreich", "Salzburg",
                  "Steiermark", "Tirol", "Vorarlberg", "Wien"}
 
 PROJECT_KEYS = {"id", "acronym", "title", "mission", "source", "programme", "start", "end",
-                "link", "coordinator", "partners_complete"}
+                "link", "coordinator", "partners_complete", "budget_eur", "budget_kind"}
 PARTICIPATION_KEYS = {"project_id", "org_id", "name", "short_name", "role", "city", "bundesland", "lat", "lng",
                       "geo_source", "funding_eur", "funding_status", "ended", "cordis_listed",
                       "source_lat", "source_lng", "source_geo", "source_bundesland"}
@@ -81,8 +79,15 @@ def check_schema(projects, participations):
             fail(f"Projekt {p['id']}: unbekannte Mission {p['mission']!r}")
         if p["source"] not in SOURCES:
             fail(f"Projekt {p['id']}: unbekannte Quelle {p['source']!r}")
-        if not p["acronym"] or not p["title"] or not p["link"]:
-            fail(f"Projekt {p['id']}: Kürzel, Titel oder Link leer")
+        if not p["acronym"] or not p["title"]:
+            fail(f"Projekt {p['id']}: Kürzel oder Titel leer")
+        if (p["budget_kind"] is None) != (p["source"] in NO_BUDGET_SOURCES):
+            fail(f"Projekt {p['id']}: Betragsart {p['budget_kind']!r} passt nicht zur Quelle {p['source']}")
+        if p["budget_eur"] is not None and (p["budget_kind"] is None or p["budget_eur"] < 0):
+            fail(f"Projekt {p['id']}: Betrag {p['budget_eur']} ohne Betragsart oder negativ")
+    no_link = [p["id"] for p in projects if not p["link"]]
+    if no_link:
+        warn(f"{len(no_link)} Projekte ohne Link (die Quelle veröffentlicht keinen): {no_link[:10]} …")
     for x in participations:
         if set(x) != PARTICIPATION_KEYS:
             fail(f"Beteiligung {x.get('project_id')}/{x.get('name')}: Felder weichen ab")
@@ -97,12 +102,12 @@ def check_schema(projects, participations):
 
 
 def check_completeness(projects, participations, source_ids):
-    """Gate 1+2: all workbook projects present exactly once, every project has participants and a dot."""
+    """Gate 1+2: all export and manual projects present exactly once, participants and dots where possible."""
     ids = [p["id"] for p in projects]
     if len(ids) != len(set(ids)):
         fail(f"Doppelte Projekt-IDs: {[i for i, c in Counter(ids).items() if c > 1]}")
     if set(ids) != source_ids:
-        fail(f"Projekt-IDs ≠ Workbook: fehlen {sorted(source_ids - set(ids))[:10]}, "
+        fail(f"Projekt-IDs ≠ Export + manuelle Projekte: fehlen {sorted(source_ids - set(ids))[:10]}, "
              f"zusätzlich {sorted(set(ids) - source_ids)[:10]}")
     by_project = defaultdict(list)
     for x in participations:
@@ -110,12 +115,15 @@ def check_completeness(projects, participations, source_ids):
     orphans = set(by_project) - set(ids)
     if orphans:
         fail(f"Beteiligungen ohne Projekt: {sorted(orphans)[:10]}")
-    no_parts = [i for i in ids if i not in by_project]
+    no_parts = [p for p in projects if p["id"] not in by_project]
+    if any(p["source"] in ("eu_fp", "other") for p in no_parts):
+        fail(f"EU- oder manuelles Projekt ohne Beteiligung: {[p['id'] for p in no_parts if p['source'] in ('eu_fp', 'other')]}")
     if no_parts:
-        fail(f"{len(no_parts)} Projekte ohne Beteiligung: {no_parts[:10]}")
+        # FWF-Auslandsstipendien: die einzige Forschungsstätte liegt im Ausland und steht nicht im Export
+        warn(f"{len(no_parts)} Projekte ohne österreichische Beteiligung: {Counter(p['source'] for p in no_parts)}")
     no_dot = [i for i in ids if i in by_project and not any(x["lat"] is not None for x in by_project[i])]
     if no_dot:
-        warn(f"{len(no_dot)} Projekte ohne Punkt auf der Karte (nur über die Suche erreichbar): {no_dot}")
+        warn(f"{len(no_dot)} Projekte mit Beteiligten, aber ohne Punkt (nur über die Suche erreichbar): {no_dot[:10]} …")
     keys = Counter((x["project_id"], x["org_id"]) for x in participations if x["org_id"])
     dups = [k for k, c in keys.items() if c > 1]
     if dups:
@@ -128,10 +136,10 @@ def check_coordinators(projects, by_project):
     for p in projects:
         parts = by_project.get(p["id"], [])
         leads = [x for x in parts if x["role"] in ("coordinator", "sole_applicant")]
+        if p["source"] != "eu_fp":
+            continue   # FWF und NZRL nennen teils mehrere Projektleitungen — so steht es in der Quelle
         if len(leads) > 1:
             fail(f"Projekt {p['id']} {p['acronym']}: {len(leads)} koordinierende Beteiligungen")
-        if p["source"] != "eu_fp":
-            continue
         c = p["coordinator"]
         if not c or not c.get("name") or not c.get("country"):
             fail(f"EU-Projekt {p['id']} {p['acronym']}: keine Koordination")
@@ -186,7 +194,7 @@ def check_source_points(participations):
     for x in participations:
         has_source = x["source_lat"] is not None
         if x["geo_source"] == "address":
-            if not has_source or x["source_lng"] is None or x["source_geo"] not in {"cordis", "org_match", "city"}:
+            if not has_source or x["source_lng"] is None or x["source_geo"] not in {"cordis", "org_match", "city", "municipality"}:
                 fail(f"{x['project_id']}/{x['name']}: Adresspunkt ohne ursprünglichen Standort")
         elif has_source or x["source_geo"] is not None:
             fail(f"{x['project_id']}/{x['name']}: ursprünglicher Standort ohne Adresspunkt")
@@ -205,6 +213,8 @@ def check_funding(projects, participations):
         source = source_by_id[x["project_id"]]
         if source == "ffg" and x["funding_status"] != "not_public":
             fail(f"{x['project_id']}/{x['name']}: FFG-Projekt mit Status {x['funding_status']}")
+        if (x["funding_status"] == "project_level") != (source not in ("eu_fp", "ffg", "other")):
+            fail(f"{x['project_id']}/{x['name']}: Status {x['funding_status']} passt nicht zur Quelle {source}")
         if x["role"] == "thirdParty" and x["funding_status"] != "third_party":
             fail(f"{x['project_id']}/{x['name']}: thirdParty mit Status {x['funding_status']}")
         if x["funding_status"] == "in_kind":
@@ -244,15 +254,48 @@ def check_abstracts(projects, abstracts):
         warn(f"{len(missing)} Projekte ohne Kurzbeschreibung: {missing}")
 
 
+def check_time_window(projects):
+    """Gate 10: no project of the export starts before the time window (manual projects excepted)."""
+    for p in projects:
+        year = (p["start"] or p["end"])[:4]
+        if p["source"] != "other" and (not year or int(year) < 2015):
+            fail(f"Projekt {p['id']}: Beginn {p['start'] or '–'} liegt vor 2015 oder fehlt")
+
+
+def check_against_export(projects, participations, export_projects, export_parts):
+    """Gate 9: missions as in the export; Bundesland of non-EU participations as its municipality code says."""
+    mission_by_id = {p["project_id"]: mission_key(p["mission"]) for p in export_projects}
+    for p in projects:
+        if p["id"] in mission_by_id and p["mission"] != mission_by_id[p["id"]]:
+            fail(f"Projekt {p['id']}: Mission {p['mission']} ≠ Export {mission_by_id[p['id']]}")
+    source_by_id = {p["id"]: p["source"] for p in projects}
+    expected = {}
+    for row in export_parts:
+        expected.setdefault((row["project_id"], clean_text(row["org_name"])), set()).add(row["bundesland_from_gkz"])
+    for x in participations:
+        if source_by_id[x["project_id"]] in ("eu_fp", "other"):
+            continue
+        given = x["source_bundesland"] or x["bundesland"]   # korrigierte Bundesländer stehen in source_bundesland
+        allowed = expected.get((x["project_id"], x["name"]))
+        if allowed is None:
+            fail(f"{x['project_id']}/{x['name']}: nicht im Export")
+        elif given not in allowed:
+            fail(f"{x['project_id']}/{x['name']}: Bundesland {given} ≠ Export {allowed}")
+
+
 def main():
     """Run all checks and exit non-zero on any failure."""
-    load_dotenv(ENV_FILE)
-    curated = pd.read_excel(os.environ["SOURCE_XLSX"], sheet_name=XLSX_SHEET, dtype={"id": str})
+    export_dir = load_export_dir()
+    export_projects = [p for p in read_jsonl(export_dir / "projects.jsonl") if in_time_window(p)]
+    kept_ids = {p["project_id"] for p in export_projects}
+    export_parts = [x for x in read_jsonl(export_dir / "participations.jsonl") if x["project_id"] in kept_ids]
+    manual = json.loads(MANUAL_PROJECTS_FILE.read_text(encoding="utf-8"))["projects"]
+    source_ids = {p["project_id"] for p in export_projects} | {m["project"]["id"] for m in manual}
     projects, participations, abstracts, meta = load_outputs()
     raw_texts = {f.name: f.read_text(encoding="utf-8") for f in DATA_DIR.glob("*.json")}
 
     check_schema(projects, participations)
-    by_project = check_completeness(projects, participations, set(curated["id"]))
+    by_project = check_completeness(projects, participations, source_ids)
     check_coordinators(projects, by_project)
     check_danube4all(projects, by_project)
     check_geography(participations, load_bundesland_polygons())
@@ -260,14 +303,17 @@ def main():
     check_funding(projects, participations)
     check_internal_content(raw_texts)
     check_abstracts(projects, abstracts)
+    check_against_export(projects, participations, export_projects, export_parts)
+    check_time_window(projects)
 
     mapped = sum(1 for x in participations if x["lat"] is not None)
     distinct = len({(x["lat"], x["lng"]) for x in participations if x["lat"] is not None})
     print(f"Projekte {len(projects)} | Beteiligungen {len(participations)} | davon auf der Karte {mapped} "
           f"an {distinct} verschiedenen Koordinaten")
     no_dot = sum(1 for x in participations if x["geo_source"] == "none")
-    print(f"Ohne Punkt (CORDIS ohne Standort) {no_dot} | Kurzbeschreibungen {len(abstracts)}")
-    print(f"Datenstand CORDIS: {meta['cordis_data_dates']}")
+    print(f"Ohne Punkt (kein Standort veröffentlicht) {no_dot} | Kurzbeschreibungen {len(abstracts)}")
+    print(f"Geo-Quellen: {dict(Counter(x['geo_source'] for x in participations))}")
+    print(f"Datenstand: Export Lauf {meta['export_run']} ({meta['export_run_date']}), CORDIS {meta['cordis_data_dates']}")
     for w in warnings:
         print("WARN ", w)
     for f in failures:

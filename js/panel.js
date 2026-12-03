@@ -70,16 +70,20 @@
     const notes = [];
     if (part.ended) notes.push(cfg().notes.ended);
     if (!part.cordis_listed && part.project.source === 'eu_fp') notes.push(cfg().notes.notInCordis);
-    const where = part.lat === null
-      ? `<span class="muted">${esc(cfg().notes.noLocation)}</span>`
-      : esc([part.city, part.bundesland].filter(Boolean).join(' · '));
+    // Ohne Punkt: den Ort nennen, falls die Quelle einen hat (z. B. FWF-Forschungsstätte im Ausland)
+    const where = part.lat !== null
+      ? esc([part.city, part.bundesland].filter(Boolean).join(' · '))
+      : part.city
+        ? `${esc(part.city)} <span class="muted">(${esc(cfg().notes.noDot)})</span>`
+        : `<span class="muted">${esc(cfg().notes.noLocation)}</span>`;
     const role = cfg().roles[part.role] || cfg().roles.null;
+    const funding = fundingText(part);
     const lead = part.role === 'coordinator' || part.role === 'sole_applicant' ? ' partner--lead' : '';
     return `<li>
       <button type="button" class="partner${lead}" data-uid="${part.uid}" ${part.lat === null ? 'disabled' : ''}>
         <span class="partner__name">${orgName(part)}</span>
         <span class="partner__where">${where}</span>
-        <span class="partner__meta">${esc(role)} – ${esc(fundingText(part))}${notes.length ? ` <span class="muted">(${esc(notes.join(', '))})</span>` : ''}</span>
+        <span class="partner__meta">${esc(role)}${funding ? ` – ${esc(funding)}` : ''}${notes.length ? ` <span class="muted">(${esc(notes.join(', '))})</span>` : ''}</span>
       </button></li>`;
   }
 
@@ -87,11 +91,12 @@
     const c = cfg();
     const sorted = parts.slice().sort((a, b) =>
       ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(b.role) || a.name.localeCompare(b.name, 'de'));
-    const coordinator = project.coordinator
-      ? `${esc(project.coordinator.name)}${project.coordinator.country !== 'AT' ? ` <span class="muted">(${esc(countryName(project.coordinator.country))})</span>` : ''}`
+    const co = project.coordinator;
+    const coordinator = co
+      ? `${esc(co.name)}${co.country && co.country !== 'AT' ? ` <span class="muted">(${esc(countryName(co.country))})</span>` : ''}`
       : '<span class="muted">nicht angegeben</span>';
-    const austrianTotal = project.source === 'eu_fp'
-      ? parts.reduce((s, p) => s + (p.funding_status === 'amount' ? p.funding_eur : 0), 0) : null;
+    // Betrag auf Projektebene; 0 heißt bei EU-Projekten "österreichische Beteiligte ohne EU-Förderung" — dann keine Zeile
+    const budgetLabel = project.budget_eur > 0 ? c.budgetLabels[project.budget_kind] : null;
     const back = _listState
       ? `<button type="button" class="panel__back" data-action="back">← ${esc(_listState.title)}</button>` : '';
 
@@ -104,7 +109,7 @@
           <dt>Programm</dt><dd>${esc(project.programme || c.sources[project.source])}</dd>
           ${formatPeriod(project) ? `<dt>Laufzeit</dt><dd>${esc(formatPeriod(project))}</dd>` : ''}
           <dt>Koordination</dt><dd>${coordinator}</dd>
-          ${austrianTotal ? `<dt>EU-Förderung österr. Beteiligte</dt><dd>${esc(_euro.format(austrianTotal))}</dd>` : ''}
+          ${budgetLabel ? `<dt>${esc(budgetLabel)}</dt><dd>${esc(_euro.format(project.budget_eur))}</dd>` : ''}
         </dl>
         ${project.link ? `<a class="tile-link" href="${esc(project.link)}" target="_blank" rel="noopener">${esc(c.linkLabels[project.source])} ↗</a>` : ''}
         <section class="tile-section">

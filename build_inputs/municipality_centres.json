@@ -1,0 +1,2558 @@
+{
+ "10101": {
+  "gemeinde": "Eisenstadt",
+  "bundesland": "Burgenland",
+  "lat": 47.84548,
+  "lng": 16.52493,
+  "osm": "relation/79747",
+  "osm_name": "Eisenstadt",
+  "checked": "2026-12-03"
+ },
+ "10320": {
+  "gemeinde": "Loretto",
+  "bundesland": "Burgenland",
+  "lat": 47.9155,
+  "lng": 16.51798,
+  "osm": "relation/109132",
+  "osm_name": "Loretto",
+  "checked": "2026-12-03"
+ },
+ "10405": {
+  "gemeinde": "Güssing",
+  "bundesland": "Burgenland",
+  "lat": 47.05877,
+  "lng": 16.32434,
+  "osm": "relation/109707",
+  "osm_name": "Güssing",
+  "checked": "2026-12-03"
+ },
+ "10414": {
+  "gemeinde": "Stegersbach",
+  "bundesland": "Burgenland",
+  "lat": 47.15926,
+  "lng": 16.16828,
+  "osm": "relation/109773",
+  "osm_name": "Stegersbach",
+  "checked": "2026-12-03"
+ },
+ "10416": {
+  "gemeinde": "Strem",
+  "bundesland": "Burgenland",
+  "lat": 47.04479,
+  "lng": 16.41417,
+  "osm": "relation/109705",
+  "osm_name": "Strem",
+  "checked": "2026-12-03"
+ },
+ "10417": {
+  "gemeinde": "Tobaj",
+  "bundesland": "Burgenland",
+  "lat": 47.08992,
+  "lng": 16.30631,
+  "osm": "relation/109760",
+  "osm_name": "Tobaj",
+  "checked": "2026-12-03"
+ },
+ "10606": {
+  "gemeinde": "Mattersburg",
+  "bundesland": "Burgenland",
+  "lat": 47.73684,
+  "lng": 16.39805,
+  "osm": "relation/109349",
+  "osm_name": "Mattersburg",
+  "checked": "2026-12-03"
+ },
+ "10607": {
+  "gemeinde": "Neudörfl",
+  "bundesland": "Burgenland",
+  "lat": 47.79787,
+  "lng": 16.2979,
+  "osm": "relation/109359",
+  "osm_name": "Neudörfl",
+  "checked": "2026-12-03"
+ },
+ "10610": {
+  "gemeinde": "Rohrbach bei Mattersburg",
+  "bundesland": "Burgenland",
+  "lat": 47.70971,
+  "lng": 16.4254,
+  "osm": "relation/109316",
+  "osm_name": "Rohrbach bei Mattersburg",
+  "checked": "2026-12-03"
+ },
+ "10702": {
+  "gemeinde": "Apetlon",
+  "bundesland": "Burgenland",
+  "lat": 47.74327,
+  "lng": 16.83323,
+  "osm": "relation/105619",
+  "osm_name": "Apetlon",
+  "checked": "2026-12-03"
+ },
+ "10717": {
+  "gemeinde": "Parndorf",
+  "bundesland": "Burgenland",
+  "lat": 47.9974,
+  "lng": 16.86083,
+  "osm": "relation/301652",
+  "osm_name": "Parndorf/Pandrof",
+  "checked": "2026-12-03"
+ },
+ "10810": {
+  "gemeinde": "Lutzmannsburg",
+  "bundesland": "Burgenland",
+  "lat": 47.46377,
+  "lng": 16.64021,
+  "osm": "relation/109536",
+  "osm_name": "Lutzmannsburg",
+  "checked": "2026-12-03"
+ },
+ "10811": {
+  "gemeinde": "Mannersdorf an der Rabnitz",
+  "bundesland": "Burgenland",
+  "lat": 47.42956,
+  "lng": 16.52782,
+  "osm": "relation/229575",
+  "osm_name": "Mannersdorf an der Rabnitz",
+  "checked": "2026-12-03"
+ },
+ "10902": {
+  "gemeinde": "Bernstein",
+  "bundesland": "Burgenland",
+  "lat": 47.40572,
+  "lng": 16.2581,
+  "osm": "relation/198508",
+  "osm_name": "Bernstein",
+  "checked": "2026-12-03"
+ },
+ "10905": {
+  "gemeinde": "Großpetersdorf",
+  "bundesland": "Burgenland",
+  "lat": 47.23853,
+  "lng": 16.32191,
+  "osm": "relation/191729",
+  "osm_name": "Großpetersdorf",
+  "checked": "2026-12-03"
+ },
+ "10907": {
+  "gemeinde": "Kemeten",
+  "bundesland": "Burgenland",
+  "lat": 47.24901,
+  "lng": 16.15246,
+  "osm": "relation/195314",
+  "osm_name": "Kemeten",
+  "checked": "2026-12-03"
+ },
+ "10910": {
+  "gemeinde": "Loipersdorf-Kitzladen",
+  "bundesland": "Burgenland",
+  "lat": 47.33523,
+  "lng": 16.07203,
+  "osm": "relation/224347",
+  "osm_name": "Loipersdorf-Kitzladen",
+  "checked": "2026-12-03"
+ },
+ "10912": {
+  "gemeinde": "Markt Allhau",
+  "bundesland": "Burgenland",
+  "lat": 47.29189,
+  "lng": 16.08057,
+  "osm": "relation/226100",
+  "osm_name": "Markt Allhau",
+  "checked": "2026-12-03"
+ },
+ "10914": {
+  "gemeinde": "Mischendorf",
+  "bundesland": "Burgenland",
+  "lat": 47.19379,
+  "lng": 16.31213,
+  "osm": "relation/192611",
+  "osm_name": "Mischendorf",
+  "checked": "2026-12-03"
+ },
+ "10917": {
+  "gemeinde": "Oberwart",
+  "bundesland": "Burgenland",
+  "lat": 47.28615,
+  "lng": 16.21242,
+  "osm": "relation/226112",
+  "osm_name": "Oberwart/Felsőőr",
+  "checked": "2026-12-03"
+ },
+ "10918": {
+  "gemeinde": "Pinkafeld",
+  "bundesland": "Burgenland",
+  "lat": 47.37254,
+  "lng": 16.12342,
+  "osm": "relation/223062",
+  "osm_name": "Pinkafeld",
+  "checked": "2026-12-03"
+ },
+ "10919": {
+  "gemeinde": "Rechnitz",
+  "bundesland": "Burgenland",
+  "lat": 47.30494,
+  "lng": 16.44088,
+  "osm": "relation/190382",
+  "osm_name": "Rechnitz",
+  "checked": "2026-12-03"
+ },
+ "20101": {
+  "gemeinde": "Klagenfurt am Wörthersee",
+  "bundesland": "Kärnten",
+  "lat": 46.62394,
+  "lng": 14.3076,
+  "osm": "relation/105870",
+  "osm_name": "Klagenfurt am Wörthersee",
+  "checked": "2026-12-03"
+ },
+ "20201": {
+  "gemeinde": "Villach",
+  "bundesland": "Kärnten",
+  "lat": 46.61673,
+  "lng": 13.85003,
+  "osm": "relation/106163",
+  "osm_name": "Villach",
+  "checked": "2026-12-03"
+ },
+ "20405": {
+  "gemeinde": "Ferlach",
+  "bundesland": "Kärnten",
+  "lat": 46.52653,
+  "lng": 14.30062,
+  "osm": "relation/356961",
+  "osm_name": "Ferlach",
+  "checked": "2026-12-03"
+ },
+ "20418": {
+  "gemeinde": "Maria Saal",
+  "bundesland": "Kärnten",
+  "lat": 46.68083,
+  "lng": 14.34907,
+  "osm": "relation/105922",
+  "osm_name": "Maria Saal",
+  "checked": "2026-12-03"
+ },
+ "20424": {
+  "gemeinde": "Pörtschach am Wörther See",
+  "bundesland": "Kärnten",
+  "lat": 46.63595,
+  "lng": 14.14482,
+  "osm": "relation/105936",
+  "osm_name": "Pörtschach am Wörther See",
+  "checked": "2026-12-03"
+ },
+ "20511": {
+  "gemeinde": "Hüttenberg",
+  "bundesland": "Kärnten",
+  "lat": 46.95759,
+  "lng": 14.5995,
+  "osm": "relation/105347",
+  "osm_name": "Hüttenberg",
+  "checked": "2026-12-03"
+ },
+ "20523": {
+  "gemeinde": "St. Georgen am Längsee",
+  "bundesland": "Kärnten",
+  "lat": 46.78027,
+  "lng": 14.43163,
+  "osm": "relation/105873",
+  "osm_name": "Sankt Georgen am Längsee",
+  "checked": "2026-12-03"
+ },
+ "20527": {
+  "gemeinde": "St. Veit an der Glan",
+  "bundesland": "Kärnten",
+  "lat": 46.76728,
+  "lng": 14.3577,
+  "osm": "relation/105848",
+  "osm_name": "St. Veit an der Glan",
+  "checked": "2026-12-03"
+ },
+ "20609": {
+  "gemeinde": "Greifenburg",
+  "bundesland": "Kärnten",
+  "lat": 46.75061,
+  "lng": 13.18041,
+  "osm": "relation/392644",
+  "osm_name": "Greifenburg",
+  "checked": "2026-12-03"
+ },
+ "20635": {
+  "gemeinde": "Spittal an der Drau",
+  "bundesland": "Kärnten",
+  "lat": 46.79822,
+  "lng": 13.49633,
+  "osm": "relation/108847",
+  "osm_name": "Spittal an der Drau",
+  "checked": "2026-12-03"
+ },
+ "20639": {
+  "gemeinde": "Weißensee",
+  "bundesland": "Kärnten",
+  "lat": 46.69653,
+  "lng": 13.3662,
+  "osm": "relation/393061",
+  "osm_name": "Weißensee",
+  "checked": "2026-12-03"
+ },
+ "20725": {
+  "gemeinde": "Velden am Wörther See",
+  "bundesland": "Kärnten",
+  "lat": 46.61519,
+  "lng": 14.04506,
+  "osm": "relation/106105",
+  "osm_name": "Velden am Wörther See",
+  "checked": "2026-12-03"
+ },
+ "20913": {
+  "gemeinde": "St. Andrä",
+  "bundesland": "Kärnten",
+  "lat": 46.76611,
+  "lng": 14.82361,
+  "osm": "relation/106095",
+  "osm_name": "Sankt Andrä",
+  "checked": "2026-12-03"
+ },
+ "20923": {
+  "gemeinde": "Wolfsberg",
+  "bundesland": "Kärnten",
+  "lat": 46.83906,
+  "lng": 14.84521,
+  "osm": "relation/105954",
+  "osm_name": "Wolfsberg",
+  "checked": "2026-12-03"
+ },
+ "30101": {
+  "gemeinde": "Krems an der Donau",
+  "bundesland": "Niederösterreich",
+  "lat": 48.41084,
+  "lng": 15.60037,
+  "osm": "relation/130944",
+  "osm_name": "Krems an der Donau",
+  "checked": "2026-12-03"
+ },
+ "30201": {
+  "gemeinde": "St. Pölten",
+  "bundesland": "Niederösterreich",
+  "lat": 48.2044,
+  "lng": 15.62291,
+  "osm": "relation/134351",
+  "osm_name": "St. Pölten",
+  "checked": "2026-12-03"
+ },
+ "30301": {
+  "gemeinde": "Waidhofen an der Ybbs",
+  "bundesland": "Niederösterreich",
+  "lat": 47.95127,
+  "lng": 14.74452,
+  "osm": "relation/131937",
+  "osm_name": "Waidhofen an der Ybbs",
+  "checked": "2026-12-03"
+ },
+ "30401": {
+  "gemeinde": "Wiener Neustadt",
+  "bundesland": "Niederösterreich",
+  "lat": 47.81318,
+  "lng": 16.24412,
+  "osm": "relation/110451",
+  "osm_name": "Wiener Neustadt",
+  "checked": "2026-12-03"
+ },
+ "30502": {
+  "gemeinde": "Amstetten",
+  "bundesland": "Niederösterreich",
+  "lat": 48.12033,
+  "lng": 14.87524,
+  "osm": "relation/128084",
+  "osm_name": "Amstetten",
+  "checked": "2026-12-03"
+ },
+ "30532": {
+  "gemeinde": "Seitenstetten",
+  "bundesland": "Niederösterreich",
+  "lat": 48.03644,
+  "lng": 14.65312,
+  "osm": "relation/446608",
+  "osm_name": "Seitenstetten",
+  "checked": "2026-12-03"
+ },
+ "30538": {
+  "gemeinde": "Wallsee-Sindelburg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.14613,
+  "lng": 14.72046,
+  "osm": "relation/915353",
+  "osm_name": "Wallsee-Sindelburg",
+  "checked": "2026-12-03"
+ },
+ "30601": {
+  "gemeinde": "Alland",
+  "bundesland": "Niederösterreich",
+  "lat": 48.05852,
+  "lng": 16.07864,
+  "osm": "relation/111463",
+  "osm_name": "Alland",
+  "checked": "2026-12-03"
+ },
+ "30602": {
+  "gemeinde": "Altenmarkt an der Triesting",
+  "bundesland": "Niederösterreich",
+  "lat": 48.01571,
+  "lng": 15.99179,
+  "osm": "relation/111459",
+  "osm_name": "Altenmarkt an der Triesting",
+  "checked": "2026-12-03"
+ },
+ "30603": {
+  "gemeinde": "Bad Vöslau",
+  "bundesland": "Niederösterreich",
+  "lat": 47.96555,
+  "lng": 16.21481,
+  "osm": "relation/111451",
+  "osm_name": "Bad Vöslau",
+  "checked": "2026-12-03"
+ },
+ "30604": {
+  "gemeinde": "Baden",
+  "bundesland": "Niederösterreich",
+  "lat": 48.00767,
+  "lng": 16.23437,
+  "osm": "relation/111479",
+  "osm_name": "Baden",
+  "checked": "2026-12-03"
+ },
+ "30613": {
+  "gemeinde": "Heiligenkreuz",
+  "bundesland": "Niederösterreich",
+  "lat": 48.05605,
+  "lng": 16.1293,
+  "osm": "relation/111472",
+  "osm_name": "Heiligenkreuz",
+  "checked": "2026-12-03"
+ },
+ "30618": {
+  "gemeinde": "Kottingbrunn",
+  "bundesland": "Niederösterreich",
+  "lat": 47.95136,
+  "lng": 16.22852,
+  "osm": "relation/111506",
+  "osm_name": "Kottingbrunn",
+  "checked": "2026-12-03"
+ },
+ "30620": {
+  "gemeinde": "Leobersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 47.92853,
+  "lng": 16.21667,
+  "osm": "relation/111509",
+  "osm_name": "Leobersdorf",
+  "checked": "2026-12-03"
+ },
+ "30623": {
+  "gemeinde": "Oberwaltersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 47.97596,
+  "lng": 16.32327,
+  "osm": "relation/111498",
+  "osm_name": "Oberwaltersdorf",
+  "checked": "2026-12-03"
+ },
+ "30625": {
+  "gemeinde": "Pfaffstätten",
+  "bundesland": "Niederösterreich",
+  "lat": 48.01732,
+  "lng": 16.26447,
+  "osm": "relation/111482",
+  "osm_name": "Pfaffstätten",
+  "checked": "2026-12-03"
+ },
+ "30626": {
+  "gemeinde": "Pottendorf",
+  "bundesland": "Niederösterreich",
+  "lat": 47.91009,
+  "lng": 16.38754,
+  "osm": "relation/111523",
+  "osm_name": "Pottendorf",
+  "checked": "2026-12-03"
+ },
+ "30633": {
+  "gemeinde": "Seibersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 47.95872,
+  "lng": 16.5193,
+  "osm": "relation/111538",
+  "osm_name": "Seibersdorf",
+  "checked": "2026-12-03"
+ },
+ "30639": {
+  "gemeinde": "Traiskirchen",
+  "bundesland": "Niederösterreich",
+  "lat": 48.01389,
+  "lng": 16.29523,
+  "osm": "relation/111484",
+  "osm_name": "Traiskirchen",
+  "checked": "2026-12-03"
+ },
+ "30704": {
+  "gemeinde": "Bruck an der Leitha",
+  "bundesland": "Niederösterreich",
+  "lat": 48.02551,
+  "lng": 16.779,
+  "osm": "relation/947911",
+  "osm_name": "Bruck an der Leitha",
+  "checked": "2026-12-03"
+ },
+ "30716": {
+  "gemeinde": "Mannersdorf am Leithagebirge",
+  "bundesland": "Niederösterreich",
+  "lat": 47.97447,
+  "lng": 16.6038,
+  "osm": "relation/572424",
+  "osm_name": "Mannersdorf am Leithagebirge",
+  "checked": "2026-12-03"
+ },
+ "30731": {
+  "gemeinde": "Gramatneusiedl",
+  "bundesland": "Niederösterreich",
+  "lat": 48.02915,
+  "lng": 16.48864,
+  "osm": "relation/111804",
+  "osm_name": "Gramatneusiedl",
+  "checked": "2026-12-03"
+ },
+ "30732": {
+  "gemeinde": "Himberg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.082,
+  "lng": 16.43982,
+  "osm": "relation/111806",
+  "osm_name": "Himberg",
+  "checked": "2026-12-03"
+ },
+ "30804": {
+  "gemeinde": "Auersthal",
+  "bundesland": "Niederösterreich",
+  "lat": 48.37329,
+  "lng": 16.63571,
+  "osm": "relation/104477",
+  "osm_name": "Auersthal",
+  "checked": "2026-12-03"
+ },
+ "30808": {
+  "gemeinde": "Deutsch-Wagram",
+  "bundesland": "Niederösterreich",
+  "lat": 48.29599,
+  "lng": 16.55685,
+  "osm": "relation/103662",
+  "osm_name": "Deutsch-Wagram",
+  "checked": "2026-12-03"
+ },
+ "30844": {
+  "gemeinde": "Orth an der Donau",
+  "bundesland": "Niederösterreich",
+  "lat": 48.14867,
+  "lng": 16.70172,
+  "osm": "relation/106438",
+  "osm_name": "Orth an der Donau",
+  "checked": "2026-12-03"
+ },
+ "30856": {
+  "gemeinde": "Strasshof an der Nordbahn",
+  "bundesland": "Niederösterreich",
+  "lat": 48.31895,
+  "lng": 16.64294,
+  "osm": "relation/104115",
+  "osm_name": "Strasshof an der Nordbahn",
+  "checked": "2026-12-03"
+ },
+ "30865": {
+  "gemeinde": "Weiden an der March",
+  "bundesland": "Niederösterreich",
+  "lat": 48.31666,
+  "lng": 16.84487,
+  "osm": "relation/106263",
+  "osm_name": "Weiden an der March",
+  "checked": "2026-12-03"
+ },
+ "30912": {
+  "gemeinde": "Großschönau",
+  "bundesland": "Niederösterreich",
+  "lat": 48.65183,
+  "lng": 14.94195,
+  "osm": "relation/966974",
+  "osm_name": "Großschönau",
+  "checked": "2026-12-03"
+ },
+ "30939": {
+  "gemeinde": "Unserfrau-Altweitra",
+  "bundesland": "Niederösterreich",
+  "lat": 48.72348,
+  "lng": 14.90377,
+  "osm": "relation/965642",
+  "osm_name": "Unserfrau-Altweitra",
+  "checked": "2026-12-03"
+ },
+ "31014": {
+  "gemeinde": "Guntersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.64885,
+  "lng": 16.04829,
+  "osm": "relation/105056",
+  "osm_name": "Guntersdorf",
+  "checked": "2026-12-03"
+ },
+ "31028": {
+  "gemeinde": "Nappersdorf-Kammersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.62642,
+  "lng": 16.2167,
+  "osm": "relation/104467",
+  "osm_name": "Nappersdorf-Kammersdorf",
+  "checked": "2026-12-03"
+ },
+ "31053": {
+  "gemeinde": "Ziersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.52794,
+  "lng": 15.92756,
+  "osm": "relation/104790",
+  "osm_name": "Ziersdorf",
+  "checked": "2026-12-03"
+ },
+ "31105": {
+  "gemeinde": "Eggenburg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.64322,
+  "lng": 15.81627,
+  "osm": "relation/106160",
+  "osm_name": "Eggenburg",
+  "checked": "2026-12-03"
+ },
+ "31106": {
+  "gemeinde": "Gars am Kamp",
+  "bundesland": "Niederösterreich",
+  "lat": 48.59511,
+  "lng": 15.65946,
+  "osm": "relation/106145",
+  "osm_name": "Gars am Kamp",
+  "checked": "2026-12-03"
+ },
+ "31109": {
+  "gemeinde": "Horn",
+  "bundesland": "Niederösterreich",
+  "lat": 48.66366,
+  "lng": 15.65631,
+  "osm": "relation/106725",
+  "osm_name": "Horn",
+  "checked": "2026-12-03"
+ },
+ "31213": {
+  "gemeinde": "Korneuburg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.34406,
+  "lng": 16.33343,
+  "osm": "relation/114756",
+  "osm_name": "Korneuburg",
+  "checked": "2026-12-03"
+ },
+ "31216": {
+  "gemeinde": "Leobendorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.37742,
+  "lng": 16.31984,
+  "osm": "relation/114757",
+  "osm_name": "Leobendorf",
+  "checked": "2026-12-03"
+ },
+ "31230": {
+  "gemeinde": "Stockerau",
+  "bundesland": "Niederösterreich",
+  "lat": 48.38461,
+  "lng": 16.20763,
+  "osm": "relation/114897",
+  "osm_name": "Stockerau",
+  "checked": "2026-12-03"
+ },
+ "31319": {
+  "gemeinde": "Jaidhof",
+  "bundesland": "Niederösterreich",
+  "lat": 48.52921,
+  "lng": 15.48482,
+  "osm": "relation/422130",
+  "osm_name": "Jaidhof",
+  "checked": "2026-12-03"
+ },
+ "31322": {
+  "gemeinde": "Langenlois",
+  "bundesland": "Niederösterreich",
+  "lat": 48.49417,
+  "lng": 15.65033,
+  "osm": "relation/449486",
+  "osm_name": "Langenlois",
+  "checked": "2026-12-03"
+ },
+ "31333": {
+  "gemeinde": "Paudorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.35102,
+  "lng": 15.61097,
+  "osm": "relation/447203",
+  "osm_name": "Paudorf",
+  "checked": "2026-12-03"
+ },
+ "31344": {
+  "gemeinde": "Spitz",
+  "bundesland": "Niederösterreich",
+  "lat": 48.36076,
+  "lng": 15.41339,
+  "osm": "relation/452796",
+  "osm_name": "Spitz",
+  "checked": "2026-12-03"
+ },
+ "31524": {
+  "gemeinde": "Melk",
+  "bundesland": "Niederösterreich",
+  "lat": 48.22721,
+  "lng": 15.337,
+  "osm": "relation/127127",
+  "osm_name": "Melk",
+  "checked": "2026-12-03"
+ },
+ "31531": {
+  "gemeinde": "Petzenkirchen",
+  "bundesland": "Niederösterreich",
+  "lat": 48.14626,
+  "lng": 15.15589,
+  "osm": "relation/128180",
+  "osm_name": "Petzenkirchen",
+  "checked": "2026-12-03"
+ },
+ "31533": {
+  "gemeinde": "Pöchlarn",
+  "bundesland": "Niederösterreich",
+  "lat": 48.21199,
+  "lng": 15.21201,
+  "osm": "relation/129473",
+  "osm_name": "Pöchlarn",
+  "checked": "2026-12-03"
+ },
+ "31552": {
+  "gemeinde": "Yspertal",
+  "bundesland": "Niederösterreich",
+  "lat": 48.28441,
+  "lng": 15.06577,
+  "osm": "relation/555670",
+  "osm_name": "Yspertal",
+  "checked": "2026-12-03"
+ },
+ "31633": {
+  "gemeinde": "Mistelbach",
+  "bundesland": "Niederösterreich",
+  "lat": 48.56945,
+  "lng": 16.57203,
+  "osm": "relation/107342",
+  "osm_name": "Mistelbach",
+  "checked": "2026-12-03"
+ },
+ "31654": {
+  "gemeinde": "Wilfersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.58659,
+  "lng": 16.64169,
+  "osm": "relation/107810",
+  "osm_name": "Wilfersdorf",
+  "checked": "2026-12-03"
+ },
+ "31655": {
+  "gemeinde": "Wolkersdorf im Weinviertel",
+  "bundesland": "Niederösterreich",
+  "lat": 48.38298,
+  "lng": 16.51811,
+  "osm": "relation/106781",
+  "osm_name": "Wolkersdorf im Weinviertel",
+  "checked": "2026-12-03"
+ },
+ "31702": {
+  "gemeinde": "Biedermannsdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.0835,
+  "lng": 16.34617,
+  "osm": "relation/111879",
+  "osm_name": "Biedermannsdorf",
+  "checked": "2026-12-03"
+ },
+ "31704": {
+  "gemeinde": "Brunn am Gebirge",
+  "bundesland": "Niederösterreich",
+  "lat": 48.10709,
+  "lng": 16.28369,
+  "osm": "relation/111948",
+  "osm_name": "Brunn am Gebirge",
+  "checked": "2026-12-03"
+ },
+ "31709": {
+  "gemeinde": "Gumpoldskirchen",
+  "bundesland": "Niederösterreich",
+  "lat": 48.04544,
+  "lng": 16.27782,
+  "osm": "relation/152069",
+  "osm_name": "Gumpoldskirchen",
+  "checked": "2026-12-03"
+ },
+ "31710": {
+  "gemeinde": "Guntramsdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.04862,
+  "lng": 16.31322,
+  "osm": "relation/152071",
+  "osm_name": "Guntramsdorf",
+  "checked": "2026-12-03"
+ },
+ "31715": {
+  "gemeinde": "Laxenburg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.06868,
+  "lng": 16.35612,
+  "osm": "relation/111877",
+  "osm_name": "Laxenburg",
+  "checked": "2026-12-03"
+ },
+ "31716": {
+  "gemeinde": "Maria Enzersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.09745,
+  "lng": 16.28377,
+  "osm": "relation/111950",
+  "osm_name": "Maria Enzersdorf",
+  "checked": "2026-12-03"
+ },
+ "31717": {
+  "gemeinde": "Mödling",
+  "bundesland": "Niederösterreich",
+  "lat": 48.08559,
+  "lng": 16.28335,
+  "osm": "relation/152072",
+  "osm_name": "Mödling",
+  "checked": "2026-12-03"
+ },
+ "31725": {
+  "gemeinde": "Wiener Neudorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.08336,
+  "lng": 16.31437,
+  "osm": "relation/152073",
+  "osm_name": "Wiener Neudorf",
+  "checked": "2026-12-03"
+ },
+ "31818": {
+  "gemeinde": "Neunkirchen",
+  "bundesland": "Niederösterreich",
+  "lat": 47.72211,
+  "lng": 16.0816,
+  "osm": "relation/111145",
+  "osm_name": "Neunkirchen",
+  "checked": "2026-12-03"
+ },
+ "31839": {
+  "gemeinde": "Ternitz",
+  "bundesland": "Niederösterreich",
+  "lat": 47.7066,
+  "lng": 16.01947,
+  "osm": "relation/111103",
+  "osm_name": "Ternitz",
+  "checked": "2026-12-03"
+ },
+ "31905": {
+  "gemeinde": "Eichgraben",
+  "bundesland": "Niederösterreich",
+  "lat": 48.17292,
+  "lng": 15.98507,
+  "osm": "relation/454053",
+  "osm_name": "Eichgraben",
+  "checked": "2026-12-03"
+ },
+ "31912": {
+  "gemeinde": "Herzogenburg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.28433,
+  "lng": 15.69461,
+  "osm": "relation/134350",
+  "osm_name": "Herzogenburg",
+  "checked": "2026-12-03"
+ },
+ "31913": {
+  "gemeinde": "Inzersdorf-Getzersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.31743,
+  "lng": 15.68499,
+  "osm": "relation/960483",
+  "osm_name": "Inzersdorf-Getzersdorf",
+  "checked": "2026-12-03"
+ },
+ "31921": {
+  "gemeinde": "Maria Anzbach",
+  "bundesland": "Niederösterreich",
+  "lat": 48.18959,
+  "lng": 15.93037,
+  "osm": "relation/453697",
+  "osm_name": "Maria Anzbach",
+  "checked": "2026-12-03"
+ },
+ "31928": {
+  "gemeinde": "Nußdorf ob der Traisen",
+  "bundesland": "Niederösterreich",
+  "lat": 48.35306,
+  "lng": 15.69602,
+  "osm": "relation/63625",
+  "osm_name": "Nußdorf ob der Traisen",
+  "checked": "2026-12-03"
+ },
+ "31929": {
+  "gemeinde": "Ober-Grafendorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.15004,
+  "lng": 15.54381,
+  "osm": "relation/533099",
+  "osm_name": "Ober-Grafendorf",
+  "checked": "2026-12-03"
+ },
+ "31947": {
+  "gemeinde": "Wilhelmsburg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.10506,
+  "lng": 15.60584,
+  "osm": "relation/134365",
+  "osm_name": "Wilhelmsburg",
+  "checked": "2026-12-03"
+ },
+ "31948": {
+  "gemeinde": "Wölbling",
+  "bundesland": "Niederösterreich",
+  "lat": 48.31643,
+  "lng": 15.57267,
+  "osm": "relation/447153",
+  "osm_name": "Wölbling",
+  "checked": "2026-12-03"
+ },
+ "31950": {
+  "gemeinde": "Mauerbach",
+  "bundesland": "Niederösterreich",
+  "lat": 48.2462,
+  "lng": 16.166,
+  "osm": "relation/114940",
+  "osm_name": "Mauerbach",
+  "checked": "2026-12-03"
+ },
+ "31951": {
+  "gemeinde": "Pressbaum",
+  "bundesland": "Niederösterreich",
+  "lat": 48.17921,
+  "lng": 16.07709,
+  "osm": "relation/109866",
+  "osm_name": "Pressbaum",
+  "checked": "2026-12-03"
+ },
+ "31952": {
+  "gemeinde": "Purkersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.20767,
+  "lng": 16.17721,
+  "osm": "relation/112467",
+  "osm_name": "Purkersdorf",
+  "checked": "2026-12-03"
+ },
+ "32005": {
+  "gemeinde": "Lunz am See",
+  "bundesland": "Niederösterreich",
+  "lat": 47.86068,
+  "lng": 15.02709,
+  "osm": "relation/964293",
+  "osm_name": "Lunz am See",
+  "checked": "2026-12-03"
+ },
+ "32008": {
+  "gemeinde": "Purgstall an der Erlauf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.05767,
+  "lng": 15.1352,
+  "osm": "relation/129532",
+  "osm_name": "Purgstall an der Erlauf",
+  "checked": "2026-12-03"
+ },
+ "32016": {
+  "gemeinde": "Wieselburg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.12989,
+  "lng": 15.13766,
+  "osm": "relation/129563",
+  "osm_name": "Wieselburg",
+  "checked": "2026-12-03"
+ },
+ "32017": {
+  "gemeinde": "Wieselburg-Land",
+  "bundesland": "Niederösterreich",
+  "lat": 48.1152,
+  "lng": 15.10633,
+  "osm": "relation/129564",
+  "osm_name": "Wieselburg-Land",
+  "checked": "2026-12-03"
+ },
+ "32101": {
+  "gemeinde": "Absdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.40016,
+  "lng": 15.98037,
+  "osm": "relation/106743",
+  "osm_name": "Absdorf",
+  "checked": "2026-12-03"
+ },
+ "32106": {
+  "gemeinde": "Fels am Wagram",
+  "bundesland": "Niederösterreich",
+  "lat": 48.43804,
+  "lng": 15.81861,
+  "osm": "relation/107125",
+  "osm_name": "Fels am Wagram",
+  "checked": "2026-12-03"
+ },
+ "32110": {
+  "gemeinde": "Großweikersdorf",
+  "bundesland": "Niederösterreich",
+  "lat": 48.47296,
+  "lng": 15.98229,
+  "osm": "relation/106257",
+  "osm_name": "Großweikersdorf",
+  "checked": "2026-12-03"
+ },
+ "32114": {
+  "gemeinde": "Kirchberg am Wagram",
+  "bundesland": "Niederösterreich",
+  "lat": 48.43196,
+  "lng": 15.89869,
+  "osm": "relation/108218",
+  "osm_name": "Kirchberg am Wagram",
+  "checked": "2026-12-03"
+ },
+ "32135": {
+  "gemeinde": "Tulln an der Donau",
+  "bundesland": "Niederösterreich",
+  "lat": 48.33117,
+  "lng": 16.05179,
+  "osm": "relation/106746",
+  "osm_name": "Tulln an der Donau",
+  "checked": "2026-12-03"
+ },
+ "32144": {
+  "gemeinde": "Klosterneuburg",
+  "bundesland": "Niederösterreich",
+  "lat": 48.30499,
+  "lng": 16.32376,
+  "osm": "relation/114956",
+  "osm_name": "Klosterneuburg",
+  "checked": "2026-12-03"
+ },
+ "32209": {
+  "gemeinde": "Karlstein an der Thaya",
+  "bundesland": "Niederösterreich",
+  "lat": 48.88392,
+  "lng": 15.40239,
+  "osm": "relation/966457",
+  "osm_name": "Karlstein an der Thaya",
+  "checked": "2026-12-03"
+ },
+ "32214": {
+  "gemeinde": "Pfaffenschlag bei Waidhofen a.d.Thaya",
+  "bundesland": "Niederösterreich",
+  "lat": 48.84371,
+  "lng": 15.19214,
+  "osm": "relation/533273",
+  "osm_name": "Pfaffenschlag bei Waidhofen an der Thaya",
+  "checked": "2026-12-03"
+ },
+ "32219": {
+  "gemeinde": "Vitis",
+  "bundesland": "Niederösterreich",
+  "lat": 48.75898,
+  "lng": 15.18197,
+  "osm": "relation/532517",
+  "osm_name": "Vitis",
+  "checked": "2026-12-03"
+ },
+ "32220": {
+  "gemeinde": "Waidhofen an der Thaya",
+  "bundesland": "Niederösterreich",
+  "lat": 48.81462,
+  "lng": 15.28452,
+  "osm": "relation/180604",
+  "osm_name": "Waidhofen an der Thaya",
+  "checked": "2026-12-03"
+ },
+ "32301": {
+  "gemeinde": "Bad Fischau-Brunn",
+  "bundesland": "Niederösterreich",
+  "lat": 47.83026,
+  "lng": 16.16293,
+  "osm": "relation/110480",
+  "osm_name": "Bad Fischau-Brunn",
+  "checked": "2026-12-03"
+ },
+ "32317": {
+  "gemeinde": "Lichtenegg",
+  "bundesland": "Niederösterreich",
+  "lat": 47.59979,
+  "lng": 16.19681,
+  "osm": "relation/110349",
+  "osm_name": "Lichtenegg",
+  "checked": "2026-12-03"
+ },
+ "32330": {
+  "gemeinde": "Theresienfeld",
+  "bundesland": "Niederösterreich",
+  "lat": 47.86081,
+  "lng": 16.24864,
+  "osm": "relation/110398",
+  "osm_name": "Theresienfeld",
+  "checked": "2026-12-03"
+ },
+ "32506": {
+  "gemeinde": "Grafenschlag",
+  "bundesland": "Niederösterreich",
+  "lat": 48.50057,
+  "lng": 15.16799,
+  "osm": "relation/411281",
+  "osm_name": "Grafenschlag",
+  "checked": "2026-12-03"
+ },
+ "32530": {
+  "gemeinde": "Zwettl-Niederösterreich",
+  "bundesland": "Niederösterreich",
+  "lat": 48.61917,
+  "lng": 15.12914,
+  "osm": "relation/405607",
+  "osm_name": "Zwettl-Niederösterreich",
+  "checked": "2026-12-03"
+ },
+ "40101": {
+  "gemeinde": "Linz",
+  "bundesland": "Oberösterreich",
+  "lat": 48.30591,
+  "lng": 14.2862,
+  "osm": "relation/86708",
+  "osm_name": "Linz",
+  "checked": "2026-12-03"
+ },
+ "40201": {
+  "gemeinde": "Steyr",
+  "bundesland": "Oberösterreich",
+  "lat": 48.039,
+  "lng": 14.41913,
+  "osm": "relation/90143",
+  "osm_name": "Steyr",
+  "checked": "2026-12-03"
+ },
+ "40301": {
+  "gemeinde": "Wels",
+  "bundesland": "Oberösterreich",
+  "lat": 48.15655,
+  "lng": 14.02438,
+  "osm": "relation/63175",
+  "osm_name": "Wels",
+  "checked": "2026-12-03"
+ },
+ "40404": {
+  "gemeinde": "Braunau am Inn",
+  "bundesland": "Oberösterreich",
+  "lat": 48.25342,
+  "lng": 13.03979,
+  "osm": "relation/86330",
+  "osm_name": "Braunau am Inn",
+  "checked": "2026-12-03"
+ },
+ "40412": {
+  "gemeinde": "Handenberg",
+  "bundesland": "Oberösterreich",
+  "lat": 48.13406,
+  "lng": 13.00808,
+  "osm": "relation/401529",
+  "osm_name": "Handenberg",
+  "checked": "2026-12-03"
+ },
+ "40418": {
+  "gemeinde": "Lengau",
+  "bundesland": "Oberösterreich",
+  "lat": 48.00574,
+  "lng": 13.21577,
+  "osm": "relation/416876",
+  "osm_name": "Lengau",
+  "checked": "2026-12-03"
+ },
+ "40421": {
+  "gemeinde": "Mattighofen",
+  "bundesland": "Oberösterreich",
+  "lat": 48.10308,
+  "lng": 13.15031,
+  "osm": "relation/417578",
+  "osm_name": "Mattighofen",
+  "checked": "2026-12-03"
+ },
+ "40426": {
+  "gemeinde": "Munderfing",
+  "bundesland": "Oberösterreich",
+  "lat": 48.06816,
+  "lng": 13.18339,
+  "osm": "relation/361654",
+  "osm_name": "Munderfing",
+  "checked": "2026-12-03"
+ },
+ "40446": {
+  "gemeinde": "Weng im Innkreis",
+  "bundesland": "Oberösterreich",
+  "lat": 48.23448,
+  "lng": 13.17871,
+  "osm": "relation/404481",
+  "osm_name": "Weng im Innkreis",
+  "checked": "2026-12-03"
+ },
+ "40601": {
+  "gemeinde": "Freistadt",
+  "bundesland": "Oberösterreich",
+  "lat": 48.5113,
+  "lng": 14.50476,
+  "osm": "relation/105568",
+  "osm_name": "Freistadt",
+  "checked": "2026-12-03"
+ },
+ "40604": {
+  "gemeinde": "Hagenberg im Mühlkreis",
+  "bundesland": "Oberösterreich",
+  "lat": 48.36742,
+  "lng": 14.51694,
+  "osm": "relation/442873",
+  "osm_name": "Hagenberg im Mühlkreis",
+  "checked": "2026-12-03"
+ },
+ "40615": {
+  "gemeinde": "Rainbach im Mühlkreis",
+  "bundesland": "Oberösterreich",
+  "lat": 48.55764,
+  "lng": 14.47646,
+  "osm": "relation/538857",
+  "osm_name": "Rainbach im Mühlkreis",
+  "checked": "2026-12-03"
+ },
+ "40701": {
+  "gemeinde": "Altmünster",
+  "bundesland": "Oberösterreich",
+  "lat": 47.90161,
+  "lng": 13.76522,
+  "osm": "relation/68205",
+  "osm_name": "Altmünster",
+  "checked": "2026-12-03"
+ },
+ "40704": {
+  "gemeinde": "Ebensee am Traunsee",
+  "bundesland": "Oberösterreich",
+  "lat": 47.81224,
+  "lng": 13.77417,
+  "osm": "relation/1976756",
+  "osm_name": "Ebensee am Traunsee",
+  "checked": "2026-12-03"
+ },
+ "40832": {
+  "gemeinde": "Wallern an der Trattnach",
+  "bundesland": "Oberösterreich",
+  "lat": 48.2321,
+  "lng": 13.94621,
+  "osm": "relation/88858",
+  "osm_name": "Wallern an der Trattnach",
+  "checked": "2026-12-03"
+ },
+ "40907": {
+  "gemeinde": "Kremsmünster",
+  "bundesland": "Oberösterreich",
+  "lat": 48.05337,
+  "lng": 14.12877,
+  "osm": "relation/63164",
+  "osm_name": "Kremsmünster",
+  "checked": "2026-12-03"
+ },
+ "40909": {
+  "gemeinde": "Molln",
+  "bundesland": "Oberösterreich",
+  "lat": 47.8862,
+  "lng": 14.25727,
+  "osm": "relation/1013511",
+  "osm_name": "Molln",
+  "checked": "2026-12-03"
+ },
+ "40912": {
+  "gemeinde": "Pettenbach",
+  "bundesland": "Oberösterreich",
+  "lat": 47.96143,
+  "lng": 14.01618,
+  "osm": "relation/63606",
+  "osm_name": "Pettenbach",
+  "checked": "2026-12-03"
+ },
+ "40913": {
+  "gemeinde": "Ried im Traunkreis",
+  "bundesland": "Oberösterreich",
+  "lat": 48.02527,
+  "lng": 14.07487,
+  "osm": "relation/63169",
+  "osm_name": "Ried im Traunkreis",
+  "checked": "2026-12-03"
+ },
+ "40917": {
+  "gemeinde": "Schlierbach",
+  "bundesland": "Oberösterreich",
+  "lat": 47.93784,
+  "lng": 14.12643,
+  "osm": "relation/898311",
+  "osm_name": "Schlierbach",
+  "checked": "2026-12-03"
+ },
+ "41007": {
+  "gemeinde": "Hörsching",
+  "bundesland": "Oberösterreich",
+  "lat": 48.22647,
+  "lng": 14.17828,
+  "osm": "relation/86757",
+  "osm_name": "Hörsching",
+  "checked": "2026-12-03"
+ },
+ "41012": {
+  "gemeinde": "Leonding",
+  "bundesland": "Oberösterreich",
+  "lat": 48.27933,
+  "lng": 14.24875,
+  "osm": "relation/86316",
+  "osm_name": "Leonding",
+  "checked": "2026-12-03"
+ },
+ "41014": {
+  "gemeinde": "Neuhofen an der Krems",
+  "bundesland": "Oberösterreich",
+  "lat": 48.13797,
+  "lng": 14.22849,
+  "osm": "relation/65078",
+  "osm_name": "Neuhofen an der Krems",
+  "checked": "2026-12-03"
+ },
+ "41016": {
+  "gemeinde": "Oftering",
+  "bundesland": "Oberösterreich",
+  "lat": 48.23425,
+  "lng": 14.13395,
+  "osm": "relation/86758",
+  "osm_name": "Oftering",
+  "checked": "2026-12-03"
+ },
+ "41021": {
+  "gemeinde": "Traun",
+  "bundesland": "Oberösterreich",
+  "lat": 48.22144,
+  "lng": 14.23681,
+  "osm": "relation/86724",
+  "osm_name": "Traun",
+  "checked": "2026-12-03"
+ },
+ "41116": {
+  "gemeinde": "Perg",
+  "bundesland": "Oberösterreich",
+  "lat": 48.25009,
+  "lng": 14.63381,
+  "osm": "relation/105564",
+  "osm_name": "Perg",
+  "checked": "2026-12-03"
+ },
+ "41123": {
+  "gemeinde": "Saxen",
+  "bundesland": "Oberösterreich",
+  "lat": 48.20802,
+  "lng": 14.78954,
+  "osm": "relation/909429",
+  "osm_name": "Saxen",
+  "checked": "2026-12-03"
+ },
+ "41125": {
+  "gemeinde": "Waldhausen im Strudengau",
+  "bundesland": "Oberösterreich",
+  "lat": 48.27315,
+  "lng": 14.948,
+  "osm": "relation/128116",
+  "osm_name": "Waldhausen im Strudengau",
+  "checked": "2026-12-03"
+ },
+ "41126": {
+  "gemeinde": "Windhaag bei Perg",
+  "bundesland": "Oberösterreich",
+  "lat": 48.28406,
+  "lng": 14.68151,
+  "osm": "relation/910681",
+  "osm_name": "Windhaag bei Perg",
+  "checked": "2026-12-03"
+ },
+ "41312": {
+  "gemeinde": "Hofkirchen im Mühlkreis",
+  "bundesland": "Oberösterreich",
+  "lat": 48.48289,
+  "lng": 13.81071,
+  "osm": "relation/907559",
+  "osm_name": "Hofkirchen im Mühlkreis",
+  "checked": "2026-12-03"
+ },
+ "41321": {
+  "gemeinde": "Neufelden",
+  "bundesland": "Oberösterreich",
+  "lat": 48.48423,
+  "lng": 13.99971,
+  "osm": "relation/959891",
+  "osm_name": "Neufelden",
+  "checked": "2026-12-03"
+ },
+ "41322": {
+  "gemeinde": "Niederkappel",
+  "bundesland": "Oberösterreich",
+  "lat": 48.46531,
+  "lng": 13.881,
+  "osm": "relation/905568",
+  "osm_name": "Niederkappel",
+  "checked": "2026-12-03"
+ },
+ "41418": {
+  "gemeinde": "St. Florian am Inn",
+  "bundesland": "Oberösterreich",
+  "lat": 48.44216,
+  "lng": 13.44269,
+  "osm": "relation/400731",
+  "osm_name": "St. Florian am Inn",
+  "checked": "2026-12-03"
+ },
+ "41506": {
+  "gemeinde": "Garsten",
+  "bundesland": "Oberösterreich",
+  "lat": 48.02222,
+  "lng": 14.4078,
+  "osm": "relation/444325",
+  "osm_name": "Garsten",
+  "checked": "2026-12-03"
+ },
+ "41514": {
+  "gemeinde": "St. Ulrich bei Steyr",
+  "bundesland": "Oberösterreich",
+  "lat": 48.02176,
+  "lng": 14.42369,
+  "osm": "relation/955264",
+  "osm_name": "St. Ulrich bei Steyr",
+  "checked": "2026-12-03"
+ },
+ "41612": {
+  "gemeinde": "Herzogsdorf",
+  "bundesland": "Oberösterreich",
+  "lat": 48.43107,
+  "lng": 14.11349,
+  "osm": "relation/89620",
+  "osm_name": "Herzogsdorf",
+  "checked": "2026-12-03"
+ },
+ "41617": {
+  "gemeinde": "Ottensheim",
+  "bundesland": "Oberösterreich",
+  "lat": 48.33188,
+  "lng": 14.17573,
+  "osm": "relation/86237",
+  "osm_name": "Ottensheim",
+  "checked": "2026-12-03"
+ },
+ "41618": {
+  "gemeinde": "Puchenau",
+  "bundesland": "Oberösterreich",
+  "lat": 48.31158,
+  "lng": 14.24056,
+  "osm": "relation/86308",
+  "osm_name": "Puchenau",
+  "checked": "2026-12-03"
+ },
+ "41711": {
+  "gemeinde": "Gampern",
+  "bundesland": "Oberösterreich",
+  "lat": 47.98863,
+  "lng": 13.5535,
+  "osm": "relation/103078",
+  "osm_name": "Gampern",
+  "checked": "2026-12-03"
+ },
+ "41713": {
+  "gemeinde": "Lenzing an der Ager",
+  "bundesland": "Oberösterreich",
+  "lat": 47.97314,
+  "lng": 13.60497,
+  "osm": "relation/103050",
+  "osm_name": "Lenzing an der Ager",
+  "checked": "2026-12-03"
+ },
+ "41715": {
+  "gemeinde": "Mondsee",
+  "bundesland": "Oberösterreich",
+  "lat": 47.856,
+  "lng": 13.35007,
+  "osm": "relation/102326",
+  "osm_name": "Mondsee",
+  "checked": "2026-12-03"
+ },
+ "41737": {
+  "gemeinde": "Schörfling am Attersee",
+  "bundesland": "Oberösterreich",
+  "lat": 47.94635,
+  "lng": 13.60356,
+  "osm": "relation/103030",
+  "osm_name": "Schörfling am Attersee",
+  "checked": "2026-12-03"
+ },
+ "41746": {
+  "gemeinde": "Vöcklabruck",
+  "bundesland": "Oberösterreich",
+  "lat": 48.00786,
+  "lng": 13.64604,
+  "osm": "relation/102878",
+  "osm_name": "Vöcklabruck",
+  "checked": "2026-12-03"
+ },
+ "41822": {
+  "gemeinde": "Steinhaus",
+  "bundesland": "Oberösterreich",
+  "lat": 48.11552,
+  "lng": 14.0199,
+  "osm": "relation/63266",
+  "osm_name": "Steinhaus",
+  "checked": "2026-12-03"
+ },
+ "41823": {
+  "gemeinde": "Thalheim bei Wels",
+  "bundesland": "Oberösterreich",
+  "lat": 48.15224,
+  "lng": 14.03099,
+  "osm": "relation/64853",
+  "osm_name": "Thalheim bei Wels",
+  "checked": "2026-12-03"
+ },
+ "50101": {
+  "gemeinde": "Salzburg",
+  "bundesland": "Salzburg",
+  "lat": 47.79813,
+  "lng": 13.04648,
+  "osm": "relation/86538",
+  "osm_name": "Salzburg",
+  "checked": "2026-12-03"
+ },
+ "50205": {
+  "gemeinde": "Hallein",
+  "bundesland": "Salzburg",
+  "lat": 47.68215,
+  "lng": 13.09563,
+  "osm": "relation/86343",
+  "osm_name": "Hallein",
+  "checked": "2026-12-03"
+ },
+ "50209": {
+  "gemeinde": "Puch bei Hallein",
+  "bundesland": "Salzburg",
+  "lat": 47.71685,
+  "lng": 13.09045,
+  "osm": "relation/86350",
+  "osm_name": "Puch bei Hallein",
+  "checked": "2026-12-03"
+ },
+ "50213": {
+  "gemeinde": "Bad Vigaun",
+  "bundesland": "Salzburg",
+  "lat": 47.66657,
+  "lng": 13.13335,
+  "osm": "relation/86362",
+  "osm_name": "Bad Vigaun",
+  "checked": "2026-12-03"
+ },
+ "50301": {
+  "gemeinde": "Anif",
+  "bundesland": "Salzburg",
+  "lat": 47.74973,
+  "lng": 13.06387,
+  "osm": "relation/86650",
+  "osm_name": "Anif",
+  "checked": "2026-12-03"
+ },
+ "50310": {
+  "gemeinde": "Eugendorf",
+  "bundesland": "Salzburg",
+  "lat": 47.86713,
+  "lng": 13.12318,
+  "osm": "relation/86670",
+  "osm_name": "Eugendorf",
+  "checked": "2026-12-03"
+ },
+ "50315": {
+  "gemeinde": "Großgmain",
+  "bundesland": "Salzburg",
+  "lat": 47.7252,
+  "lng": 12.90758,
+  "osm": "relation/86383",
+  "osm_name": "Großgmain",
+  "checked": "2026-12-03"
+ },
+ "50317": {
+  "gemeinde": "Henndorf am Wallersee",
+  "bundesland": "Salzburg",
+  "lat": 47.89946,
+  "lng": 13.18822,
+  "osm": "relation/86629",
+  "osm_name": "Henndorf am Wallersee",
+  "checked": "2026-12-03"
+ },
+ "50321": {
+  "gemeinde": "Koppl",
+  "bundesland": "Salzburg",
+  "lat": 47.80784,
+  "lng": 13.15543,
+  "osm": "relation/86658",
+  "osm_name": "Koppl",
+  "checked": "2026-12-03"
+ },
+ "50338": {
+  "gemeinde": "Wals-Siezenheim",
+  "bundesland": "Salzburg",
+  "lat": 47.7986,
+  "lng": 12.9807,
+  "osm": "relation/86540",
+  "osm_name": "Wals-Siezenheim",
+  "checked": "2026-12-03"
+ },
+ "50339": {
+  "gemeinde": "Seekirchen am Wallersee",
+  "bundesland": "Salzburg",
+  "lat": 47.89425,
+  "lng": 13.12608,
+  "osm": "relation/86601",
+  "osm_name": "Seekirchen am Wallersee",
+  "checked": "2026-12-03"
+ },
+ "50402": {
+  "gemeinde": "Bad Hofgastein",
+  "bundesland": "Salzburg",
+  "lat": 47.1602,
+  "lng": 13.09516,
+  "osm": "relation/969533",
+  "osm_name": "Bad Hofgastein",
+  "checked": "2026-12-03"
+ },
+ "50404": {
+  "gemeinde": "Bischofshofen",
+  "bundesland": "Salzburg",
+  "lat": 47.40921,
+  "lng": 13.21844,
+  "osm": "relation/405583",
+  "osm_name": "Bischofshofen",
+  "checked": "2026-12-03"
+ },
+ "50412": {
+  "gemeinde": "Hüttau",
+  "bundesland": "Salzburg",
+  "lat": 47.41733,
+  "lng": 13.31564,
+  "osm": "relation/975888",
+  "osm_name": "Hüttau",
+  "checked": "2026-12-03"
+ },
+ "50418": {
+  "gemeinde": "St. Johann im Pongau",
+  "bundesland": "Salzburg",
+  "lat": 47.34785,
+  "lng": 13.20246,
+  "osm": "relation/990120",
+  "osm_name": "Sankt Johann im Pongau",
+  "checked": "2026-12-03"
+ },
+ "50510": {
+  "gemeinde": "Tamsweg",
+  "bundesland": "Salzburg",
+  "lat": 47.12611,
+  "lng": 13.81038,
+  "osm": "relation/110313",
+  "osm_name": "Tamsweg",
+  "checked": "2026-12-03"
+ },
+ "50604": {
+  "gemeinde": "Fusch an der Großglocknerstraße",
+  "bundesland": "Salzburg",
+  "lat": 47.22565,
+  "lng": 12.82562,
+  "osm": "relation/1019509",
+  "osm_name": "Fusch an der Großglocknerstraße",
+  "checked": "2026-12-03"
+ },
+ "50628": {
+  "gemeinde": "Zell am See",
+  "bundesland": "Salzburg",
+  "lat": 47.32396,
+  "lng": 12.79632,
+  "osm": "relation/945962",
+  "osm_name": "Zell am See",
+  "checked": "2026-12-03"
+ },
+ "60101": {
+  "gemeinde": "Graz",
+  "bundesland": "Steiermark",
+  "lat": 47.07087,
+  "lng": 15.43828,
+  "osm": "relation/34719",
+  "osm_name": "Graz",
+  "checked": "2026-12-03"
+ },
+ "60305": {
+  "gemeinde": "Frauental an der Laßnitz",
+  "bundesland": "Steiermark",
+  "lat": 46.82601,
+  "lng": 15.25472,
+  "osm": "relation/35391",
+  "osm_name": "Frauental an der Laßnitz",
+  "checked": "2026-12-03"
+ },
+ "60341": {
+  "gemeinde": "Wettmannstätten",
+  "bundesland": "Steiermark",
+  "lat": 46.83073,
+  "lng": 15.38436,
+  "osm": "relation/35405",
+  "osm_name": "Wettmannstätten",
+  "checked": "2026-12-03"
+ },
+ "60344": {
+  "gemeinde": "Deutschlandsberg",
+  "bundesland": "Steiermark",
+  "lat": 46.81463,
+  "lng": 15.21378,
+  "osm": "relation/3778257",
+  "osm_name": "Deutschlandsberg",
+  "checked": "2026-12-03"
+ },
+ "60346": {
+  "gemeinde": "Groß Sankt Florian",
+  "bundesland": "Steiermark",
+  "lat": 46.82331,
+  "lng": 15.31626,
+  "osm": "relation/3785485",
+  "osm_name": "Groß Sankt Florian",
+  "checked": "2026-12-03"
+ },
+ "60348": {
+  "gemeinde": "Sankt Stefan ob Stainz",
+  "bundesland": "Steiermark",
+  "lat": 46.92948,
+  "lng": 15.25362,
+  "osm": "relation/3794221",
+  "osm_name": "Sankt Stefan ob Stainz",
+  "checked": "2026-12-03"
+ },
+ "60608": {
+  "gemeinde": "Feldkirchen bei Graz",
+  "bundesland": "Steiermark",
+  "lat": 47.01167,
+  "lng": 15.44313,
+  "osm": "relation/34286",
+  "osm_name": "Feldkirchen bei Graz",
+  "checked": "2026-12-03"
+ },
+ "60613": {
+  "gemeinde": "Gratkorn",
+  "bundesland": "Steiermark",
+  "lat": 47.13262,
+  "lng": 15.33909,
+  "osm": "relation/34840",
+  "osm_name": "Gratkorn",
+  "checked": "2026-12-03"
+ },
+ "60617": {
+  "gemeinde": "Hart bei Graz",
+  "bundesland": "Steiermark",
+  "lat": 47.04683,
+  "lng": 15.5124,
+  "osm": "relation/34879",
+  "osm_name": "Hart bei Graz",
+  "checked": "2026-12-03"
+ },
+ "60618": {
+  "gemeinde": "Haselsdorf-Tobelbad",
+  "bundesland": "Steiermark",
+  "lat": 46.99121,
+  "lng": 15.34763,
+  "osm": "relation/34720",
+  "osm_name": "Haselsdorf-Tobelbad",
+  "checked": "2026-12-03"
+ },
+ "60624": {
+  "gemeinde": "Kalsdorf bei Graz",
+  "bundesland": "Steiermark",
+  "lat": 46.9644,
+  "lng": 15.4787,
+  "osm": "relation/34885",
+  "osm_name": "Kalsdorf",
+  "checked": "2026-12-03"
+ },
+ "60629": {
+  "gemeinde": "Lieboch",
+  "bundesland": "Steiermark",
+  "lat": 46.97494,
+  "lng": 15.33376,
+  "osm": "relation/34699",
+  "osm_name": "Lieboch",
+  "checked": "2026-12-03"
+ },
+ "60659": {
+  "gemeinde": "Deutschfeistritz",
+  "bundesland": "Steiermark",
+  "lat": 47.19903,
+  "lng": 15.33598,
+  "osm": "relation/3799759",
+  "osm_name": "Deutschfeistritz",
+  "checked": "2026-12-03"
+ },
+ "60663": {
+  "gemeinde": "Frohnleiten",
+  "bundesland": "Steiermark",
+  "lat": 47.27153,
+  "lng": 15.32602,
+  "osm": "relation/3810848",
+  "osm_name": "Frohnleiten",
+  "checked": "2026-12-03"
+ },
+ "60664": {
+  "gemeinde": "Gratwein-Straßengel",
+  "bundesland": "Steiermark",
+  "lat": 47.12313,
+  "lng": 15.33046,
+  "osm": "relation/3805460",
+  "osm_name": "Gratwein-Straßengel",
+  "checked": "2026-12-03"
+ },
+ "60667": {
+  "gemeinde": "Raaba-Grambach",
+  "bundesland": "Steiermark",
+  "lat": 47.02233,
+  "lng": 15.5088,
+  "osm": "relation/34882",
+  "osm_name": "Raaba-Grambach",
+  "checked": "2026-12-03"
+ },
+ "60669": {
+  "gemeinde": "Seiersberg-Pirka",
+  "bundesland": "Steiermark",
+  "lat": 47.00479,
+  "lng": 15.3942,
+  "osm": "relation/3816531",
+  "osm_name": "Seiersberg-Pirka",
+  "checked": "2026-12-03"
+ },
+ "60670": {
+  "gemeinde": "Premstätten",
+  "bundesland": "Steiermark",
+  "lat": 46.96298,
+  "lng": 15.41225,
+  "osm": "relation/3818753",
+  "osm_name": "Premstätten",
+  "checked": "2026-12-03"
+ },
+ "61016": {
+  "gemeinde": "Heimschuh",
+  "bundesland": "Steiermark",
+  "lat": 46.75389,
+  "lng": 15.48825,
+  "osm": "relation/49702",
+  "osm_name": "Heimschuh",
+  "checked": "2026-12-03"
+ },
+ "61021": {
+  "gemeinde": "Lebring-Sankt Margarethen",
+  "bundesland": "Steiermark",
+  "lat": 46.8522,
+  "lng": 15.5383,
+  "osm": "relation/49950",
+  "osm_name": "Lebring-Sankt Margarethen",
+  "checked": "2026-12-03"
+ },
+ "61030": {
+  "gemeinde": "Sankt Andrä-Höch",
+  "bundesland": "Steiermark",
+  "lat": 46.79715,
+  "lng": 15.39933,
+  "osm": "relation/49944",
+  "osm_name": "Sankt Andrä-Höch",
+  "checked": "2026-12-03"
+ },
+ "61053": {
+  "gemeinde": "Leibnitz",
+  "bundesland": "Steiermark",
+  "lat": 46.78048,
+  "lng": 15.5407,
+  "osm": "relation/3820052",
+  "osm_name": "Leibnitz",
+  "checked": "2026-12-03"
+ },
+ "61061": {
+  "gemeinde": "Straß in Steiermark",
+  "bundesland": "Steiermark",
+  "lat": 46.72675,
+  "lng": 15.62822,
+  "osm": "relation/3823199",
+  "osm_name": "Straß in Steiermark",
+  "checked": "2026-12-03"
+ },
+ "61108": {
+  "gemeinde": "Leoben",
+  "bundesland": "Steiermark",
+  "lat": 47.38051,
+  "lng": 15.09478,
+  "osm": "relation/49984",
+  "osm_name": "Leoben",
+  "checked": "2026-12-03"
+ },
+ "61120": {
+  "gemeinde": "Trofaiach",
+  "bundesland": "Steiermark",
+  "lat": 47.42511,
+  "lng": 15.00655,
+  "osm": "relation/2661048",
+  "osm_name": "Trofaiach",
+  "checked": "2026-12-03"
+ },
+ "61257": {
+  "gemeinde": "Irdning-Donnersbachtal",
+  "bundesland": "Steiermark",
+  "lat": 47.41123,
+  "lng": 14.15019,
+  "osm": "relation/3837719",
+  "osm_name": "Irdning-Donnersbachtal",
+  "checked": "2026-12-03"
+ },
+ "61259": {
+  "gemeinde": "Liezen",
+  "bundesland": "Steiermark",
+  "lat": 47.56768,
+  "lng": 14.24205,
+  "osm": "relation/3832571",
+  "osm_name": "Liezen",
+  "checked": "2026-12-03"
+ },
+ "61262": {
+  "gemeinde": "Öblarn",
+  "bundesland": "Steiermark",
+  "lat": 47.46112,
+  "lng": 13.99098,
+  "osm": "relation/3846702",
+  "osm_name": "Öblarn",
+  "checked": "2026-12-03"
+ },
+ "61263": {
+  "gemeinde": "Rottenmann",
+  "bundesland": "Steiermark",
+  "lat": 47.52423,
+  "lng": 14.35856,
+  "osm": "relation/3848706",
+  "osm_name": "Rottenmann",
+  "checked": "2026-12-03"
+ },
+ "61264": {
+  "gemeinde": "Sankt Gallen",
+  "bundesland": "Steiermark",
+  "lat": 47.69235,
+  "lng": 14.61729,
+  "osm": "relation/3848778",
+  "osm_name": "Sankt Gallen",
+  "checked": "2026-12-03"
+ },
+ "61265": {
+  "gemeinde": "Schladming",
+  "bundesland": "Steiermark",
+  "lat": 47.39404,
+  "lng": 13.68679,
+  "osm": "relation/3851162",
+  "osm_name": "Schladming",
+  "checked": "2026-12-03"
+ },
+ "61443": {
+  "gemeinde": "Sankt Lambrecht",
+  "bundesland": "Steiermark",
+  "lat": 47.07203,
+  "lng": 14.29908,
+  "osm": "relation/3858075",
+  "osm_name": "Sankt Lambrecht",
+  "checked": "2026-12-03"
+ },
+ "61625": {
+  "gemeinde": "Voitsberg",
+  "bundesland": "Steiermark",
+  "lat": 47.05047,
+  "lng": 15.14748,
+  "osm": "relation/51335",
+  "osm_name": "Voitsberg",
+  "checked": "2026-12-03"
+ },
+ "61631": {
+  "gemeinde": "Köflach",
+  "bundesland": "Steiermark",
+  "lat": 47.06449,
+  "lng": 15.085,
+  "osm": "relation/3872825",
+  "osm_name": "Köflach",
+  "checked": "2026-12-03"
+ },
+ "61746": {
+  "gemeinde": "St. Margarethen an der Raab",
+  "bundesland": "Steiermark",
+  "lat": 47.04812,
+  "lng": 15.74353,
+  "osm": "relation/52184",
+  "osm_name": "St. Margarethen an der Raab",
+  "checked": "2026-12-03"
+ },
+ "61751": {
+  "gemeinde": "Thannhausen",
+  "bundesland": "Steiermark",
+  "lat": 47.25017,
+  "lng": 15.65475,
+  "osm": "relation/52164",
+  "osm_name": "Thannhausen",
+  "checked": "2026-12-03"
+ },
+ "61756": {
+  "gemeinde": "Anger",
+  "bundesland": "Steiermark",
+  "lat": 47.27446,
+  "lng": 15.6901,
+  "osm": "relation/3875091",
+  "osm_name": "Anger",
+  "checked": "2026-12-03"
+ },
+ "61759": {
+  "gemeinde": "Gersdorf an der Feistritz",
+  "bundesland": "Steiermark",
+  "lat": 47.16222,
+  "lng": 15.85383,
+  "osm": "relation/3881709",
+  "osm_name": "Gersdorf an der Feistritz",
+  "checked": "2026-12-03"
+ },
+ "61760": {
+  "gemeinde": "Gleisdorf",
+  "bundesland": "Steiermark",
+  "lat": 47.10541,
+  "lng": 15.70982,
+  "osm": "relation/3881737",
+  "osm_name": "Gleisdorf",
+  "checked": "2026-12-03"
+ },
+ "61764": {
+  "gemeinde": "Pischelsdorf am Kulm",
+  "bundesland": "Steiermark",
+  "lat": 47.18638,
+  "lng": 15.78031,
+  "osm": "relation/3885295",
+  "osm_name": "Pischelsdorf am Kulm",
+  "checked": "2026-12-03"
+ },
+ "61765": {
+  "gemeinde": "Sankt Ruprecht an der Raab",
+  "bundesland": "Steiermark",
+  "lat": 47.15318,
+  "lng": 15.6633,
+  "osm": "relation/3879182",
+  "osm_name": "Sankt Ruprecht an der Raab",
+  "checked": "2026-12-03"
+ },
+ "61766": {
+  "gemeinde": "Weiz",
+  "bundesland": "Steiermark",
+  "lat": 47.21742,
+  "lng": 15.62217,
+  "osm": "relation/3885083",
+  "osm_name": "Weiz",
+  "checked": "2026-12-03"
+ },
+ "62007": {
+  "gemeinde": "Fohnsdorf",
+  "bundesland": "Steiermark",
+  "lat": 47.20739,
+  "lng": 14.67793,
+  "osm": "relation/37907",
+  "osm_name": "Fohnsdorf",
+  "checked": "2026-12-03"
+ },
+ "62032": {
+  "gemeinde": "Sankt Peter ob Judenburg",
+  "bundesland": "Steiermark",
+  "lat": 47.1617,
+  "lng": 14.57809,
+  "osm": "relation/37902",
+  "osm_name": "St. Peter ob Judenburg",
+  "checked": "2026-12-03"
+ },
+ "62040": {
+  "gemeinde": "Judenburg",
+  "bundesland": "Steiermark",
+  "lat": 47.16941,
+  "lng": 14.66011,
+  "osm": "relation/3896307",
+  "osm_name": "Judenburg",
+  "checked": "2026-12-03"
+ },
+ "62042": {
+  "gemeinde": "Obdach",
+  "bundesland": "Steiermark",
+  "lat": 47.06834,
+  "lng": 14.69537,
+  "osm": "relation/3887001",
+  "osm_name": "Obdach",
+  "checked": "2026-12-03"
+ },
+ "62116": {
+  "gemeinde": "Langenwang",
+  "bundesland": "Steiermark",
+  "lat": 47.56781,
+  "lng": 15.62225,
+  "osm": "relation/50983",
+  "osm_name": "Langenwang",
+  "checked": "2026-12-03"
+ },
+ "62139": {
+  "gemeinde": "Bruck an der Mur",
+  "bundesland": "Steiermark",
+  "lat": 47.4122,
+  "lng": 15.27217,
+  "osm": "relation/3904390",
+  "osm_name": "Bruck an der Mur",
+  "checked": "2026-12-03"
+ },
+ "62140": {
+  "gemeinde": "Kapfenberg",
+  "bundesland": "Steiermark",
+  "lat": 47.44055,
+  "lng": 15.29017,
+  "osm": "relation/3912402",
+  "osm_name": "Kapfenberg",
+  "checked": "2026-12-03"
+ },
+ "62143": {
+  "gemeinde": "Mürzzuschlag",
+  "bundesland": "Steiermark",
+  "lat": 47.60535,
+  "lng": 15.67238,
+  "osm": "relation/3908721",
+  "osm_name": "Mürzzuschlag",
+  "checked": "2026-12-03"
+ },
+ "62219": {
+  "gemeinde": "Hartberg",
+  "bundesland": "Steiermark",
+  "lat": 47.28094,
+  "lng": 15.96918,
+  "osm": "relation/37527",
+  "osm_name": "Hartberg",
+  "checked": "2026-12-03"
+ },
+ "62233": {
+  "gemeinde": "Pinggau",
+  "bundesland": "Steiermark",
+  "lat": 47.44501,
+  "lng": 16.06516,
+  "osm": "relation/37728",
+  "osm_name": "Pinggau",
+  "checked": "2026-12-03"
+ },
+ "62264": {
+  "gemeinde": "Bad Waltersdorf",
+  "bundesland": "Steiermark",
+  "lat": 47.16851,
+  "lng": 16.00889,
+  "osm": "relation/3827858",
+  "osm_name": "Bad Waltersdorf",
+  "checked": "2026-12-03"
+ },
+ "62269": {
+  "gemeinde": "Großwilfersdorf",
+  "bundesland": "Steiermark",
+  "lat": 47.07957,
+  "lng": 15.99266,
+  "osm": "relation/3920933",
+  "osm_name": "Großwilfersdorf",
+  "checked": "2026-12-03"
+ },
+ "62272": {
+  "gemeinde": "Kaindorf",
+  "bundesland": "Steiermark",
+  "lat": 47.22474,
+  "lng": 15.91172,
+  "osm": "relation/3918499",
+  "osm_name": "Kaindorf",
+  "checked": "2026-12-03"
+ },
+ "62278": {
+  "gemeinde": "Vorau",
+  "bundesland": "Steiermark",
+  "lat": 47.40621,
+  "lng": 15.88834,
+  "osm": "relation/3931168",
+  "osm_name": "Vorau",
+  "checked": "2026-12-03"
+ },
+ "62280": {
+  "gemeinde": "Fürstenfeld",
+  "bundesland": "Steiermark",
+  "lat": 47.04999,
+  "lng": 16.08168,
+  "osm": "relation/3913910",
+  "osm_name": "Fürstenfeld",
+  "checked": "2026-12-03"
+ },
+ "62376": {
+  "gemeinde": "Bad Radkersburg",
+  "bundesland": "Steiermark",
+  "lat": 46.68806,
+  "lng": 15.98805,
+  "osm": "relation/3938886",
+  "osm_name": "Bad Radkersburg",
+  "checked": "2026-12-03"
+ },
+ "62379": {
+  "gemeinde": "Feldbach",
+  "bundesland": "Steiermark",
+  "lat": 46.95278,
+  "lng": 15.88861,
+  "osm": "relation/3934484",
+  "osm_name": "Feldbach",
+  "checked": "2026-12-03"
+ },
+ "62380": {
+  "gemeinde": "Gnas",
+  "bundesland": "Steiermark",
+  "lat": 46.87425,
+  "lng": 15.82635,
+  "osm": "relation/3936075",
+  "osm_name": "Gnas",
+  "checked": "2026-12-03"
+ },
+ "70101": {
+  "gemeinde": "Innsbruck",
+  "bundesland": "Tirol",
+  "lat": 47.26543,
+  "lng": 11.39277,
+  "osm": "relation/4835169",
+  "osm_name": "Innsbruck",
+  "checked": "2026-12-03"
+ },
+ "70203": {
+  "gemeinde": "Imst",
+  "bundesland": "Tirol",
+  "lat": 47.23815,
+  "lng": 10.7407,
+  "osm": "relation/77102",
+  "osm_name": "Imst",
+  "checked": "2026-12-03"
+ },
+ "70301": {
+  "gemeinde": "Absam",
+  "bundesland": "Tirol",
+  "lat": 47.2965,
+  "lng": 11.50514,
+  "osm": "relation/943657",
+  "osm_name": "Absam",
+  "checked": "2026-12-03"
+ },
+ "70346": {
+  "gemeinde": "Rum",
+  "bundesland": "Tirol",
+  "lat": 47.28678,
+  "lng": 11.45738,
+  "osm": "relation/943590",
+  "osm_name": "Rum",
+  "checked": "2026-12-03"
+ },
+ "70354": {
+  "gemeinde": "Hall in Tirol",
+  "bundesland": "Tirol",
+  "lat": 47.28166,
+  "lng": 11.50753,
+  "osm": "relation/943445",
+  "osm_name": "Hall in Tirol",
+  "checked": "2026-12-03"
+ },
+ "70364": {
+  "gemeinde": "Völs",
+  "bundesland": "Tirol",
+  "lat": 47.25232,
+  "lng": 11.32794,
+  "osm": "relation/942695",
+  "osm_name": "Völs",
+  "checked": "2026-12-03"
+ },
+ "70367": {
+  "gemeinde": "Wattens",
+  "bundesland": "Tirol",
+  "lat": 47.29358,
+  "lng": 11.59073,
+  "osm": "relation/78290",
+  "osm_name": "Wattens",
+  "checked": "2026-12-03"
+ },
+ "70369": {
+  "gemeinde": "Zirl",
+  "bundesland": "Tirol",
+  "lat": 47.27338,
+  "lng": 11.24223,
+  "osm": "relation/120835",
+  "osm_name": "Zirl",
+  "checked": "2026-12-03"
+ },
+ "70370": {
+  "gemeinde": "Matrei am Brenner",
+  "bundesland": "Tirol",
+  "lat": 47.13125,
+  "lng": 11.45366,
+  "osm": "relation/78335",
+  "osm_name": "Matrei am Brenner",
+  "checked": "2026-12-03"
+ },
+ "70405": {
+  "gemeinde": "Hochfilzen",
+  "bundesland": "Tirol",
+  "lat": 47.46994,
+  "lng": 12.61844,
+  "osm": "relation/85649",
+  "osm_name": "Hochfilzen",
+  "checked": "2026-12-03"
+ },
+ "70416": {
+  "gemeinde": "St. Johann in Tirol",
+  "bundesland": "Tirol",
+  "lat": 47.52241,
+  "lng": 12.42868,
+  "osm": "relation/85659",
+  "osm_name": "Sankt Johann in Tirol",
+  "checked": "2026-12-03"
+ },
+ "70511": {
+  "gemeinde": "Kirchbichl",
+  "bundesland": "Tirol",
+  "lat": 47.51116,
+  "lng": 12.08592,
+  "osm": "relation/1016886",
+  "osm_name": "Kirchbichl",
+  "checked": "2026-12-03"
+ },
+ "70515": {
+  "gemeinde": "Langkampfen",
+  "bundesland": "Tirol",
+  "lat": 47.55163,
+  "lng": 12.07972,
+  "osm": "relation/554552",
+  "osm_name": "Langkampfen",
+  "checked": "2026-12-03"
+ },
+ "70626": {
+  "gemeinde": "Stanz bei Landeck",
+  "bundesland": "Tirol",
+  "lat": 47.14853,
+  "lng": 10.55399,
+  "osm": "relation/77335",
+  "osm_name": "Stanz bei Landeck",
+  "checked": "2026-12-03"
+ },
+ "70630": {
+  "gemeinde": "Zams",
+  "bundesland": "Tirol",
+  "lat": 47.15829,
+  "lng": 10.58906,
+  "osm": "relation/77309",
+  "osm_name": "Zams",
+  "checked": "2026-12-03"
+ },
+ "70701": {
+  "gemeinde": "Abfaltersbach",
+  "bundesland": "Tirol",
+  "lat": 46.7564,
+  "lng": 12.52985,
+  "osm": "relation/1019885",
+  "osm_name": "Abfaltersbach",
+  "checked": "2026-12-03"
+ },
+ "70716": {
+  "gemeinde": "Lienz",
+  "bundesland": "Tirol",
+  "lat": 46.82987,
+  "lng": 12.76813,
+  "osm": "relation/156566",
+  "osm_name": "Lienz",
+  "checked": "2026-12-03"
+ },
+ "70717": {
+  "gemeinde": "Matrei in Osttirol",
+  "bundesland": "Tirol",
+  "lat": 47.00106,
+  "lng": 12.53875,
+  "osm": "relation/1019871",
+  "osm_name": "Matrei in Osttirol",
+  "checked": "2026-12-03"
+ },
+ "70917": {
+  "gemeinde": "Jenbach",
+  "bundesland": "Tirol",
+  "lat": 47.39154,
+  "lng": 11.77174,
+  "osm": "relation/83101",
+  "osm_name": "Jenbach",
+  "checked": "2026-12-03"
+ },
+ "70926": {
+  "gemeinde": "Schwaz",
+  "bundesland": "Tirol",
+  "lat": 47.34495,
+  "lng": 11.70843,
+  "osm": "relation/83129",
+  "osm_name": "Schwaz",
+  "checked": "2026-12-03"
+ },
+ "80103": {
+  "gemeinde": "Bludenz",
+  "bundesland": "Vorarlberg",
+  "lat": 47.15304,
+  "lng": 9.82193,
+  "osm": "relation/76717",
+  "osm_name": "Bludenz",
+  "checked": "2026-12-03"
+ },
+ "80105": {
+  "gemeinde": "Brand",
+  "bundesland": "Vorarlberg",
+  "lat": 47.10424,
+  "lng": 9.73788,
+  "osm": "relation/76681",
+  "osm_name": "Brand",
+  "checked": "2026-12-03"
+ },
+ "80122": {
+  "gemeinde": "Schruns",
+  "bundesland": "Vorarlberg",
+  "lat": 47.08021,
+  "lng": 9.91971,
+  "osm": "relation/76734",
+  "osm_name": "Schruns",
+  "checked": "2026-12-03"
+ },
+ "80124": {
+  "gemeinde": "Sonntag",
+  "bundesland": "Vorarlberg",
+  "lat": 47.23779,
+  "lng": 9.89587,
+  "osm": "relation/75006",
+  "osm_name": "Sonntag",
+  "checked": "2026-12-03"
+ },
+ "80207": {
+  "gemeinde": "Bregenz",
+  "bundesland": "Vorarlberg",
+  "lat": 47.50258,
+  "lng": 9.74729,
+  "osm": "relation/75073",
+  "osm_name": "Bregenz",
+  "checked": "2026-12-03"
+ },
+ "80230": {
+  "gemeinde": "Reuthe",
+  "bundesland": "Vorarlberg",
+  "lat": 47.37107,
+  "lng": 9.8933,
+  "osm": "relation/75105",
+  "osm_name": "Reuthe",
+  "checked": "2026-12-03"
+ },
+ "80240": {
+  "gemeinde": "Wolfurt",
+  "bundesland": "Vorarlberg",
+  "lat": 47.46678,
+  "lng": 9.7502,
+  "osm": "relation/75778",
+  "osm_name": "Wolfurt",
+  "checked": "2026-12-03"
+ },
+ "80301": {
+  "gemeinde": "Dornbirn",
+  "bundesland": "Vorarlberg",
+  "lat": 47.41364,
+  "lng": 9.74238,
+  "osm": "relation/75110",
+  "osm_name": "Dornbirn",
+  "checked": "2026-12-03"
+ },
+ "80303": {
+  "gemeinde": "Lustenau",
+  "bundesland": "Vorarlberg",
+  "lat": 47.42765,
+  "lng": 9.65994,
+  "osm": "relation/75369",
+  "osm_name": "Lustenau",
+  "checked": "2026-12-03"
+ },
+ "80404": {
+  "gemeinde": "Feldkirch",
+  "bundesland": "Vorarlberg",
+  "lat": 47.25239,
+  "lng": 9.59175,
+  "osm": "relation/75155",
+  "osm_name": "Feldkirch",
+  "checked": "2026-12-03"
+ },
+ "80408": {
+  "gemeinde": "Götzis",
+  "bundesland": "Vorarlberg",
+  "lat": 47.33513,
+  "lng": 9.64401,
+  "osm": "relation/75231",
+  "osm_name": "Götzis",
+  "checked": "2026-12-03"
+ },
+ "80414": {
+  "gemeinde": "Rankweil",
+  "bundesland": "Vorarlberg",
+  "lat": 47.27311,
+  "lng": 9.63151,
+  "osm": "relation/75177",
+  "osm_name": "Rankweil",
+  "checked": "2026-12-03"
+ },
+ "80418": {
+  "gemeinde": "Schlins",
+  "bundesland": "Vorarlberg",
+  "lat": 47.20495,
+  "lng": 9.69787,
+  "osm": "relation/75314",
+  "osm_name": "Schlins",
+  "checked": "2026-12-03"
+ },
+ "80424": {
+  "gemeinde": "Zwischenwasser",
+  "bundesland": "Vorarlberg",
+  "lat": 47.28164,
+  "lng": 9.66387,
+  "osm": "relation/75286",
+  "osm_name": "Zwischenwasser",
+  "checked": "2026-12-03"
+ },
+ "90001": {
+  "gemeinde": "Wien",
+  "bundesland": "Wien",
+  "lat": 48.20835,
+  "lng": 16.3725,
+  "osm": "relation/109166",
+  "osm_name": "Wien",
+  "checked": "2026-12-03"
+ }
+}

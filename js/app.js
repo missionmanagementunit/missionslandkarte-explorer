@@ -82,7 +82,7 @@
     document.getElementById('source-toggle').innerHTML =
       `<button type="button" class="source-btn active" data-source="">Alle</button>`
       + Object.entries(sources).map(([k, v]) =>
-        `<button type="button" class="source-btn" data-source="${k}">${esc(k === 'eu_fp' ? 'EU' : v)}</button>`).join('');
+        `<button type="button" class="source-btn" data-source="${k}">${esc(window.EXPLORER_CONFIG.sourceButtons[k] || v)}</button>`).join('');
 
     document.querySelector('.legend-toggle').addEventListener('click', e => {
       const btn = e.target.closest('.legend-toggle-btn');
@@ -219,7 +219,8 @@
       mapCtrl.map.invalidateSize({ pan: false });  // sofort, nicht erst beim nächsten ResizeObserver-Takt
       applyFilter();
       document.getElementById('meta-line').innerHTML =
-        `${esc(data.meta.attribution)} Datenstand CORDIS: ${esc(formatMetaDate(data.meta.cordis_data_dates.HORIZON))}.`;
+        `${esc(data.meta.attribution)} Datenstand: Datenbank-Lauf ${esc(data.meta.export_run)} vom ${esc(formatMetaDate(data.meta.export_run_date))}, `
+        + `CORDIS ${esc(formatMetaDate(data.meta.cordis_data_dates.HORIZON))}.`;
       const id = readHash();
       if (id && !openProject(id, false, true, false)) clearHash();
       window.addEventListener('hashchange', () => {

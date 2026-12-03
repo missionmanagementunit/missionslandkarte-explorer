@@ -46,6 +46,10 @@ Zahlen beider Seiten sind daher nicht direkt vergleichbar. Koordinatoren im Ausl
 
 *2026-10-22 · Commit af6ae89*
 
+> **Teilweise ersetzt durch E15:** Das Workbook ist keine Quelle mehr. CORDIS bleibt für EU-Projekte
+> die Quelle für Rollen, Förderung, Daten und Kurzbeschreibung; welche Projekte erscheinen, entscheidet
+> der Datenbank-Export. `cordis_listed: false` kommt damit nicht mehr vor.
+
 **Entscheidung:** Rollen, Förderbeträge, Laufzeiten und Kurzbeschreibungen von EU-Projekten kommen
 aus den CORDIS-Bulk-Exporten. Das Workbook dient nur dazu, die kuratierte Organisation zuzuordnen.
 
@@ -171,6 +175,7 @@ sind zum Erkunden wichtiger als in der Präsentation.
 
 **Entscheidung:** Der Pages-Workflow kopiert nur `index.html`, `css/`, `js/`, `assets/` und
 `data/*.json`. Das Quell-Workbook liegt nie im Repository; sein Pfad steht in `.env`.
+*(Seit E15 gilt dasselbe für den Datenbank-Export: Ordner in `.env` als `EXPORT_DIR`.)*
 
 **Warum:** Das Repository ist öffentlich. In der Präsentation wurden 2026 versehentlich interne
 Dateien über Pages ausgeliefert und mussten aus der Git-Historie entfernt werden.
@@ -259,9 +264,66 @@ ihr Wegfall ist der größere Gewinn und wird im Browser beurteilt.
 
 ---
 
+## E15 · Projekte aus der Mission-Labeling-Datenbank statt aus dem Workbook
+
+*2026-12-03*
+
+**Entscheidung:** Der Explorer baut auf dem Export der Mission-Labeling-Datenbank auf (Lauf 57,
+nur positive Expertenlabels) statt auf „Backend Project Selection.xlsx“. Im Einzelnen:
+
+- **Auswahl und Mission** kommen aus dem Export, für alle Quellen. Nur Projekte, die **2015 oder später**
+  beginnen (fehlt das Startjahr, zählt das Endjahr; ohne Jahr fällt ein Projekt weg); die beiden manuellen
+  Projekte sind ausgenommen. Damit fallen 519 der 2 403 Projekte des Exports weg, vor allem FWF (434) und LIFE (58). Neu dazu kommen FWF, WWTF,
+  Netzwerk Zukunftsraum Land (NZRL) und der EU-Innovationsfonds.
+- **EU-Projekte:** CORDIS bleibt die Quelle für Rollen, Förderung je Organisation, genaue Daten,
+  Adressen und Kurzbeschreibung (wie E03). Nennt CORDIS dieselbe Organisation mehrfach (verbundene
+  Dritte je Partner), erscheint sie einmal.
+- **Alle anderen Quellen:** alle österreichischen Beteiligten aus dem Export, eine pro Organisation
+  (Koordination vor Partner). Die Datenbank kennt nur Koordination und Partner; ein FFG-Projekt mit
+  genau einer Organisation ohne Koordination gilt als Einzelantrag. Förderung gibt es nur je Projekt
+  (`budget_eur` mit `budget_kind`: was der Betrag umfasst), Laufzeiten nur als Jahre.
+- **Bundesland** aus der Gemeindekennziffer (`bundesland_from_gkz`), nie aus der Angabe der Förderstelle.
+- **Standort** einer Nicht-EU-Beteiligung, in dieser Reihenfolge: gleichnamige CORDIS-Organisation im
+  selben Bundesland → recherchierte Adresse (`build_inputs/org_addresses.json`) → Ortsmittelpunkt der
+  Gemeinde (`build_inputs/municipality_centres.json`) → ohne Gemeinde nur auf der Projektkarte.
+- **Zwei Projekte ohne Datenbank-Eintrag** (Tumorzentrum Oberösterreich, ListenIN) werden von Hand in
+  `build_inputs/manual_projects.json` gepflegt, unverändert gegenüber vorher.
+
+**Warum:** Explorer und Präsentation sollen auf denselben Expertenlabels beruhen. Das Workbook war ein
+Stand vor dem Review (März 2026) und zeigte 606 Grenzfälle als Missionsprojekte; diese fallen weg
+(Entscheidung des Nutzers, 2026-12-02), ebenso 13 EU-Projekte, deren Review noch aussteht, und zwei
+LIFE-Projekte ohne Mission. Keines der weggefallenen Projekte hatte ein umgedrehtes Label.
+
+**Wie die Adressen entstanden:** Für 824 Organisationen kannte der Export nur die Gemeinde.
+Recherche in Stufen (2026-12-02/03): Namenssuche in OpenStreetMap, dann Websuche durch Agenten
+(Impressum, Firmenbuch, WKO), dann Prüfung jeder Adresse mit Nominatim (Punkt im Bundesland, gleiche
+Postleitzahl). Zweifelsfälle wurden erneut geprüft (Quellseite zeigt Name und Adresse) oder vom
+Nutzer entschieden. Ergebnis: 577 Organisationen an geprüfter Adresse; natürliche Personen wurden
+nicht recherchiert und stehen am Ortsmittelpunkt. Die Ortsmittelpunkte stammen aus OpenStreetMap und
+gelten nur, wenn die OSM-Gemeindegrenze dieselbe Kennziffer trägt (`ref:at:gkz`).
+
+**Vom Nutzer entschiedene Einzelfälle:** Flughafen Wien AG und VIE Build GmbH stehen am Flughafen
+(Bundesland Niederösterreich, „Wien“ bleibt in `source_bundesland`); Energiewerkstatt GmbH an ihrer
+Adresse in Munderfing statt in Lengau. Die Datenbank führt die Wohn- und Siedlungsgenossenschaften
+„Familie“ (Wien) und „Ennstal“ (Liezen) als eine Organisation; die Adresse gilt nur für die Ennstal-Zeile.
+
+**Folgen:**
+- `check_explorer_data.py` prüft gegen den Export: gleiche Projekte, gleiche Mission, Bundesland wie
+  die Gemeindekennziffer (außer dokumentierten Korrekturen in `source_bundesland`).
+- Neue Werte: `geo_source` „municipality“, `funding_status` „project_level“, Projektfelder
+  `budget_eur` und `budget_kind`.
+- Die Karte zeigt 4 047 statt 1 688 Punkte (1 886 Projekte). Die Zoom-Messung aus E14 ist mit dieser Punktzahl zu wiederholen (offen).
+- Gemeinde- und Bundesland-Angaben aus der Kennziffer brauchen den Hinweis „Quelle: STATISTIK AUSTRIA“
+  (CC BY 4.0); er steht in `data/meta.json` und damit in der Seitenleiste.
+- Ein neuer Datenbank-Lauf heißt: `EXPORT_DIR` umstellen, `geocode_municipalities.py`, Build,
+  `geocode_orgs.py`, Build, Prüfung. Die Adressdatei hängt nicht an den `org_canonical_id`s
+  (die wechseln je Lauf), sondern an Name und Gemeindekennziffer.
+
+---
+
 ## Bekannte Grenzen
 
-- **Punkte auf Ortsebene:** 90 Beteiligungen von 62 Organisationen liegen weiterhin auf Ortsebene, vor allem FFG-Partner, für die keine Quelle eine Adresse hat — 61 davon auf dem Wiener Ortspunkt. Adressen lassen sich bei Bedarf von Hand nachtragen.
-- **FFG- und LIFE-Projekte:** nur die koordinierende Organisation ist erfasst.
-- **Zwei Platzhalter-IDs** im Workbook (Tumorzentrum Oberösterreich, ListenIN) erscheinen unverändert.
+- **Punkte auf Gemeindeebene:** Organisationen ohne gefundene Adresse (darunter alle natürlichen Personen) stehen am Ortsmittelpunkt ihrer Gemeinde, in Wien also auf dem Stephansplatz. Adressen lassen sich in `build_inputs/org_addresses.json` von Hand nachtragen.
+- **Ohne Punkt:** Der WWTF veröffentlicht keine Standorte, einzelne LIFE- und NZRL-Beteiligte haben keine Gemeinde; sie erscheinen nur auf der Projektkarte. FWF-Auslandsstipendien ohne österreichische Forschungsstätte haben keine Beteiligten.
+- **Zwei Platzhalter-IDs** (Tumorzentrum Oberösterreich, ListenIN) erscheinen unverändert.
 - **Kartenkacheln** von einem externen Dienst, siehe E08.

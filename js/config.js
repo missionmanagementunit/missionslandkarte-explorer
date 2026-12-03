@@ -14,18 +14,43 @@
       water:   { label: 'Wasser und Gewässer schützen', color: '#6a8cb7', icon: 'Waters' },
     },
 
+    // Reihenfolge = Reihenfolge der Schaltflächen im Quellen-Filter
     sources: {
-      eu_fp: 'EU-Rahmenprogramm',
-      ffg:   'FFG',
-      life:  'LIFE',
-      other: 'Sonstige',
+      eu_fp:     'EU-Rahmenprogramm',
+      ffg:       'FFG',
+      fwf:       'FWF',
+      life:      'LIFE',
+      wwtf:      'WWTF',
+      nzrl:      'Netzwerk Zukunftsraum Land',
+      innovfund: 'EU-Innovationsfonds',
+      other:     'Sonstige',
+    },
+
+    // Kurzform für die Schaltflächen des Quellen-Filters (sonst wie oben)
+    sourceButtons: {
+      eu_fp:     'EU',
+      nzrl:      'ZRL',
+      innovfund: 'Innovationsfonds',
     },
 
     linkLabels: {
-      eu_fp: 'Projektseite bei CORDIS',
-      ffg:   'Projektseite bei der FFG',
-      life:  'Projektseite in der LIFE-Datenbank',
-      other: 'Projektseite',
+      eu_fp:     'Projektseite bei CORDIS',
+      ffg:       'Projektseite bei der FFG',
+      fwf:       'Projektseite beim FWF',
+      life:      'Projektseite in der LIFE-Datenbank',
+      wwtf:      'Projektseite beim WWTF',
+      nzrl:      'Projektseite bei Zukunftsraum Land',
+      innovfund: 'Projektseite bei der EU',
+      other:     'Projektseite',
+    },
+
+    // Betrag auf Projektebene — die Beschriftung sagt, was er umfasst (budget_kind aus dem Export)
+    budgetLabels: {
+      eu_funding_to_austrian_participants: 'EU-Förderung österr. Beteiligte',
+      eu_funding_to_all_participants:      'EU-Förderung (alle Beteiligten)',
+      fwf_funding:                         'FWF-Förderung',
+      wwtf_funding_awarded:                'WWTF-Förderung',
+      cap_public_funding:                  'Öffentliche Mittel (GAP)',
     },
 
     // Rolle einer Beteiligung (null = in der Quelle nicht angegeben)
@@ -47,6 +72,7 @@
       not_public:    'Förderung nicht öffentlich',
       in_kind:       'In-kind',
       unknown:       'Förderung nicht bekannt',
+      project_level: '',   // Betrag steht beim Projekt, nicht je Organisation
     },
 
     notes: {
@@ -54,7 +80,8 @@
       notInCordis:        'in CORDIS nicht gelistet',
       ended:              'ausgeschieden',
       noLocation:         'Standort nicht veröffentlicht',
-      abstractEnglish:    'Kurzbeschreibung auf Englisch, aus CORDIS',
+      noDot:              'kein Punkt auf der Karte',
+      abstractEnglish:    'Kurzbeschreibung auf Englisch, wie von der Förderstelle veröffentlicht',
     },
 
     // CORDIS verwendet zwei Ländercodes, die nicht ISO 3166 entsprechen
